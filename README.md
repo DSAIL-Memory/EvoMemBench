@@ -46,6 +46,8 @@ The four cells in the taxonomy are instantiated as follows:
 | In-episode | Retain and revise facts, constraints, and long-context evidence during one episode. | Maintain task progress, tool outputs, intermediate results, and unresolved subgoals during one episode. |
 | Cross-episode | Accumulate reusable knowledge from earlier episodes sharing the same context. | Distill reusable procedures, action routines, and environment-specific experience for later episodes. |
 
+We have also uploaded a converted version of the dataset to [Hugging Face](https://huggingface.co/datasets/littlewyy/EvoMemBench). However, we recommend using the original data format provided in this repository, as it is directly compatible with the evaluation protocol and requires no additional format conversion.
+
 ## Repository Layout
 
 ```text
