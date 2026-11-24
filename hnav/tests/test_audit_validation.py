@@ -75,25 +75,33 @@ def world(tmp_path):
     (tmp_path / "extra.jsonl").write_text("\n".join(json.dumps(x) for x in EXTRA) + "\n", encoding="utf-8")
     (tmp_path / "rubric.md").write_text(RUBRIC, encoding="utf-8")
 
-    def build(sub="out", extra=True, **kw):
-        out = tmp_path / sub
-        argv = ["build", "--gold", str(tmp_path / "gold.jsonl"), "--model-labels", str(tmp_path / "model.csv"),
-                "--pilot-key", str(tmp_path / "pilot_key.json"),
-                "--review-key", str(tmp_path / "review_key.json"),
-                "--review-sheet", str(tmp_path / "review.csv"),
-                "--rubric-en", str(tmp_path / "rubric.md"), "--rubric-tr", str(tmp_path / "rubric.md"),
-                "--out-dir", str(out)]
-        if extra:
-            argv += ["--extra", str(tmp_path / "extra.jsonl")]
+    def run(argv, out, kw):
+        argv += ["--rubric-en", str(tmp_path / "rubric.md"), "--rubric-tr", str(tmp_path / "rubric.md"),
+                 "--out-dir", str(out)]
         for k, v in kw.items():
             argv += [f"--{k.replace('_', '-')}"] + ([] if v is True else [str(v)])
         assert av.main(argv) == 0
         return out
+
+    def build(sub="out", **kw):
+        """The main part."""
+        return run(["build", "--gold", str(tmp_path / "gold.jsonl"), "--model-labels", str(tmp_path / "model.csv"),
+                    "--pilot-key", str(tmp_path / "pilot_key.json"),
+                    "--review-key", str(tmp_path / "review_key.json"),
+                    "--review-sheet", str(tmp_path / "review.csv")], tmp_path / sub, kw)
+
+    def build_test_set(sub="out", pairs="extra.jsonl", **kw):
+        return run(["build-test-set", "--pairs", str(tmp_path / pairs)], tmp_path / sub, kw)
+
+    build.test_set = build_test_set
     return build
 
 
-def _key(out) -> dict:
-    return json.loads((out / "validation_key.json").read_text(encoding="utf-8"))
+def _key(out, name="validation_key.json") -> dict:
+    return json.loads((out / name).read_text(encoding="utf-8"))
+
+
+TS = {"key": "validation_testset_key.json", "sheet": "validation_testset_sheet.csv"}
 
 
 # ── selection ────────────────────────────────────────────────────────────────
@@ -105,10 +113,10 @@ def test_strata_take_only_clean_unseen_agreement_pairs(world):
         "core": {"eligible": 4, "requested": 40, "drawn": 4},          # c4 disputed, c5 mixed tier
         "lookalike": {"eligible": 2, "requested": 40, "drawn": 2},     # n2 cosine, n3 eval set, n4 seen
         "update_only": {"eligible": 2, "requested": 15, "drawn": 2},   # f2 disputed
-        "quarantined": {"eligible": 1, "requested": 15, "drawn": 1},   # q1 disputed
-        "test_set": {"eligible": 2, "requested": 2, "drawn": 2}}
+        "quarantined": {"eligible": 1, "requested": 15, "drawn": 1}}   # q1 disputed
     rows = key["rows"]
-    assert key["n_rows"] == 14 and sorted(rows) == [f"V{i:03d}" for i in range(14)]
+    assert key["part"] == "main"
+    assert key["n_rows"] == 12 and sorted(rows) == [f"V{i:03d}" for i in range(12)]
     shown = {v["shown_pair_id"]: v for v in rows.values()}
     assert {p for p, v in shown.items() if v["stratum"] == "core"} == {f"sh_6k:c{i}" for i in range(4)}
     assert {p for p, v in shown.items() if v["stratum"] == "lookalike"} == {"sh_6k:n0", "sh_6k:n1"}
@@ -117,7 +125,6 @@ def test_strata_take_only_clean_unseen_agreement_pairs(world):
     assert shown["sh_6k:q1"]["sources"] == {
         "gold_update": False, "gold_strict": False, "judge_update": True, "judge_strict": False,
         "parser_same_key": False, "model_update": True, "model_strict_first_guideline": False}
-    assert shown["new:1"]["sources"] == {"constructed_update": True, "constructed_strict": True}
     assert "sh_6k:c5" not in shown and "sh_32k:c5" not in shown and "sh_6k:n4" not in shown
 
 
@@ -126,7 +133,7 @@ def test_quotas_seed_and_dry_run(world, tmp_path):
     picks = {tuple(sorted(v["shown_pair_id"] for v in _key(world(f"s{s}", seed=s))["rows"].values()))
              for s in range(4)}
     assert len(picks) == 1                                  # every stratum is taken whole here
-    orders = {tuple(_key(world(f"o{s}", seed=s))["rows"][f"V{i:03d}"]["shown_pair_id"] for i in range(14))
+    orders = {tuple(_key(world(f"o{s}", seed=s))["rows"][f"V{i:03d}"]["shown_pair_id"] for i in range(12))
               for s in range(4)}
     assert len(orders) > 1
     out = world("dry", dry_run=True)
@@ -194,9 +201,10 @@ def test_a_draft_rubric_or_a_drifted_template_stops_the_build(world, tmp_path, m
 
 # ── scoring ──────────────────────────────────────────────────────────────────
 
-def _fill(out, name, update_of, strict_of, seconds=lambda p: 10.0, done=lambda p: "2026-12-01T10:00:00Z"):
-    key = _key(out)["rows"]
-    with open(out / "validation_sheet.csv", newline="", encoding="utf-8") as f:
+def _fill(out, name, update_of, strict_of, seconds=lambda p: 10.0, done=lambda p: "2026-12-01T10:00:00Z",
+          key="validation_key.json", sheet="validation_sheet.csv"):
+    key = _key(out, key)["rows"]
+    with open(out / sheet, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     for r in rows:
         k = key[r["review_id"]]
@@ -225,8 +233,11 @@ def _kappa(x, y):
 
 
 def test_score_matches_hand_computed_values(world):
+    """Both parts scored together: 12 main rows and the 2 test-set rows."""
     out = world()
-    key = _key(out)["rows"]
+    world.test_set()
+    key = {**_key(out)["rows"], **_key(out, TS["key"])["rows"]}
+    assert len(key) == 14
     rid = {v["shown_pair_id"]: r for r, v in key.items()}
     # A: the agreed label everywhere except c0 and n0; with the model on all three disputed rows
     a_flip = {"sh_6k:c0", "sh_6k:n0"}
@@ -240,11 +251,18 @@ def test_score_matches_hand_computed_values(world):
               seconds=lambda p: 2.0 if p == "sh_6k:c1" else None if p == "sh_6k:c2" else 10.0,
               done=lambda p: "" if p == "sh_6k:c3" else "2026-12-01T10:00:00Z")
     b = _fill(out, "b.csv", b_upd, lambda k: k["shown_pair_id"] == "sh_6k:n0")   # strict without update
+    ta = _fill(out, "ta.csv", a_upd, lambda k: False, **TS)
+    tb = _fill(out, "tb.csv", b_upd, lambda k: False, **TS)
     assert av.main(["score", "--key", str(out / "validation_key.json"), "--sheet-a", str(a),
-                    "--sheet-b", str(b), "--out-json", str(out / "S.json"),
+                    "--sheet-b", str(b), "--test-key", str(out / TS["key"]), "--test-sheet-a", str(ta),
+                    "--test-sheet-b", str(tb), "--out-json", str(out / "S.json"),
                     "--out-md", str(out / "S.md")]) == 0
     rep = json.loads((out / "S.json").read_text(encoding="utf-8"))
     assert (rep["n_rows"], rep["annotators"]) == (14, 2)
+    assert rep["scored"] == "both" and "build_id" not in rep
+    assert rep["parts"] == {"main": {"build_id": _key(out)["build_id"], "n_rows": 12},
+                            "test_set": {"build_id": _key(out, TS["key"])["build_id"], "n_rows": 2}}
+    assert rep["by_stratum_n"]["test_set"] == 2 and rep["human_human"]["test_set"]["update_conflict"]["n"] == 2
     A, B = rep["annotator"]["A"], rep["annotator"]["B"]
 
     # agreement strata: 4 core + 2 lookalike + 2 update-only + 1 quarantined = 9 rows
@@ -269,7 +287,7 @@ def test_score_matches_hand_computed_values(world):
     assert B["strict_without_update"] == [rid["sh_6k:n0"]] and A["strict_without_update"] == []
 
     ids = sorted(key)
-    sa, sb = av.read_sheet(a), av.read_sheet(b)
+    sa, sb = {**av.read_sheet(a), **av.read_sheet(ta)}, {**av.read_sheet(b), **av.read_sheet(tb)}
     x, y = [sa[r]["update_conflict"] for r in ids], [sb[r]["update_conflict"] for r in ids]
     assert sum(u != v for u, v in zip(x, y)) == 2          # n0 and q1
     hh = rep["human_human"]["all"]["update_conflict"]
@@ -282,6 +300,7 @@ def test_score_matches_hand_computed_values(world):
     assert t["rows_without_completion_time"] == 1
     md = (out / "S.md").read_text(encoding="utf-8")
     assert "| all | update_conflict | 14 | 14 | 0 |" in md and "## Annotator B" in md
+    assert "- parts scored: main (12 pairs, build " in md and "; test set (2 pairs, build " in md
 
     # no unsure answer anywhere: every figure rests on all of its rows, as before the third answer
     assert rep["unsure"]["review_ids"] == []
@@ -302,7 +321,7 @@ def test_score_matches_hand_computed_values(world):
 
 
 def test_one_sheet_scores_alone_and_bad_sheets_are_rejected(world):
-    out = world(extra=False)
+    out = world()
     key = _key(out)["rows"]
     a = _fill(out, "a.csv", _truth, lambda k: False)
     rep = av.score_sheets(key, av.read_sheet(a))
@@ -321,7 +340,7 @@ def test_one_sheet_scores_alone_and_bad_sheets_are_rejected(world):
 # ── the third answer ─────────────────────────────────────────────────────────
 
 def test_reader_takes_unsure_and_nothing_else(world):
-    out = world(extra=False)
+    out = world()
     ok = _fill(out, "u.csv", lambda k: None if k["stratum"] == "core" else _truth(k),
                lambda k: None if k["stratum"] in ("core", "lookalike") else False)
     sheet = av.read_sheet(ok)
@@ -349,7 +368,7 @@ def _raw(path):
 
 
 def test_unsure_rows_leave_every_figure_and_are_counted(world):
-    out = world(extra=False)                              # 3 disputed, 4 core, 2 lookalike, 2 update-only, 1 quarantined
+    out = world()                              # 3 disputed, 4 core, 2 lookalike, 2 update-only, 1 quarantined
     key = _key(out)["rows"]
     rid = {v["shown_pair_id"]: r for r, v in key.items()}
     model_or_truth = lambda k: k["sources"]["model_update"] if k["stratum"] == "disputed" else _truth(k)
@@ -453,3 +472,174 @@ def test_unsure_rows_leave_every_figure_and_are_counted(world):
                                                 "sides_with_released_label": 0, "sides_with_model": 2}
     assert r3["both_annotators"]["disputed"] == {"n": 3, "n_used": 2, "n_excluded_unsure": 1, "annotators_agree": 2,
                                                  "sides_with_released_label": 0, "sides_with_model": 2}
+
+
+# ── the test set has a sheet of its own ──────────────────────────────────────
+
+MAIN_FILES = ("validation_key.json", "validation_sheet.csv", "validation_label.html")
+TS_FILES = ("validation_testset_key.json", "validation_testset_sheet.csv", "validation_testset_label.html")
+
+
+def test_the_main_part_is_untouched_by_a_test_set_build(world, tmp_path):
+    out = world()
+    before = {n: (out / n).read_bytes() for n in MAIN_FILES}
+    assert sorted(p.name for p in out.iterdir()) == sorted(MAIN_FILES)
+    a = _fill(out, "a.csv", _truth, lambda k: False)             # filled before the test set exists
+    argv = ["score", "--key", str(out / "validation_key.json"), "--sheet-a", str(a)]
+    assert av.main(argv + ["--out-json", str(out / "S1.json"), "--out-md", str(out / "S1.md")]) == 0
+
+    assert world.test_set(lang="tr") == out
+    assert {n: (out / n).read_bytes() for n in MAIN_FILES} == before
+    assert sorted(p.name for p in out.iterdir() if p.name in MAIN_FILES + TS_FILES) == sorted(MAIN_FILES + TS_FILES)
+    world()                                                        # and a rebuild gives the same bytes again
+    assert {n: (out / n).read_bytes() for n in MAIN_FILES} == before
+    # the sheet filled against the main key scores exactly as it did
+    assert av.main(argv + ["--out-json", str(out / "S2.json"), "--out-md", str(out / "S2.md")]) == 0
+    assert (out / "S2.json").read_bytes() == (out / "S1.json").read_bytes()
+    assert (out / "S2.md").read_bytes() == (out / "S1.md").read_bytes()
+    rep = json.loads((out / "S2.json").read_text(encoding="utf-8"))
+    assert rep["scored"] == "main" and rep["build_id"] == _key(out)["build_id"] and rep["n_rows"] == 12
+
+    key = _key(out, TS["key"])
+    assert key["part"] == "test_set" and key["n_rows"] == 2 and sorted(key["rows"]) == ["T000", "T001"]
+    assert key["strata"] == {"test_set": {"eligible": 2, "requested": 2, "drawn": 2}}
+    assert key["build_id"] != _key(out)["build_id"]
+    shown = {v["shown_pair_id"]: v for v in key["rows"].values()}
+    assert shown["new:1"] == {"stratum": "test_set", "shown_pair_id": "new:1", "pair_ids": ["new:1"],
+                              "sources": {"constructed_update": True, "constructed_strict": True},
+                              "stage4": None}
+    with open(out / TS["sheet"], newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        assert reader.fieldnames == av.COLS
+        rows = list(reader)
+    assert {r["review_id"] for r in rows} == {"T000", "T001"}
+    assert {r["fact_a"] for r in rows} == {"Tessa Brand lives in Ardel."}
+    page = (out / "validation_testset_label.html").read_text(encoding="utf-8")
+    data = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',
+                                page, re.S).group(1))
+    main_page = (out / "validation_label.html").read_text(encoding="utf-8")
+    main_data = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',
+                                     main_page, re.S).group(1))
+    assert data["build_id"] == key["build_id"] and data["lang"] == "tr"
+    assert [r["review_id"] for r in data["rows"]] == ["T000", "T001"]
+    assert data["label_cols"] == av.LABELS and data["sheet_cols"] == av.COLS
+    assert data["i18n"] == main_data["i18n"]                      # same rubric, questions, answers, languages
+    assert '"validation_testset_sheet.filled.csv"' in page and '"validation_sheet.filled.csv"' not in page
+    assert page.replace("validation_testset_sheet", "validation_sheet").replace(
+        json.dumps(data, ensure_ascii=False).replace("<", "\\u003c"), "") == main_page.replace(
+        json.dumps(main_data, ensure_ascii=False).replace("<", "\\u003c"), "")   # same page code, timing included
+    blind = page.replace(json.dumps(data["i18n"], ensure_ascii=False).replace("<", "\\u003c"), "")
+    for leak in ("new:1", "new:2", "constructed", "test_set"):
+        assert leak not in blind and leak not in (out / TS["sheet"]).read_text(encoding="utf-8")
+
+
+def test_test_set_build_checks_its_input_and_the_rubric(world, tmp_path):
+    out = world.test_set("dry", dry_run=True)
+    assert not out.exists()
+    orders = {tuple(_key(world.test_set(f"t{s}", seed=s), TS["key"])["rows"]["T000"]["shown_pair_id"]
+                    for _ in range(1)) for s in range(8)}
+    assert len(orders) == 2                                        # the order depends on the seed alone
+    assert _key(world.test_set("r1"), TS["key"]) == _key(world.test_set("r2"), TS["key"])
+    bad = {"dup_id": [EXTRA[0], {**EXTRA[1], "id": "new:1"}],
+           "dup_text": [EXTRA[0], {**EXTRA[0], "id": "new:9"}],
+           "no_label": [{k: v for k, v in EXTRA[0].items() if k != "constructed_update"}],
+           "word_label": [{**EXTRA[0], "constructed_update": "yes"}],
+           "no_text": [{**EXTRA[0], "fact_b": " "}]}
+    for name, match in (("dup_id", "occurs twice"), ("dup_text", "occurs twice"),
+                        ("no_label", "'constructed_update' must be true or false"),
+                        ("word_label", "'constructed_update' must be true or false"),
+                        ("no_text", "'fact_b' is missing or empty")):
+        (tmp_path / f"{name}.jsonl").write_text("\n".join(json.dumps(x) for x in bad[name]) + "\n", encoding="utf-8")
+        with pytest.raises(SystemExit, match=match):
+            world.test_set(name, pairs=f"{name}.jsonl")
+        assert not (tmp_path / name).exists()
+    (tmp_path / "rubric.md").write_text("DRAFT instructions.\n", encoding="utf-8")
+    with pytest.raises(SystemExit, match="still contains 'DRAFT'"):
+        world.test_set("draft")
+    with pytest.raises(SystemExit):                                # the merged build is gone
+        av.main(["build", "--extra", str(tmp_path / "extra.jsonl"), "--dry-run"])
+
+
+def test_test_set_part_scores_alone_and_parts_do_not_mix(world, tmp_path, monkeypatch):
+    out = world()
+    world.test_set()
+    key = _key(out, TS["key"])["rows"]
+    rid = {v["shown_pair_id"]: r for r, v in key.items()}
+    # A follows the construction; B calls both pairs an update conflict and is unsure about strict on new:2
+    ta = _fill(out, "ta.csv", _truth, lambda k: k["sources"]["constructed_strict"], **TS)
+    tb = _fill(out, "tb.csv", lambda k: True, lambda k: None if k["shown_pair_id"] == "new:2" else True, **TS)
+    monkeypatch.setattr(av, "OUT", tmp_path / "defaults")          # default summary names, kept out of the repo
+    (tmp_path / "defaults").mkdir()
+    assert av.main(["score", "--test-key", str(out / TS["key"]), "--test-sheet-a", str(ta),
+                    "--test-sheet-b", str(tb)]) == 0
+    assert sorted(p.name for p in (tmp_path / "defaults").iterdir()) == [
+        "VALIDATION_TESTSET_SUMMARY.json", "VALIDATION_TESTSET_SUMMARY.md"]
+    rep = json.loads((tmp_path / "defaults" / "VALIDATION_TESTSET_SUMMARY.json").read_text(encoding="utf-8"))
+    assert rep["scored"] == "test_set" and rep["build_id"] == _key(out, TS["key"])["build_id"]
+    assert (rep["n_rows"], rep["by_stratum_n"]) == (2, {"test_set": 2})
+    A, B = rep["annotator"]["A"], rep["annotator"]["B"]
+    assert A["against_sources"] == {
+        "update_conflict vs constructed_update": {"n": 2, "k": 2, "rate": 1.0, "n_excluded_unsure": 0,
+                                                  "wilson95": pytest.approx(list(wilson(2, 2)))},
+        "strict_conflict vs constructed_strict": {"n": 2, "k": 2, "rate": 1.0, "n_excluded_unsure": 0,
+                                                  "wilson95": pytest.approx(list(wilson(2, 2)))}}
+    g = B["against_sources"]["update_conflict vs constructed_update"]
+    assert (g["n"], g["k"]) == (2, 1)
+    g = B["against_sources"]["strict_conflict vs constructed_strict"]
+    assert (g["n"], g["k"], g["n_excluded_unsure"]) == (1, 1, 1)
+    # no agreement or disputed stratum here: empty denominators, no rate
+    assert A["agreement_strata"]["error_rate"] == {"n": 0, "k": 0, "rate": None, "wilson95": None}
+    assert A["disputed"]["n"] == 0
+    hu = rep["human_human"]["all"]["update_conflict"]
+    assert (hu["n_used"], hu["agreement"], hu["kappa"]) == (2, 0.5, 0.0)   # B constant: chance agreement is 0.5 too
+    assert rep["human_human"]["all"]["strict_conflict"]["n_used"] == 1
+    assert rep["unsure"]["review_ids"] == [rid["new:2"]]
+
+    # the default names of the other two cases
+    a = _fill(out, "a.csv", _truth, lambda k: False)
+    b = _fill(out, "b.csv", _truth, lambda k: False)
+    main = ["--key", str(out / "validation_key.json"), "--sheet-a", str(a), "--sheet-b", str(b)]
+    test = ["--test-key", str(out / TS["key"]), "--test-sheet-a", str(ta), "--test-sheet-b", str(tb)]
+    assert av.main(["score", *main]) == 0 and av.main(["score", *main, *test]) == 0
+    assert sorted(p.name for p in (tmp_path / "defaults").iterdir()) == sorted(
+        f"VALIDATION{mid}_SUMMARY.{ext}" for mid in ("", "_TESTSET", "_COMBINED") for ext in ("json", "md"))
+    both = json.loads((tmp_path / "defaults" / "VALIDATION_COMBINED_SUMMARY.json").read_text(encoding="utf-8"))
+    alone = json.loads((tmp_path / "defaults" / "VALIDATION_SUMMARY.json").read_text(encoding="utf-8"))
+    # per stratum the combined report repeats each part's own figures
+    assert both["human_human"]["test_set"] == rep["human_human"]["test_set"]
+    for stratum in ("core", "disputed", "lookalike", "quarantined", "update_only"):
+        assert both["human_human"][stratum] == alone["human_human"][stratum]
+    # overall, against the four files read as text: 14 rows, A and B differ on new:2 only
+    cells = {}
+    for who, paths in (("A", (a, ta)), ("B", (b, tb))):
+        for path in paths:
+            for r, row in _raw(path).items():
+                cells.setdefault(r, {})[who] = row
+    assert len(cells) == 14
+    for c in av.LABELS:
+        kept = [r for r in sorted(cells) if "unsure" not in (cells[r]["A"][c], cells[r]["B"][c])]
+        x, y = [cells[r]["A"][c] == "yes" for r in kept], [cells[r]["B"][c] == "yes" for r in kept]
+        h = both["human_human"]["all"][c]
+        assert (h["n"], h["n_used"]) == (14, len(kept))
+        assert h["agreement"] == pytest.approx(sum(u == v for u, v in zip(x, y)) / len(kept))
+        assert h["kappa"] == pytest.approx(_kappa(x, y))
+    assert both["human_human"]["all"]["update_conflict"]["n_used"] == 14
+    assert both["human_human"]["all"]["update_conflict"]["agreement"] == pytest.approx(13 / 14)
+    assert both["human_human"]["all"]["strict_conflict"]["n_used"] == 13
+    assert both["annotator"]["A"]["agreement_strata"]["n"] == alone["annotator"]["A"]["agreement_strata"]["n"] == 9
+
+    # what must not pass
+    o = ["--out-json", str(out / "x.json"), "--out-md", str(out / "x.md")]
+    with pytest.raises(SystemExit, match="do not have the same annotators"):
+        av.main(["score", *main, "--test-key", str(out / TS["key"]), "--test-sheet-a", str(ta), *o])
+    with pytest.raises(SystemExit, match="test set part, sheet A: review_ids differ"):
+        av.main(["score", "--test-key", str(out / TS["key"]), "--test-sheet-a", str(a), *o])
+    with pytest.raises(SystemExit, match="main part, sheet A: review_ids differ"):
+        av.main(["score", "--key", str(out / "validation_key.json"), "--sheet-a", str(ta), *o])
+    with pytest.raises(SystemExit, match="is the key of the test set part, not of the main part"):
+        av.main(["score", "--key", str(out / TS["key"]), "--sheet-a", str(ta), *o])
+    with pytest.raises(SystemExit, match="a second sheet without a first"):
+        av.main(["score", "--sheet-b", str(b), *o])
+    with pytest.raises(SystemExit, match="score needs --sheet-a"):
+        av.main(["score", *o])
+    assert not (out / "x.json").exists()

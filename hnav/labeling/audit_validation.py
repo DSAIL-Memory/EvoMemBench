@@ -2,10 +2,23 @@
 """Independent audit of the pair labels by two annotators: stage 5 of the annotation protocol.  [offline]
 
     python hnav/labeling/audit_validation.py build --rubric-en <file> --rubric-tr <file> [--dry-run]
+    python hnav/labeling/audit_validation.py build-test-set --pairs <pairs.jsonl> --rubric-en <file> --rubric-tr <file> [--dry-run]
     python hnav/labeling/audit_validation.py score --sheet-a <filled.csv> [--sheet-b <filled.csv>]
+    python hnav/labeling/audit_validation.py score --test-sheet-a <filled.csv> [--test-sheet-b <filled.csv>]
+    python hnav/labeling/audit_validation.py score --sheet-a .. --sheet-b .. --test-sheet-a .. --test-sheet-b ..
 
-``build`` draws the sample of ``paper/PROTOCOL_ANNOTATION.md`` and writes one
-blind sheet, a labelling page, and a key. Both annotators fill the same sheet,
+The validation has two parts, each with its own sheet, page and key, so that
+the first can be filled and scored before the second exists:
+
+    main        ``build``: validation_sheet.csv, validation_label.html,
+                validation_key.json; review ids V000, V001, ...
+    test set    ``build-test-set``: validation_testset_sheet.csv,
+                validation_testset_label.html, validation_testset_key.json;
+                review ids T000, T001, ...
+
+``build`` draws the sample of ``paper/PROTOCOL_ANNOTATION.md`` from the gold
+dataset. It never reads the test set: its ids, order and build id are the same
+whether or not the test-set part is built. Both annotators fill the same sheet,
 each alone. One row is one distinct sentence pair:
 
     disputed        every sentence pair on which the model's update_conflict
@@ -14,7 +27,17 @@ each alone. One row is one distinct sentence pair:
     lookalike       evaluation-set negatives at cosine >= 0.94, all sources "no"
     update_only     the released label and the model say yes, GPT-5 mini said no
     quarantined     GPT-5 mini said yes, the released label and the model say no
-    test_set        pairs of the new test set, if a file of them is given
+
+``build-test-set`` puts every pair of the new test set on a sheet of its own
+(stratum ``test_set``), in an order that carries nothing about the pairs. Its
+input is a JSONL file, one pair per line:
+
+    {"id": "...", "fact_a": "...", "fact_b": "...", "constructed_update": true,
+     "constructed_strict": true, "subset": "new"}
+
+``id``, the two sentences and ``constructed_update`` are required;
+``constructed_strict`` and ``subset`` are optional. The page is the same: the
+same rubric check, the same two questions and three answers, timing, languages.
 
 Outside ``disputed`` a sentence pair is eligible only if the model agrees with
 the released label on every pair id that carries its text, and no human has
@@ -38,6 +61,13 @@ computed over the pairs answered yes/no by the annotator, or by both annotators,
 that it concerns; the summary gives beside each the pairs used and the pairs
 left out because of an ``unsure``, counts the unsure answers per annotator and
 stratum, and lists their review ids.
+
+``score`` takes the sheets of the main part (``--sheet-a``, ``--sheet-b``,
+against ``--key``), of the test-set part (``--test-sheet-a``, ``--test-sheet-b``,
+against ``--test-key``), or of both. Given both, it scores the two parts as one
+set of rows, with the figures per stratum and overall; the annotators must then
+be the same in both parts. The three cases write to different files
+(VALIDATION_SUMMARY, VALIDATION_TESTSET_SUMMARY, VALIDATION_COMBINED_SUMMARY).
 
 The page cannot be built from a rubric that is still a draft: ``build`` refuses
 a rubric file that contains "DRAFT" or an open "[R" marker. Nothing here
@@ -77,8 +107,14 @@ STEM = "validation_sheet"
 SHEET = OUT / f"{STEM}.csv"
 PAGE = OUT / "validation_label.html"
 KEY = OUT / "validation_key.json"
-OUT_JSON = OUT / "VALIDATION_SUMMARY.json"
-OUT_MD = OUT / "VALIDATION_SUMMARY.md"
+TS_STEM = "validation_testset_sheet"
+TS_SHEET = OUT / f"{TS_STEM}.csv"
+TS_PAGE = OUT / "validation_testset_label.html"
+TS_KEY = OUT / "validation_testset_key.json"
+# part -> (sheet stem, page, key, review-id prefix)
+PARTS = {"main": (STEM, PAGE.name, KEY.name, "V"), "test_set": (TS_STEM, TS_PAGE.name, TS_KEY.name, "T")}
+SUMMARY_STEM = {"main": "VALIDATION_SUMMARY", "test_set": "VALIDATION_TESTSET_SUMMARY",
+                "both": "VALIDATION_COMBINED_SUMMARY"}
 
 SEED = 20261126
 LABELS = ["update_conflict", "strict_conflict"]
@@ -202,12 +238,12 @@ def _i18n(rubric_en: str, rubric_tr: str) -> dict:
     return out
 
 
-def render_page(blind: list[dict], lang: str, rubric_en: str, rubric_tr: str) -> str:
+def render_page(blind: list[dict], lang: str, rubric_en: str, rubric_tr: str, stem: str = STEM) -> str:
     i18n = _i18n(rubric_en, rubric_tr)
     data = {"build_id": build_id(blind), "rows": blind, "label_cols": LABELS, "sheet_cols": COLS,
             "lang": lang, "langs": sorted(i18n), "i18n": i18n}
     blob = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
-    return page_template().replace("__STEM__", STEM).replace("__DATA__", blob)
+    return page_template().replace("__STEM__", stem).replace("__DATA__", blob)
 
 
 # ── selection ────────────────────────────────────────────────────────────────
@@ -222,7 +258,7 @@ def _sources(g: dict, m: dict | None) -> dict:
 
 
 def select(gold: list[dict], model: dict[str, dict], disputed: dict[str, dict],
-           seen_pair_ids: set[str], extra: list[dict] | None = None, seed: int = SEED,
+           seen_pair_ids: set[str], seed: int = SEED,
            quotas: dict[str, int] | None = None) -> tuple[list[dict], dict]:
     """Rows of the validation sheet and, per stratum, how many were eligible and drawn.
 
@@ -274,20 +310,39 @@ def select(gold: list[dict], model: dict[str, dict], disputed: dict[str, dict],
                          "sources": _sources(g, model[g["pair_id"]]), "stage4": None})
         drawn[stratum] = {"eligible": len(pool), "requested": quotas.get(stratum, 0), "drawn": k}
 
-    for x in extra or []:
-        rows.append({"stratum": "test_set", "shown_pair_id": x["id"], "subset": x.get("subset", "new"),
-                     "fact_a": x["fact_a"], "fact_b": x["fact_b"], "pair_ids": [x["id"]],
-                     "sources": {"constructed_update": bool(x["constructed_update"]),
-                                 "constructed_strict": x.get("constructed_strict")},
-                     "stage4": None})
-    if extra:
-        drawn["test_set"] = {"eligible": len(extra), "requested": len(extra), "drawn": len(extra)}
-
     rows.sort(key=lambda r: (r["stratum"], r["shown_pair_id"]))
     rng.shuffle(rows)                               # review_id order carries no stratum
     for i, r in enumerate(rows):
         r["review_id"] = f"V{i:03d}"
     return rows, drawn
+
+
+def select_test_set(pairs: list[dict], seed: int = SEED) -> tuple[list[dict], dict]:
+    """Rows of the test-set sheet: every pair of the file, shuffled, numbered T000, T001, ..."""
+    rows, ids, texts = [], set(), set()
+    for n, x in enumerate(pairs, start=1):
+        for field in ("id", "fact_a", "fact_b"):
+            if not isinstance(x.get(field), str) or not x[field].strip():
+                raise SystemExit(f"test-set pair {n}: {field!r} is missing or empty")
+        if not isinstance(x.get("constructed_update"), bool):
+            raise SystemExit(f"test-set pair {n} ({x['id']}): 'constructed_update' must be true or false")
+        if x.get("constructed_strict") is not None and not isinstance(x["constructed_strict"], bool):
+            raise SystemExit(f"test-set pair {n} ({x['id']}): 'constructed_strict' must be true, false or absent")
+        text = frozenset((x["fact_a"], x["fact_b"]))
+        if x["id"] in ids or text in texts:
+            raise SystemExit(f"test-set pair {n} ({x['id']}): the id or the sentence pair occurs twice")
+        ids.add(x["id"])
+        texts.add(text)
+        rows.append({"stratum": "test_set", "shown_pair_id": x["id"], "subset": x.get("subset", "new"),
+                     "fact_a": x["fact_a"], "fact_b": x["fact_b"], "pair_ids": [x["id"]],
+                     "sources": {"constructed_update": x["constructed_update"],
+                                 "constructed_strict": x.get("constructed_strict")},
+                     "stage4": None})
+    rows.sort(key=lambda r: r["shown_pair_id"])
+    random.Random(seed).shuffle(rows)
+    for i, r in enumerate(rows):
+        r["review_id"] = f"T{i:03d}"
+    return rows, {"test_set": {"eligible": len(rows), "requested": len(rows), "drawn": len(rows)}}
 
 
 # ── sheets ───────────────────────────────────────────────────────────────────
@@ -338,6 +393,40 @@ def read_sheet(path: pathlib.Path) -> dict[str, dict]:
 
 # ── build ────────────────────────────────────────────────────────────────────
 
+def _write_part(part: str, rows: list[dict], drawn: dict, args) -> int:
+    """Print the strata; unless it is a dry run, write the part's key, sheet and page."""
+    stem, page, key, _ = PARTS[part]
+    print(f"validation sample ({part.replace('_', ' ')} part): {len(rows)} sentence pairs")
+    for s, d in drawn.items():
+        note = "" if d["drawn"] == d["requested"] else "  <-- fewer than requested"
+        print(f"  {s}: eligible {d['eligible']}, requested {d['requested']}, drawn {d['drawn']}{note}")
+    if args.dry_run:
+        print("dry run: nothing written")
+        return 0
+
+    texts = {}
+    for name, p in (("en", args.rubric_en), ("tr", args.rubric_tr)):
+        if not p:
+            raise SystemExit("build needs --rubric-en and --rubric-tr (the approved rubric)")
+        texts[name] = check_rubric(pathlib.Path(p).read_text(encoding="utf-8"), p)
+    blind = blind_rows(rows)
+    out = pathlib.Path(args.out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / key).write_text(json.dumps({
+        "what": "review_id -> sentence pair, stratum and machine labels; not opened by an "
+                "annotator before both sheets are frozen",
+        "part": part, "seed": args.seed, "build_id": build_id(blind), "n_rows": len(rows),
+        "strata": drawn,
+        "rows": {r["review_id"]: {k: r[k] for k in ("stratum", "shown_pair_id", "pair_ids",
+                                                    "sources", "stage4")} for r in rows}},
+        indent=1, ensure_ascii=False), encoding="utf-8")
+    write_sheet(out / f"{stem}.csv", blind)
+    (out / page).write_text(render_page(blind, args.lang, texts["en"], texts["tr"], stem),
+                            encoding="utf-8")
+    print(f"wrote {out / (stem + '.csv')}, {out / page}, {out / key}")
+    return 0
+
+
 def build(args) -> int:
     gold = list(read_jsonl(pathlib.Path(args.gold)))
     model = read_model(pathlib.Path(args.model_labels))
@@ -356,36 +445,13 @@ def build(args) -> int:
         for rid, v in json.loads(rk.read_text(encoding="utf-8"))["rows"].items():
             disputed[rid] = {"shown_pair_id": v["shown_pair_id"], "update_conflict": stage4.get(rid)}
             seen |= {p["pair_id"] for p in v["pairs"]}
-    extra = list(read_jsonl(pathlib.Path(args.extra))) if args.extra else None
-    rows, drawn = select(gold, model, disputed, seen, extra, seed=args.seed)
-    print(f"validation sample: {len(rows)} sentence pairs")
-    for s, d in drawn.items():
-        note = "" if d["drawn"] == d["requested"] else "  <-- fewer than requested"
-        print(f"  {s}: eligible {d['eligible']}, requested {d['requested']}, drawn {d['drawn']}{note}")
-    if args.dry_run:
-        print("dry run: nothing written")
-        return 0
+    rows, drawn = select(gold, model, disputed, seen, seed=args.seed)
+    return _write_part("main", rows, drawn, args)
 
-    texts = {}
-    for name, p in (("en", args.rubric_en), ("tr", args.rubric_tr)):
-        if not p:
-            raise SystemExit("build needs --rubric-en and --rubric-tr (the approved rubric)")
-        texts[name] = check_rubric(pathlib.Path(p).read_text(encoding="utf-8"), p)
-    blind = blind_rows(rows)
-    out = pathlib.Path(args.out_dir)
-    out.mkdir(parents=True, exist_ok=True)
-    (out / KEY.name).write_text(json.dumps({
-        "what": "review_id -> sentence pair, stratum and machine labels; not opened by an "
-                "annotator before both sheets are frozen",
-        "seed": args.seed, "build_id": build_id(blind), "n_rows": len(rows), "strata": drawn,
-        "rows": {r["review_id"]: {k: r[k] for k in ("stratum", "shown_pair_id", "pair_ids",
-                                                    "sources", "stage4")} for r in rows}},
-        indent=1, ensure_ascii=False), encoding="utf-8")
-    write_sheet(out / SHEET.name, blind)
-    (out / PAGE.name).write_text(render_page(blind, args.lang, texts["en"], texts["tr"]),
-                                 encoding="utf-8")
-    print(f"wrote {out / SHEET.name}, {out / PAGE.name}, {out / KEY.name}")
-    return 0
+
+def build_test_set(args) -> int:
+    rows, drawn = select_test_set(list(read_jsonl(pathlib.Path(args.pairs))), seed=args.seed)
+    return _write_part("test_set", rows, drawn, args)
 
 
 # ── score ────────────────────────────────────────────────────────────────────
@@ -535,6 +601,10 @@ def _f(x, nd=3):
 
 def render_md(rep: dict) -> str:
     L = ["# Label validation by two annotators — summary", ""]
+    if "parts" in rep:
+        L.append("- parts scored: " + "; ".join(
+            f"{name.replace('_', ' ')} ({v['n_rows']} pairs, build {v['build_id']})"
+            for name, v in rep["parts"].items()))
     L.append(f"- sentence pairs: {rep['n_rows']} {rep['by_stratum_n']}; annotators: {rep['annotators']}")
     L.append("- Both annotators are authors. The gold dataset is unchanged.")
     L.append("- An annotator who cannot tell answers `unsure`. A pair has a human label on a field "
@@ -611,16 +681,66 @@ def render_md(rep: dict) -> str:
     return "\n".join(L)
 
 
+def merge_parts(parts: dict[str, tuple[dict, dict, dict | None]]) -> tuple[dict, dict, dict | None]:
+    """One key and one sheet per annotator from several parts, each (key rows, sheet A, sheet B or None).
+
+    A part's sheets are checked against that part's key first, so a sheet filled
+    for one part is never excused by rows of the other.
+    """
+    key: dict = {}
+    sheet_a: dict = {}
+    sheet_b: dict | None = {}
+    two = {name: p[2] is not None for name, p in parts.items()}
+    if len(set(two.values())) > 1:
+        raise SystemExit(f"the parts do not have the same annotators (second sheet given: {two}); "
+                         f"score them together only with the same annotators in each")
+    for name, (rows, a, b) in parts.items():
+        for who, sh in (("A", a), ("B", b)):
+            if sh is not None and set(sh) != set(rows):
+                extra, missing = sorted(set(sh) - set(rows)), sorted(set(rows) - set(sh))
+                raise SystemExit(f"{name.replace('_', ' ')} part, sheet {who}: review_ids differ from "
+                                 f"the key (extra {extra[:5]}, missing {missing[:5]})")
+        clash = sorted(set(key) & set(rows))
+        if clash:
+            raise SystemExit(f"review ids occur in two parts: {clash[:5]}")
+        key.update(rows)
+        sheet_a.update(a)
+        if b is None:
+            sheet_b = None
+        else:
+            sheet_b.update(b)
+    return key, sheet_a, sheet_b
+
+
 def score(args) -> int:
-    key_doc = json.loads(pathlib.Path(args.key).read_text(encoding="utf-8"))
-    a = read_sheet(pathlib.Path(args.sheet_a))
-    b = read_sheet(pathlib.Path(args.sheet_b)) if args.sheet_b else None
-    rep = score_sheets(key_doc["rows"], a, b)
-    rep["build_id"] = key_doc.get("build_id")
-    pathlib.Path(args.out_json).write_text(json.dumps(rep, indent=1, ensure_ascii=False), encoding="utf-8")
-    pathlib.Path(args.out_md).write_text(render_md(rep), encoding="utf-8")
-    print(f"scored {rep['n_rows']} sentence pairs, {rep['annotators']} annotator(s); "
-          f"wrote {args.out_md}, {args.out_json}")
+    given = {"main": (args.key, args.sheet_a, args.sheet_b),
+             "test_set": (args.test_key, args.test_sheet_a, args.test_sheet_b)}
+    parts, info = {}, {}
+    for name, (key_path, a, b) in given.items():
+        if not a:
+            if b:
+                raise SystemExit(f"{name.replace('_', ' ')} part: a second sheet without a first")
+            continue
+        key_doc = json.loads(pathlib.Path(key_path).read_text(encoding="utf-8"))
+        if key_doc.get("part", name) != name:
+            raise SystemExit(f"{key_path} is the key of the {key_doc['part'].replace('_', ' ')} part, "
+                             f"not of the {name.replace('_', ' ')} part")
+        parts[name] = (key_doc["rows"], read_sheet(pathlib.Path(a)),
+                       read_sheet(pathlib.Path(b)) if b else None)
+        info[name] = {"build_id": key_doc.get("build_id"), "n_rows": len(key_doc["rows"])}
+    if not parts:
+        raise SystemExit("score needs --sheet-a (main part), --test-sheet-a (test-set part), or both")
+    rep = score_sheets(*merge_parts(parts))
+    which = "both" if len(parts) == 2 else next(iter(parts))
+    rep["scored"], rep["parts"] = which, info
+    if which != "both":
+        rep["build_id"] = info[which]["build_id"]
+    out_json = pathlib.Path(args.out_json or OUT / f"{SUMMARY_STEM[which]}.json")
+    out_md = pathlib.Path(args.out_md or OUT / f"{SUMMARY_STEM[which]}.md")
+    out_json.write_text(json.dumps(rep, indent=1, ensure_ascii=False), encoding="utf-8")
+    out_md.write_text(render_md(rep), encoding="utf-8")
+    print(f"scored {rep['n_rows']} sentence pairs ({' + '.join(p.replace('_', ' ') for p in parts)}), "
+          f"{rep['annotators']} annotator(s); wrote {out_md}, {out_json}")
     return 0
 
 
@@ -635,7 +755,6 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--pilot-key", default=str(PILOT_KEY))
     b.add_argument("--review-key", default=str(REVIEW_KEY))
     b.add_argument("--review-sheet", default=str(REVIEW_SHEET))
-    b.add_argument("--extra", default=None, help="JSONL of test-set pairs to add as a stratum")
     b.add_argument("--rubric-en", default=None)
     b.add_argument("--rubric-tr", default=None)
     b.add_argument("--out-dir", default=str(OUT))
@@ -643,12 +762,24 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--lang", choices=sorted(I18N), default="en")
     b.add_argument("--dry-run", action="store_true", help="print the strata and write nothing")
     b.set_defaults(func=build)
+    t = sub.add_parser("build-test-set", help="the test-set pairs on a sheet, page and key of their own")
+    t.add_argument("--pairs", required=True, help="JSONL of test-set pairs (format in the module docstring)")
+    t.add_argument("--rubric-en", default=None)
+    t.add_argument("--rubric-tr", default=None)
+    t.add_argument("--out-dir", default=str(OUT))
+    t.add_argument("--seed", type=int, default=SEED)
+    t.add_argument("--lang", choices=sorted(I18N), default="en")
+    t.add_argument("--dry-run", action="store_true", help="print the count and write nothing")
+    t.set_defaults(func=build_test_set)
     s = sub.add_parser("score")
-    s.add_argument("--key", default=str(KEY))
-    s.add_argument("--sheet-a", required=True)
-    s.add_argument("--sheet-b", default=None)
-    s.add_argument("--out-json", default=str(OUT_JSON))
-    s.add_argument("--out-md", default=str(OUT_MD))
+    s.add_argument("--key", default=str(KEY), help="key of the main part")
+    s.add_argument("--sheet-a", default=None, help="main part, first annotator")
+    s.add_argument("--sheet-b", default=None, help="main part, second annotator")
+    s.add_argument("--test-key", default=str(TS_KEY), help="key of the test-set part")
+    s.add_argument("--test-sheet-a", default=None, help="test-set part, first annotator")
+    s.add_argument("--test-sheet-b", default=None, help="test-set part, second annotator")
+    s.add_argument("--out-json", default=None, help="default: VALIDATION[_TESTSET|_COMBINED]_SUMMARY.json")
+    s.add_argument("--out-md", default=None)
     s.set_defaults(func=score)
     args = ap.parse_args(argv)
     return args.func(args)
