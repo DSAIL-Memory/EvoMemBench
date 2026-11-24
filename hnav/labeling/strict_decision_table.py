@@ -662,7 +662,7 @@ def render_apply_md(s: dict) -> str:
     L.append(f"| **all** | | | {x['compared']} | {x['differ']} | {x['pending_not_compared']} |")
     for r in s["by_relation"]:
         x = v["by_relation"][r["relation"]]
-        L.append(f"| {r['group']}: {r['relation'].replace('|', '…')} | {r['label']} | {r['rule']} | "
+        L.append(f"| {r['group']}: {r['relation'].replace('|', '…')} | {r['label']} | {r['rule'].replace('|', ' / ')} | "
                  f"{x['compared']} | {x['differ']} | {x['pending_not_compared']} |")
     L.append("")
     return "\n".join(L)

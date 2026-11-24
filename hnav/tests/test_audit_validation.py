@@ -158,6 +158,17 @@ def test_page_asks_two_questions_and_records_time(world):
     assert all(set(r) == {"review_id", "subset", "fact_a", "fact_b"} for r in data["rows"])
     assert set(data["i18n"]["en"]["short"]) == set(data["i18n"]["tr"]["short"]) == set(av.LABELS)
     assert data["i18n"]["en"]["rubric"] == RUBRIC
+    for lang, word in (("en", "Unsure"), ("tr", "Emin değilim")):
+        assert data["i18n"][lang]["unsure"] == word
+        assert word.lower() in data["i18n"][lang]["sub"].lower()
+        assert word.lower() in data["i18n"][lang]["short"]["strict_conflict"].lower()
+    assert "yes/no/unsure" in data["i18n"]["tr"]["sub"]
+    for piece in ('["unsure", "u", L().unsure]', 'a[c] === "unsure"; });',
+                  'if (o[0] === "unsure") { a.strict_conflict = "unsure"; }',
+                  'else if (a[c] === "unsure") { delete a.strict_conflict; }',
+                  'if (c === "strict_conflict" && a.update_conflict === "unsure") { b.disabled = true; }'):
+        assert piece in page
+    assert "unsure" not in pilot.PAGE_TEMPLATE            # the pilot page keeps its two answers
     for piece in ("function tick()", "stamp(r.review_id);", 'c === "seconds"', 'c === "answered_at"',
                   "function go(i) { tick();", '"validation_sheet.filled.csv"', "visibilitychange"):
         assert piece in page
@@ -189,12 +200,16 @@ def _fill(out, name, update_of, strict_of, seconds=lambda p: 10.0, done=lambda p
         rows = list(csv.DictReader(f))
     for r in rows:
         k = key[r["review_id"]]
-        r["update_conflict"] = "yes" if update_of(k) else "no"
-        r["strict_conflict"] = "yes" if strict_of(k) else "no"
+        r["update_conflict"] = _cell(update_of(k))
+        r["strict_conflict"] = _cell(strict_of(k))
         r["seconds"] = "" if seconds(k["shown_pair_id"]) is None else seconds(k["shown_pair_id"])
         r["answered_at"] = done(k["shown_pair_id"])
     av.write_sheet(out / name, rows)
     return out / name
+
+
+def _cell(v):
+    return "unsure" if v is None else "yes" if v else "no"
 
 
 def _truth(k):
@@ -239,9 +254,10 @@ def test_score_matches_hand_computed_values(world):
     assert rep["both_annotators"]["agreement_strata_both_contradict"]["review_ids"] == [rid["sh_6k:c0"]]
     assert rep["both_annotators"]["agreement_strata_both_contradict"]["error_rate"]["n"] == 9
 
-    assert A["disputed"] == {"n": 3, "sides_with_released_label": 0, "sides_with_model": 3}
-    assert B["disputed"] == {"n": 3, "sides_with_released_label": 1, "sides_with_model": 2}
-    assert rep["both_annotators"]["disputed"] == {"n": 3, "annotators_agree": 2,
+    full = {"n": 3, "n_used": 3, "n_excluded_unsure": 0}
+    assert A["disputed"] == {**full, "sides_with_released_label": 0, "sides_with_model": 3}
+    assert B["disputed"] == {**full, "sides_with_released_label": 1, "sides_with_model": 2}
+    assert rep["both_annotators"]["disputed"] == {**full, "annotators_agree": 2,
                                                   "sides_with_released_label": 0, "sides_with_model": 2}
 
     # A against the released label: 9 agreement rows minus 2, plus 0 of 3 disputed = 7 of 12
@@ -265,7 +281,24 @@ def test_score_matches_hand_computed_values(world):
     assert t["total_minutes"] == pytest.approx(round(122 / 60, 1))
     assert t["rows_without_completion_time"] == 1
     md = (out / "S.md").read_text(encoding="utf-8")
-    assert "| all | update_conflict | 14 |" in md and "## Annotator B" in md
+    assert "| all | update_conflict | 14 | 14 | 0 |" in md and "## Annotator B" in md
+
+    # no unsure answer anywhere: every figure rests on all of its rows, as before the third answer
+    assert rep["unsure"]["review_ids"] == []
+    for c in av.LABELS:
+        assert rep["human_label"][c]["none_because_unsure"] == []
+        for name in "AB":
+            u = rep["unsure"]["by_field"][c]["by_annotator"][name]
+            assert u["n"] == 0 and set(u["by_stratum"].values()) == {0} and u["review_ids"] == []
+        for group, n in [("all", 14)] + list(rep["by_stratum_n"].items()):
+            h = rep["human_human"][group][c]
+            assert (h["n"], h["n_used"], h["n_excluded_unsure"]) == (n, n, 0)
+            assert h["unsure"] == {"A_only": 0, "B_only": 0, "both": 0}
+    xs, ys = [sa[r]["strict_conflict"] for r in ids], [sb[r]["strict_conflict"] for r in ids]
+    assert rep["human_human"]["all"]["strict_conflict"]["kappa"] == pytest.approx(_kappa(xs, ys))
+    assert all(s["n_excluded_unsure"] == 0 for a in (A, B) for s in a["against_sources"].values())
+    assert (A["update_unsure"], A["strict_unsure"], B["update_unsure"], B["strict_unsure"]) == (0, 0, 0, 0)
+    assert A["agreement_strata"]["n"] == A["agreement_strata"]["n_used"] == 9
 
 
 def test_one_sheet_scores_alone_and_bad_sheets_are_rejected(world):
@@ -283,3 +316,140 @@ def test_one_sheet_scores_alone_and_bad_sheets_are_rejected(world):
     sheet["X1"] = sheet.pop("V000")
     with pytest.raises(SystemExit, match="review_ids differ"):
         av.score_sheets(key, sheet)
+
+
+# ── the third answer ─────────────────────────────────────────────────────────
+
+def test_reader_takes_unsure_and_nothing_else(world):
+    out = world(extra=False)
+    ok = _fill(out, "u.csv", lambda k: None if k["stratum"] == "core" else _truth(k),
+               lambda k: None if k["stratum"] in ("core", "lookalike") else False)
+    sheet = av.read_sheet(ok)
+    key = _key(out)["rows"]
+    assert {key[r]["stratum"] for r, v in sheet.items() if v["update_conflict"] is None} == {"core"}
+    assert {key[r]["stratum"] for r, v in sheet.items() if v["strict_conflict"] is None} == {"core", "lookalike"}
+    assert all(v["update_conflict"] in (True, False) for r, v in sheet.items() if key[r]["stratum"] != "core")
+    text = ok.read_text(encoding="utf-8")
+    for bad in ("maybe", "", "n/a", "unsure?", "emin değilim"):
+        (out / "bad.csv").write_text(text.replace(",unsure,unsure,", f",unsure,{bad},", 1), encoding="utf-8")
+        with pytest.raises(SystemExit, match=r"strict_conflict: expected yes/no/unsure"):
+            av.read_sheet(out / "bad.csv")
+    # strict_conflict is not asked of a pair whose update_conflict is unsure
+    for given in ("yes", "no"):
+        (out / "bad.csv").write_text(text.replace(",unsure,unsure,", f",unsure,{given},", 1), encoding="utf-8")
+        with pytest.raises(SystemExit, match="update_conflict is unsure, so strict_conflict is not asked"):
+            av.read_sheet(out / "bad.csv")
+    (out / "caps.csv").write_text(text.replace(",unsure,unsure,", ", Unsure ,UNSURE,", 1), encoding="utf-8")
+    assert av.read_sheet(out / "caps.csv") == sheet
+
+
+def _raw(path):
+    with open(path, newline="", encoding="utf-8") as f:
+        return {r["review_id"]: r for r in csv.DictReader(f)}
+
+
+def test_unsure_rows_leave_every_figure_and_are_counted(world):
+    out = world(extra=False)                              # 3 disputed, 4 core, 2 lookalike, 2 update-only, 1 quarantined
+    key = _key(out)["rows"]
+    rid = {v["shown_pair_id"]: r for r, v in key.items()}
+    model_or_truth = lambda k: k["sources"]["model_update"] if k["stratum"] == "disputed" else _truth(k)
+    # A: unsure about update on c0 and n0 (strict is then not asked), about strict alone on c1
+    a_upd = lambda k: None if k["shown_pair_id"] in ("sh_6k:c0", "sh_6k:n0") else model_or_truth(k)
+    a_str = lambda k: (None if a_upd(k) is None or k["shown_pair_id"] == "sh_6k:c1"
+                       else a_upd(k) and k["stratum"] == "core")
+    # B: unsure about update on n0 and f0; says no on c2 against every source
+    b_upd = lambda k: (None if k["shown_pair_id"] in ("sh_6k:n0", "sh_6k:f0")
+                       else False if k["shown_pair_id"] == "sh_6k:c2" else model_or_truth(k))
+    b_str = lambda k: None if b_upd(k) is None else bool(b_upd(k)) and k["shown_pair_id"] != "sh_6k:c3"
+    a, b = _fill(out, "a.csv", a_upd, a_str), _fill(out, "b.csv", b_upd, b_str)
+    assert av.main(["score", "--key", str(out / "validation_key.json"), "--sheet-a", str(a),
+                    "--sheet-b", str(b), "--out-json", str(out / "S.json"),
+                    "--out-md", str(out / "S.md")]) == 0
+    rep = json.loads((out / "S.json").read_text(encoding="utf-8"))
+
+    # the independent computation: read the two files as text, drop a row if either cell is "unsure"
+    ra, rb = _raw(a), _raw(b)
+    for c, n_left in (("update_conflict", 9), ("strict_conflict", 8)):
+        for group in ["all"] + sorted(set(v["stratum"] for v in key.values())):
+            rows = [r for r in sorted(key) if group in ("all", key[r]["stratum"])]
+            kept = [r for r in rows if "unsure" not in (ra[r][c], rb[r][c])]
+            x, y = [ra[r][c] == "yes" for r in kept], [rb[r][c] == "yes" for r in kept]
+            h = rep["human_human"][group][c]
+            assert (h["n"], h["n_used"], h["n_excluded_unsure"]) == (len(rows), len(kept), len(rows) - len(kept))
+            assert sum(h["table_A_B"].values()) == len(kept)
+            if kept:
+                assert h["agreement"] == pytest.approx(sum(u == v for u, v in zip(x, y)) / len(kept))
+            px, py = (sum(x) / len(x), sum(y) / len(y)) if kept else (0, 0)
+            if len(kept) >= 2 and px * py + (1 - px) * (1 - py) < 1:
+                assert h["kappa"] == pytest.approx(_kappa(x, y))
+            else:
+                assert h["kappa"] is None
+            if group == "all":
+                assert len(kept) == n_left and h["kappa"] is not None
+    # read off by hand: update loses c0 (A), n0 (both), f0 (B); of the 9 left only c2 differs
+    hu = rep["human_human"]["all"]["update_conflict"]
+    assert hu["unsure"] == {"A_only": 1, "B_only": 1, "both": 1}
+    assert hu["agreement"] == pytest.approx(8 / 9)
+    assert hu["table_A_B"] == {"TT": 4, "TF": 1, "FT": 0, "FF": 4}
+    assert hu["kappa"] == pytest.approx((8 / 9 - (5 / 9 * 4 / 9 + 4 / 9 * 5 / 9)) / (1 - (5 / 9 * 4 / 9 + 4 / 9 * 5 / 9)))
+    assert rep["human_human"]["all"]["strict_conflict"]["unsure"] == {"A_only": 2, "B_only": 1, "both": 1}
+
+    u = rep["unsure"]
+    assert u["review_ids"] == sorted(rid[p] for p in ("sh_6k:c0", "sh_6k:c1", "sh_6k:n0", "sh_6k:f0"))
+    zero = {"core": 0, "disputed": 0, "lookalike": 0, "quarantined": 0, "update_only": 0}
+    per = u["by_field"]["update_conflict"]["by_annotator"]
+    assert (per["A"]["n"], per["A"]["by_stratum"]) == (2, {**zero, "core": 1, "lookalike": 1})
+    assert (per["B"]["n"], per["B"]["by_stratum"]) == (2, {**zero, "lookalike": 1, "update_only": 1})
+    assert per["A"]["review_ids"] == sorted([rid["sh_6k:c0"], rid["sh_6k:n0"]])
+    assert u["by_field"]["update_conflict"]["review_ids"] == sorted(rid[p] for p in ("sh_6k:c0", "sh_6k:n0", "sh_6k:f0"))
+    per = u["by_field"]["strict_conflict"]["by_annotator"]
+    assert (per["A"]["n"], per["A"]["by_stratum"], per["A"]["of_which_update_unsure"]) == (
+        3, {**zero, "core": 2, "lookalike": 1}, 2)
+    assert (per["B"]["n"], per["B"]["by_stratum"], per["B"]["of_which_update_unsure"]) == (
+        2, {**zero, "lookalike": 1, "update_only": 1}, 2)
+
+    # a human label exists only where both answered yes/no
+    hl = rep["human_label"]
+    assert hl["update_conflict"]["none_because_unsure"] == sorted(rid[p] for p in ("sh_6k:c0", "sh_6k:n0", "sh_6k:f0"))
+    assert hl["strict_conflict"]["none_because_unsure"] == u["review_ids"]
+    assert hl["update_conflict"]["by_stratum"]["all"] == {"n": 12, "n_used": 9, "n_excluded_unsure": 3, "both_agree": 8}
+    assert hl["update_conflict"]["by_stratum"]["lookalike"] == {"n": 2, "n_used": 1, "n_excluded_unsure": 1, "both_agree": 1}
+    assert hl["strict_conflict"]["by_stratum"]["core"] == {"n": 4, "n_used": 2, "n_excluded_unsure": 2, "both_agree": 0}
+
+    # each annotator against the machine sources and the agreed label: own yes/no answers only
+    A, B = rep["annotator"]["A"], rep["annotator"]["B"]
+    g = A["against_sources"]["update_conflict vs gold_update"]       # 7 agreement rows right, 0 of 3 disputed
+    assert (g["n"], g["k"], g["n_excluded_unsure"]) == (10, 7, 2)
+    g = A["against_sources"]["strict_conflict vs gold_strict"]       # wrong only on c4: core, A says no
+    assert (g["n"], g["k"], g["n_excluded_unsure"]) == (9, 8, 3)
+    g = B["against_sources"]["update_conflict vs model_update"]      # everything but c2
+    assert (g["n"], g["k"], g["n_excluded_unsure"]) == (10, 9, 2)
+    assert A["agreement_strata"] == {"n": 9, "n_used": 7, "n_excluded_unsure": 2, "contradicts_agreed_label": [],
+                                     "error_rate": {"n": 7, "k": 0, "rate": 0.0, "wilson95": pytest.approx(list(wilson(0, 7)))}}
+    assert B["agreement_strata"]["contradicts_agreed_label"] == [rid["sh_6k:c2"]]
+    assert B["agreement_strata"]["error_rate"]["n"] == 7
+    assert (A["update_unsure"], A["strict_unsure"], A["update_yes"], A["strict_yes"]) == (2, 3, 6, 2)   # yes: c1 c2 c3, f0 f1, q1
+    both = rep["both_annotators"]["agreement_strata_both_contradict"]
+    assert (both["n"], both["n_used"], both["n_excluded_unsure"], both["review_ids"]) == (9, 6, 3, [])
+    assert A["disputed"] == {"n": 3, "n_used": 3, "n_excluded_unsure": 0,
+                             "sides_with_released_label": 0, "sides_with_model": 3}
+
+    md = (out / "S.md").read_text(encoding="utf-8")
+    assert "| all | update_conflict | 12 | 9 | 3 |" in md and "| all | strict_conflict | 12 | 8 | 4 |" in md
+    assert "| A | strict_conflict | 3 | 2 | 0 | 1 | 0 | 0 |" in md       # core, disputed, lookalike, ...
+    assert "Human label on update_conflict: possible on 9 of 12 pairs (3 have none" in md
+    assert f"({len(u['review_ids'])}): {', '.join(u['review_ids'])}." in md
+    assert "| update_conflict vs gold_update | 10 | 7 |" in md
+
+    # one sheet alone: unsure counted, nothing claimed about a human label
+    solo = av.score_sheets(key, av.read_sheet(a))
+    assert "human_label" not in solo and solo["unsure"]["review_ids"] == sorted(
+        rid[p] for p in ("sh_6k:c0", "sh_6k:c1", "sh_6k:n0"))
+    # an unsure answer on a disputed row leaves that row out of the count of sides
+    c = _fill(out, "c.csv", lambda k: None if k["shown_pair_id"] == "sh_6k:q1" else model_or_truth(k),
+              lambda k: None if k["shown_pair_id"] == "sh_6k:q1" else False)
+    r3 = av.score_sheets(key, av.read_sheet(c), av.read_sheet(b))
+    assert r3["annotator"]["A"]["disputed"] == {"n": 3, "n_used": 2, "n_excluded_unsure": 1,
+                                                "sides_with_released_label": 0, "sides_with_model": 2}
+    assert r3["both_annotators"]["disputed"] == {"n": 3, "n_used": 2, "n_excluded_unsure": 1, "annotators_agree": 2,
+                                                 "sides_with_released_label": 0, "sides_with_model": 2}

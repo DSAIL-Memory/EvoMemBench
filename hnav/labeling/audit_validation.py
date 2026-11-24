@@ -22,10 +22,22 @@ labelled it before. The page asks two questions, update_conflict and
 strict_conflict, and records the seconds spent on each pair and the time the
 pair was completed; both go into the exported file.
 
+Each question takes one of three answers: ``yes``, ``no`` or ``unsure``. An
+annotator who cannot tell (for example does not know whether one value contains
+the other) answers ``unsure``, and a pair on which either annotator is unsure
+about a field gets no human label on that field. strict_conflict is asked only
+of update conflicts: after ``no`` on update_conflict the annotator answers
+``no``, as before; after ``unsure`` the page does not ask it at all and stores
+``unsure`` for it, and the sheet reader rejects a file that says otherwise.
+
 ``score`` gives Cohen's kappa between the annotators, each annotator's agreement
 with every machine source, the number of agreement-stratum rows on which a
 human contradicts the agreed label with an upper bound, whom the annotators
-side with on the disputed rows, and the timing.
+side with on the disputed rows, and the timing. Every one of these figures is
+computed over the pairs answered yes/no by the annotator, or by both annotators,
+that it concerns; the summary gives beside each the pairs used and the pairs
+left out because of an ``unsure``, counts the unsure answers per annotator and
+stratum, and lists their review ids.
 
 The page cannot be built from a rubric that is still a draft: ``build`` refuses
 a rubric file that contains "DRAFT" or an open "[R" marker. Nothing here
@@ -106,7 +118,24 @@ _PATCHES = [
      "  });\n"
      "  window.addEventListener(\"beforeunload\", function () { if (shownAt) { tick(); } });\n"),
     ("          a[c] = o[0];\n          save();\n",
+     "          // strict_conflict is not asked of a pair whose update_conflict is unsure\n"
+     "          if (c === \"update_conflict\") {\n"
+     "            if (o[0] === \"unsure\") { a.strict_conflict = \"unsure\"; }\n"
+     "            else if (a[c] === \"unsure\") { delete a.strict_conflict; }\n"
+     "          }\n"
      "          a[c] = o[0];\n          stamp(r.review_id);\n          save();\n"),
+    # a third answer, "unsure"
+    ("    return cols.every(function (c) { return a[c] === \"yes\" || a[c] === \"no\"; });\n",
+     "    return cols.every(function (c) { return a[c] === \"yes\" || a[c] === \"no\" || a[c] === \"unsure\"; });\n"),
+    ("      [[\"yes\", \"y\", L().yes], [\"no\", \"n\", L().no]].forEach(function (o) {\n",
+     "      [[\"yes\", \"y\", L().yes], [\"no\", \"n\", L().no], [\"unsure\", \"u\", L().unsure]].forEach(function (o) {\n"),
+    ("        b.setAttribute(\"aria-label\", c + \": \" + o[2]);\n",
+     "        b.setAttribute(\"aria-label\", c + \": \" + o[2]);\n"
+     "        if (c === \"strict_conflict\" && a.update_conflict === \"unsure\") { b.disabled = true; }\n"),
+    (".yn button[aria-pressed=\"true\"].n{background:var(--no);border-color:var(--no);color:#fff}\n",
+     ".yn button[aria-pressed=\"true\"].n{background:var(--no);border-color:var(--no);color:#fff}\n"
+     ".yn button[aria-pressed=\"true\"].u{background:var(--muted);border-color:var(--muted);color:var(--on)}\n"
+     ".yn button:disabled{opacity:.55;cursor:default}\n"),
     ("  function go(i) { at = Math.max(0, Math.min(rows.length - 1, i)); render(); window.scrollTo(0, 0); }\n",
      "  function go(i) { tick(); at = Math.max(0, Math.min(rows.length - 1, i)); render(); window.scrollTo(0, 0); }\n"),
     ("    var lines = [sheetCols.join(\",\")];\n",
@@ -142,26 +171,34 @@ def _i18n(rubric_en: str, rubric_tr: str) -> dict:
     out["en"].update({
         "title": "Label validation: blind labelling",
         "sub": "Answer two questions for every pair. Do not check whether either sentence is true "
-               "in the real world. Work alone; the page records the time spent on each pair.",
+               "in the real world. Work alone; the page records the time spent on each pair. "
+               "Answer \"Unsure\" only when you cannot tell, for example when you do not know "
+               "whether one value contains the other; such a pair gets no human label.",
+        "unsure": "Unsure",
         "rubric": rubric_en})
     out["en"]["short"] = {
         "update_conflict": "Same entity, same attribute, same conditions, and two different values "
                            "(not two names for one value, neither containing the other). Whether "
                            "both could be true does not matter here.",
         "strict_conflict": "Only if the answer above is yes: the two sentences cannot both be true "
-                           "of this entity at the same time. If the answer above is no, answer no."}
+                           "of this entity at the same time. If the answer above is no, answer no. "
+                           "If the answer above is unsure, this question is not asked."}
     out["tr"].update({
         "title": "Etiket doğrulaması: kör etiketleme",
         "sub": "Her çift için iki soruyu yanıtlayın. Cümlelerin gerçek dünyada doğru olup "
                "olmadığını kontrol etmeyin. Tek başınıza çalışın; sayfa her çifte harcanan süreyi "
-               "kaydeder. Yanıtlar dosyaya İngilizce (yes/no) kaydedilir.",
+               "kaydeder. Yalnızca karar veremediğinizde, örneğin bir değerin diğerini kapsayıp "
+               "kapsamadığını bilmediğinizde \"Emin değilim\" deyin; böyle bir çift insan etiketi "
+               "almaz. Yanıtlar dosyaya İngilizce (yes/no/unsure) kaydedilir.",
+        "unsure": "Emin değilim",
         "rubric": rubric_tr})
     out["tr"]["short"] = {
         "update_conflict": "Aynı varlık, aynı özellik, aynı koşullar ve iki farklı değer (aynı "
                            "değerin iki adı değil, biri diğerini kapsamıyor). İkisinin birlikte "
                            "doğru olabilmesi burada önemli değil.",
         "strict_conflict": "Yalnızca yukarıdaki yanıt evetse: iki cümle bu varlık için aynı anda "
-                           "doğru olamaz. Yukarıdaki yanıt hayırsa hayır deyin."}
+                           "doğru olamaz. Yukarıdaki yanıt hayırsa hayır deyin. Yukarıdaki "
+                           "yanıt \"emin değilim\" ise bu soru sorulmaz."}
     return out
 
 
@@ -263,7 +300,11 @@ def write_sheet(path: pathlib.Path, rows: list[dict]) -> None:
             w.writerow({c: r.get(c, "") for c in COLS})
 
 
+ANSWERS = {"yes": True, "no": False, "unsure": None}
+
+
 def read_sheet(path: pathlib.Path) -> dict[str, dict]:
+    """review_id -> answers. A label is True (yes), False (no) or None (unsure)."""
     with open(path, newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         missing = [c for c in COLS if c not in (reader.fieldnames or [])]
@@ -277,9 +318,13 @@ def read_sheet(path: pathlib.Path) -> dict[str, dict]:
             rec = {}
             for c in LABELS:
                 v = (r.get(c) or "").strip().lower()
-                if v not in ("yes", "no"):
-                    raise SystemExit(f"{path}:{i}:{c}: expected yes/no, got {r.get(c)!r}")
-                rec[c] = v == "yes"
+                if v not in ANSWERS:
+                    raise SystemExit(f"{path}:{i}:{c}: expected yes/no/unsure, got {r.get(c)!r}")
+                rec[c] = ANSWERS[v]
+            if rec["update_conflict"] is None and rec["strict_conflict"] is not None:
+                raise SystemExit(f"{path}:{i}:strict_conflict: update_conflict is unsure, so "
+                                 f"strict_conflict is not asked and must be unsure too, got "
+                                 f"{r.get('strict_conflict')!r}")
             s = (r.get("seconds") or "").strip()
             try:
                 rec["seconds"] = float(s) if s else None
@@ -346,21 +391,30 @@ def build(args) -> int:
 # ── score ────────────────────────────────────────────────────────────────────
 
 def _rate(k: int, n: int) -> dict:
-    return {"n": n, "k": k, "rate": (k / n) if n else None, "wilson95": list(wilson(k, n))}
+    return {"n": n, "k": k, "rate": (k / n) if n else None, "wilson95": list(wilson(k, n)) if n else None}
 
 
 UPDATE_SOURCES = ["gold_update", "judge_update", "parser_same_key", "model_update", "constructed_update"]
 STRICT_SOURCES = ["gold_strict", "judge_strict", "model_strict_first_guideline", "constructed_strict"]
+UPD = "update_conflict"
+
+
+def _used(n_rows: int, n_used: int) -> dict:
+    """The denominator of a figure, spelled out: rows it could cover, rows used, rows left out."""
+    return {"n": n_rows, "n_used": n_used, "n_excluded_unsure": n_rows - n_used}
 
 
 def _against_sources(sheet: dict, key: dict, ids: list[str]) -> dict:
+    """Agreement with each machine source over this annotator's yes/no answers."""
     out = {}
     for field, names in (("update_conflict", UPDATE_SOURCES), ("strict_conflict", STRICT_SOURCES)):
         for name in names:
-            sel = [r for r in ids if key[r]["sources"].get(name) is not None]
-            if sel:
-                out[f"{field} vs {name}"] = _rate(
-                    sum(sheet[r][field] == bool(key[r]["sources"][name]) for r in sel), len(sel))
+            rows = [r for r in ids if key[r]["sources"].get(name) is not None]
+            sel = [r for r in rows if sheet[r][field] is not None]
+            if rows:
+                out[f"{field} vs {name}"] = dict(
+                    _rate(sum(sheet[r][field] == bool(key[r]["sources"][name]) for r in sel), len(sel)),
+                    n_excluded_unsure=len(rows) - len(sel))
     return out
 
 
@@ -372,8 +426,28 @@ def _timing(sheet: dict, ids: list[str]) -> dict:
             "rows_without_completion_time": sum(not sheet[r]["answered_at"] for r in ids)}
 
 
+def _unsure(sheets: dict[str, dict], key: dict, ids: list[str], strata: list[str]) -> dict:
+    """Who answered ``unsure`` where: per field, per annotator, per stratum, with the review ids."""
+    out = {"review_ids": sorted(r for r in ids
+                                if any(sh[r][c] is None for sh in sheets.values() for c in LABELS)),
+           "by_field": {}}
+    for c in LABELS:
+        per = {}
+        for name, sh in sheets.items():
+            u = [r for r in ids if sh[r][c] is None]
+            per[name] = {"n": len(u),
+                         "by_stratum": {s: sum(key[r]["stratum"] == s for r in u) for s in strata},
+                         "review_ids": u}
+            if c == "strict_conflict":      # not asked, as opposed to asked and answered unsure
+                per[name]["of_which_update_unsure"] = sum(sh[r][UPD] is None for r in u)
+        out["by_field"][c] = {"review_ids": sorted({r for a in per.values() for r in a["review_ids"]}),
+                              "by_annotator": per}
+    return out
+
+
 def score_sheets(key: dict[str, dict], sheet_a: dict[str, dict],
                  sheet_b: dict[str, dict] | None = None) -> dict:
+    """Every figure is over yes/no answers only; an ``unsure`` (None) leaves the pair out of it."""
     sheets = {"A": sheet_a} if sheet_b is None else {"A": sheet_a, "B": sheet_b}
     for name, sh in sheets.items():
         if set(sh) != set(key):
@@ -383,47 +457,69 @@ def score_sheets(key: dict[str, dict], sheet_a: dict[str, dict],
     ids = sorted(key)
     strata = sorted({key[r]["stratum"] for r in ids})
     rep: dict = {"n_rows": len(ids), "annotators": len(sheets),
-                 "by_stratum_n": dict(Counter(key[r]["stratum"] for r in ids)), "annotator": {}}
+                 "by_stratum_n": dict(Counter(key[r]["stratum"] for r in ids)),
+                 "unsure": _unsure(sheets, key, ids, strata), "annotator": {}}
 
     agree_ids = [r for r in ids if key[r]["stratum"] in AGREEMENT_STRATA]
     disputed_ids = [r for r in ids if key[r]["stratum"] == "disputed"]
     for name, sh in sheets.items():
-        contra = sorted(r for r in agree_ids
-                        if sh[r]["update_conflict"] != key[r]["sources"]["gold_update"])
-        with_gold = sum(sh[r]["update_conflict"] == key[r]["sources"]["gold_update"]
-                        for r in disputed_ids)
+        agree_used = [r for r in agree_ids if sh[r][UPD] is not None]
+        disputed_used = [r for r in disputed_ids if sh[r][UPD] is not None]
+        contra = sorted(r for r in agree_used if sh[r][UPD] != key[r]["sources"]["gold_update"])
+        with_gold = sum(sh[r][UPD] == key[r]["sources"]["gold_update"] for r in disputed_used)
         rep["annotator"][name] = {
-            "update_yes": sum(sh[r]["update_conflict"] for r in ids),
-            "strict_yes": sum(sh[r]["strict_conflict"] for r in ids),
+            "update_yes": sum(sh[r][UPD] is True for r in ids),
+            "update_unsure": sum(sh[r][UPD] is None for r in ids),
+            "strict_yes": sum(sh[r]["strict_conflict"] is True for r in ids),
+            "strict_unsure": sum(sh[r]["strict_conflict"] is None for r in ids),
             "strict_without_update": sorted(r for r in ids
-                                            if sh[r]["strict_conflict"] and not sh[r]["update_conflict"]),
+                                            if sh[r]["strict_conflict"] is True and sh[r][UPD] is False),
             "against_sources": _against_sources(sh, key, ids),
-            "agreement_strata": {"n": len(agree_ids), "contradicts_agreed_label": contra,
-                                 "error_rate": _rate(len(contra), len(agree_ids))},
-            "disputed": {"n": len(disputed_ids), "sides_with_released_label": with_gold,
-                         "sides_with_model": len(disputed_ids) - with_gold},
+            "agreement_strata": dict(_used(len(agree_ids), len(agree_used)),
+                                     contradicts_agreed_label=contra,
+                                     error_rate=_rate(len(contra), len(agree_used))),
+            "disputed": dict(_used(len(disputed_ids), len(disputed_used)),
+                             sides_with_released_label=with_gold,
+                             sides_with_model=len(disputed_used) - with_gold),
             "timing": _timing(sh, ids)}
 
     if sheet_b is not None:
+        def both(sel: list[str], c: str) -> list[str]:
+            return [r for r in sel if sheet_a[r][c] is not None and sheet_b[r][c] is not None]
+
+        by_group = [("all", ids)] + [(s, [r for r in ids if key[r]["stratum"] == s]) for s in strata]
         hh = {}
-        for group, sel in [("all", ids)] + [(s, [r for r in ids if key[r]["stratum"] == s]) for s in strata]:
+        for group, sel in by_group:
             hh[group] = {}
             for c in LABELS:
-                x, y = [sheet_a[r][c] for r in sel], [sheet_b[r][c] for r in sel]
-                hh[group][c] = {"n": len(sel), "agreement": agreement(x, y),
-                                "kappa": cohen_kappa(x, y), "table_A_B": table2x2(x, y)}
+                used = both(sel, c)
+                x, y = [sheet_a[r][c] for r in used], [sheet_b[r][c] for r in used]
+                hh[group][c] = dict(
+                    _used(len(sel), len(used)),
+                    unsure={"A_only": sum(sheet_a[r][c] is None and sheet_b[r][c] is not None for r in sel),
+                            "B_only": sum(sheet_a[r][c] is not None and sheet_b[r][c] is None for r in sel),
+                            "both": sum(sheet_a[r][c] is None and sheet_b[r][c] is None for r in sel)},
+                    agreement=agreement(x, y), kappa=cohen_kappa(x, y), table_A_B=table2x2(x, y))
         rep["human_human"] = hh
-        both_contra = sorted(r for r in agree_ids
-                             if sheet_a[r]["update_conflict"] == sheet_b[r]["update_conflict"]
-                             != key[r]["sources"]["gold_update"])
-        same = [r for r in disputed_ids if sheet_a[r]["update_conflict"] == sheet_b[r]["update_conflict"]]
-        with_gold = sum(sheet_a[r]["update_conflict"] == key[r]["sources"]["gold_update"] for r in same)
+        # A pair has a human label on a field only where both annotators answered yes/no.
+        rep["human_label"] = {}
+        for c in LABELS:
+            rep["human_label"][c] = {
+                "none_because_unsure": sorted(set(ids) - set(both(ids, c))),
+                "by_stratum": {g: dict(_used(len(sel), len(both(sel, c))),
+                                       both_agree=sum(sheet_a[r][c] == sheet_b[r][c] for r in both(sel, c)))
+                               for g, sel in by_group}}
+        agree_used, disputed_used = both(agree_ids, UPD), both(disputed_ids, UPD)
+        both_contra = sorted(r for r in agree_used
+                             if sheet_a[r][UPD] == sheet_b[r][UPD] != key[r]["sources"]["gold_update"])
+        same = [r for r in disputed_used if sheet_a[r][UPD] == sheet_b[r][UPD]]
+        with_gold = sum(sheet_a[r][UPD] == key[r]["sources"]["gold_update"] for r in same)
         rep["both_annotators"] = {
-            "agreement_strata_both_contradict": {"review_ids": both_contra,
-                                                 "error_rate": _rate(len(both_contra), len(agree_ids))},
-            "disputed": {"n": len(disputed_ids), "annotators_agree": len(same),
-                         "sides_with_released_label": with_gold,
-                         "sides_with_model": len(same) - with_gold}}
+            "agreement_strata_both_contradict": dict(
+                _used(len(agree_ids), len(agree_used)), review_ids=both_contra,
+                error_rate=_rate(len(both_contra), len(agree_used))),
+            "disputed": dict(_used(len(disputed_ids), len(disputed_used)), annotators_agree=len(same),
+                             sides_with_released_label=with_gold, sides_with_model=len(same) - with_gold)}
     return rep
 
 
@@ -441,22 +537,51 @@ def render_md(rep: dict) -> str:
     L = ["# Label validation by two annotators — summary", ""]
     L.append(f"- sentence pairs: {rep['n_rows']} {rep['by_stratum_n']}; annotators: {rep['annotators']}")
     L.append("- Both annotators are authors. The gold dataset is unchanged.")
+    L.append("- An annotator who cannot tell answers `unsure`. A pair has a human label on a field "
+             "only where both annotators answered yes or no. Every figure below is over yes/no "
+             "answers only: \"used\" is the number of pairs it rests on, \"excluded\" the number "
+             "left out because of an `unsure`. Do not quote a κ or a rate without its \"used\".")
+    L.append("")
+    u = rep["unsure"]
+    L.append("## Unsure answers")
+    L.append("")
+    strata = list(next(iter(u["by_field"][UPD]["by_annotator"].values()))["by_stratum"])
+    L.append("| annotator | field | unsure | " + " | ".join(strata) + " |")
+    L.append("| --- | --- | ---: | " + " | ".join("---:" for _ in strata) + " |")
+    for c in LABELS:
+        for name, a in u["by_field"][c]["by_annotator"].items():
+            L.append(f"| {name} | {c} | {a['n']} | " + " | ".join(str(a["by_stratum"][s]) for s in strata) + " |")
+    L.append("")
+    for name, a in u["by_field"]["strict_conflict"]["by_annotator"].items():
+        L.append(f"Annotator {name}: {a['of_which_update_unsure']} of the {a['n']} unsure strict_conflict "
+                 f"answers are pairs whose update_conflict was unsure, where the question is not asked.")
+    L.append(f"Pairs on which an annotator was unsure about either field ({len(u['review_ids'])}): "
+             f"{', '.join(u['review_ids']) or 'none'}.")
     L.append("")
     if "human_human" in rep:
         L.append("## Agreement between the annotators")
         L.append("")
-        L.append("| rows | field | n | agreement | κ |")
-        L.append("| --- | --- | ---: | ---: | ---: |")
+        L.append("Over the pairs both annotators answered yes or no on the field.")
+        L.append("")
+        L.append("| rows | field | pairs | used | excluded (unsure) | agreement | κ |")
+        L.append("| --- | --- | ---: | ---: | ---: | ---: | ---: |")
         for group, fields in rep["human_human"].items():
             for c, s in fields.items():
-                L.append(f"| {group} | {c} | {s['n']} | {_f(s['agreement'])} | {_f(s['kappa'])} |")
+                L.append(f"| {group} | {c} | {s['n']} | {s['n_used']} | {s['n_excluded_unsure']} | "
+                         f"{_f(s['agreement'])} | {_f(s['kappa'])} |")
         L.append("")
+        for c in LABELS:
+            h = rep["human_label"][c]["by_stratum"]["all"]
+            L.append(f"Human label on {c}: possible on {h['n_used']} of {h['n']} pairs "
+                     f"({h['n_excluded_unsure']} have none because of an unsure answer); the "
+                     f"annotators agree on {h['both_agree']} of the {h['n_used']}.")
         b = rep["both_annotators"]
         e, d = b["agreement_strata_both_contradict"], b["disputed"]
         L.append(f"Rows on which all machine sources agreed and both annotators contradict them: "
-                 f"{e['error_rate']['k']} of {e['error_rate']['n']} "
-                 f"(Wilson 95 % {_f(e['error_rate']['wilson95'])}).")
-        L.append(f"Disputed rows: the annotators agree on {d['annotators_agree']} of {d['n']}; there, "
+                 f"{e['error_rate']['k']} of {e['n_used']} used ({e['n_excluded_unsure']} of {e['n']} "
+                 f"excluded as unsure; Wilson 95 % {_f(e['error_rate']['wilson95'])}).")
+        L.append(f"Disputed rows: {d['n_used']} of {d['n']} used ({d['n_excluded_unsure']} excluded as "
+                 f"unsure); the annotators agree on {d['annotators_agree']} of them; there, "
                  f"{d['sides_with_released_label']} side with the released label and "
                  f"{d['sides_with_model']} with the model.")
         L.append("")
@@ -464,20 +589,24 @@ def render_md(rep: dict) -> str:
         L.append(f"## Annotator {name}")
         L.append("")
         t, g, d = a["timing"], a["agreement_strata"], a["disputed"]
-        L.append(f"- update_conflict yes on {a['update_yes']}, strict_conflict yes on {a['strict_yes']}; "
+        L.append(f"- update_conflict yes on {a['update_yes']}, unsure on {a['update_unsure']}; "
+                 f"strict_conflict yes on {a['strict_yes']}, unsure on {a['strict_unsure']}; "
                  f"strict without update on {len(a['strict_without_update'])} rows")
         L.append(f"- agreement strata: contradicts the agreed label on {g['error_rate']['k']} of "
-                 f"{g['n']} (Wilson 95 % {_f(g['error_rate']['wilson95'])})")
+                 f"{g['n_used']} used ({g['n_excluded_unsure']} of {g['n']} excluded as unsure; "
+                 f"Wilson 95 % {_f(g['error_rate']['wilson95'])})")
         L.append(f"- disputed rows: {d['sides_with_released_label']} with the released label, "
-                 f"{d['sides_with_model']} with the model, of {d['n']}")
+                 f"{d['sides_with_model']} with the model, of {d['n_used']} used "
+                 f"({d['n_excluded_unsure']} of {d['n']} excluded as unsure)")
         L.append(f"- time: median {_f(t['median_seconds'], 1)} s per pair over {t['rows_with_time']} "
                  f"rows, {_f(t['total_minutes'], 1)} min in all; {t['rows_under_3_seconds']} rows "
                  f"under 3 s; {t['rows_without_completion_time']} rows without a completion time")
         L.append("")
-        L.append("| comparison | n | agree | rate | Wilson 95 % |")
-        L.append("| --- | ---: | ---: | ---: | --- |")
+        L.append("| comparison | used | agree | rate | Wilson 95 % | excluded (unsure) |")
+        L.append("| --- | ---: | ---: | ---: | --- | ---: |")
         for k, s in a["against_sources"].items():
-            L.append(f"| {k} | {s['n']} | {s['k']} | {_f(s['rate'])} | {_f(s['wilson95'])} |")
+            L.append(f"| {k} | {s['n']} | {s['k']} | {_f(s['rate'])} | {_f(s['wilson95'])} | "
+                     f"{s['n_excluded_unsure']} |")
         L.append("")
     return "\n".join(L)
 
