@@ -1,0 +1,147 @@
+PAIR LABELS: ANNOTATOR INSTRUCTIONS (RUBRIC V2, 24 NOVEMBER 2026)
+
+You are shown pairs of sentences from a fact store. Each sentence says that a subject has a
+value for an attribute ("X is a citizen of Y", "The capital of X is Y"). Many sentences are
+false on purpose. Do not judge whether a sentence is true. Judge only how the two sentences
+relate. Work alone; do not consult the other annotator, any earlier sheet or any machine
+label.
+
+
+QUESTION 1: update_conflict
+
+Go through four checks. The answer is yes exactly when all four are yes: in a store that
+keeps one current value per entity and attribute, one sentence replaces the other's value.
+This is yes for an attribute that naturally has several values, too.
+
+1. Same entity? Compare the two subjects as they are written.
+   - The same name is the same entity, even when the name could belong to several real
+     things (two people called David Crane; "center" as a position in two sports).
+   - Two names are the same entity only when one is a spelling variant or the full form of
+     the other.
+   - A historical state and the present-day country are different entities (Kingdom of
+     England, England). Related places are different entities (London, Great Britain).
+   - The value on the right plays no part in this check.
+
+2. Same attribute? Compare what is being said about the subject.
+   - Two wordings are the same attribute when they necessarily say the same thing: "The
+     Prime Minister of X is" and "The name of the current head of the X government is";
+     "was written in the language of" and "The original language of ... is" (a work is
+     written in its original language; a translation is translated, not written).
+   - Two wordings that can name different things are different attributes: "head of state"
+     and "head of government" are different, even for a country where one person is both.
+   - A shared word does not make the same attribute: "was founded in the city of" and "was
+     founded by" are different.
+   - If you cannot tell whether two wordings say the same thing (a title such as "President
+     of X" beside "head of state in X"), answer UNSURE to the question.
+
+3. Same conditions? Yes, unless both sentences state qualifiers that exclude each other
+   (two different stated years, two stated places of validity). Do not infer a condition
+   from what you know about the values: "a citizen of ancient Rome" carries no stated
+   condition.
+
+4. Two different values? Compare the two values.
+   - Yes when they are different things, whether or not both could be true together: two
+     languages, two citizenships, two sports.
+   - No when they are the same value, or two names for the same value ("Catholicism",
+     "Catholic Church"; "football", "association football").
+   - No when one value contains the other. Containment means exactly one of: a part of
+     ("Europe", "Eurasia"), a kind of ("rock music", "hard rock"), a branch or denomination
+     of ("Christianity", "Methodism").
+   - Yes when the two values sit under a common parent without one containing the other
+     ("Catholic Church", "Methodism"; "punk rock", "alternative rock").
+   - If you do not know whether one value contains the other, do not guess: answer UNSURE
+     to the question and say why in the notes.
+
+
+QUESTION 2: strict_conflict
+
+Asked only when update_conflict is yes: can the two sentences both be true of the entity at
+the same time? If they cannot, answer yes. Decide it from the attribute, not from the two
+values.
+
+   - Yes when the attribute holds one value by definition: where someone was born or died,
+     where something was founded or created.
+   - Yes when the attribute holds one value at a time in the ordinary case, although a
+     second is conceivable: the capital, the holder of an office, the spouse, the continent,
+     the headquarters.
+   - No when several values are normal: citizenship, sport, religion, languages spoken,
+     authors, founders, employers, the language of a work, its first broadcaster.
+   - A value that could not be true of the entity on its own does not make a strict
+     conflict. "A citizen of ancient Rome", said of a living person, is false by itself
+     whatever the other sentence says. Ask only whether the two sentences exclude each
+     other.
+
+In no case judge whether either sentence is true of the real person or thing.
+
+
+ANSWERS
+
+Answer every pair; no blanks. The answers are yes, no and unsure. UNSURE is for the two
+cases named above, where the answer depends on something you do not know (whether two
+wordings name one attribute; whether one value contains the other). It is not for pairs
+that are merely hard. A pair on which either annotator answers unsure receives no human
+label and is left out of the agreement figures; the number of such pairs is reported. Use
+the notes for anything you want to flag.
+
+
+EXAMPLES FOR QUESTION 1 (invented; none is in the dataset)
+
+A: Mira Halden is a citizen of Norway.
+B: Mira Halden is a citizen of Chile.
+   yes. Same entity and attribute, two different values. That both could be true does not
+   matter here.
+
+A: Mira Halden is a citizen of Norway.
+B: Tomas Reik is a citizen of Chile.
+   no. Different entities.
+
+A: Mira Halden is a citizen of Norway.
+B: Mira Halden was born in the city of Oslo.
+   no. Different attributes.
+
+A: Orvin Castle is located in the continent of Europe.
+B: Orvin Castle is located in the continent of Eurasia.
+   no. Eurasia contains Europe.
+
+A: Lund Quartet plays jazz.
+B: Lund Quartet plays bebop.
+   no. Bebop is a kind of jazz.
+
+A: Lund Quartet plays jazz.
+B: Lund Quartet plays country music.
+   yes. Neither contains the other.
+
+A: The Prime Minister of Varda is Ana Brel.
+B: The name of the current head of the Varda government is Jon Mast.
+   yes. Two wordings of one attribute, two values.
+
+A: The name of the current head of state in Varda is Ana Brel.
+B: The name of the current head of the Varda government is Jon Mast.
+   no. Different attributes.
+
+A: Harbour Lights was written in the language of Danish.
+B: The original language of Harbour Lights is Swedish.
+   yes. Two wordings of one attribute, two values.
+
+A: Lund Quartet plays jazz.
+B: Lund Quartet plays a style you have never heard of.
+   unsure. You do not know whether one contains the other.
+
+
+EXAMPLES FOR QUESTION 2 (each pair is an update conflict)
+
+A: Mira Halden was born in the city of Oslo.
+B: Mira Halden was born in the city of Bergen.
+   yes. One by definition.
+
+A: The capital of Varda is Elm.
+B: The capital of Varda is Tarn.
+   yes. One at a time in the ordinary case.
+
+A: Mira Halden is a citizen of Norway.
+B: Mira Halden is a citizen of Chile.
+   no. Several values are normal.
+
+A: Mira Halden is a citizen of Norway.
+B: Mira Halden is a citizen of the Hittite Empire.
+   no. The second sentence could not be true on its own; the two do not exclude each other.

@@ -1,12 +1,17 @@
 # Pair labels: annotator instructions, rubric v2
 
-**DRAFT, 24 Nov 2026, for both authors to approve.** Rubric v1 is the text in
-`hnav/labeling/audit_human_review.py`; the seed sheet and the disagreement review were filled
-under it. This version is used from stage 5 of `PROTOCOL_ANNOTATION.md` on. The four choices
-left open on 23 November were decided by the first author on 24 November (last section); the
-co-author has not yet confirmed them. The `strict_conflict` paragraph depends on the decision
-table (`stage0_results/conflict_pairs/strict_review/DECISION_TABLE.md`). A Turkish display
-translation is made when the stage 5 page is built; this English text stays the reference.
+**Fixed on 24 November 2026 by the first author for use in stage 5; the co-author's
+confirmation is still to be recorded.** A change after this date is a dated amendment. Rubric
+v1 is the text in `hnav/labeling/audit_human_review.py`; the seed sheet and the disagreement
+review were filled under it. This version is used from stage 5 of `PROTOCOL_ANNOTATION.md`
+on. The four choices left open on 23 November were decided on 24 November (last section), and
+the `strict_conflict` paragraph follows the decision table
+(`stage0_results/conflict_pairs/strict_review/decision_table.csv`).
+
+The annotators do not read this file: it names pairs of the dataset and what earlier sheets
+and models answered. The page shows `RUBRIC_V2_ANNOTATOR_EN.txt`, which is the two sections
+"Instructions" and "Examples" below and nothing else, and `RUBRIC_V2_ANNOTATOR_TR.txt`, its
+Turkish display translation. The English text is the reference.
 
 ## What changed from v1, and why
 

@@ -1,0 +1,147 @@
+ÇİFT ETİKETLERİ: ETİKETLEYİCİ YÖNERGESİ (ÖLÇÜT V2, 24 KASIM 2026)
+
+Bu metin İngilizce yönergenin görüntüleme amaçlı çevirisidir; ayrışma olursa İngilizce metin
+geçerlidir.
+
+Size bir olgu deposundan cümle çiftleri gösterilir. Her cümle, bir öznenin bir özellik için
+bir değer taşıdığını söyler ("X is a citizen of Y", "The capital of X is Y"). Cümlelerin
+birçoğu bilerek yanlıştır. Bir cümlenin doğru olup olmadığını değerlendirmeyin. Yalnızca iki
+cümlenin birbiriyle ilişkisini değerlendirin. Tek başınıza çalışın; diğer etiketleyiciye,
+önceki sayfalara ya da herhangi bir makine etiketine bakmayın.
+
+
+SORU 1: update_conflict (güncelleme çatışması)
+
+Dört denetimden geçin. Yanıt, ancak dördü de evetse evettir: her varlık ve özellik için tek
+bir güncel değer tutan bir depoda cümlelerden biri diğerinin değerinin yerini alır. Doğal
+olarak birden çok değer alan bir özellik için de yanıt evettir.
+
+1. Aynı varlık mı? İki özneyi yazıldıkları gibi karşılaştırın.
+   - Aynı ad aynı varlıktır; ad gerçekte birkaç şeye ait olabilse bile (David Crane adlı
+     iki kişi; iki ayrı sporda bir mevki olarak "center").
+   - İki ayrı ad, ancak biri diğerinin yazım biçimi ya da tam hâli ise aynı varlıktır.
+   - Tarihî bir devlet ile bugünkü ülke farklı varlıklardır (Kingdom of England, England).
+     Birbiriyle ilişkili yerler farklı varlıklardır (London, Great Britain).
+   - Sağdaki değer bu denetimde rol oynamaz.
+
+2. Aynı özellik mi? Özne hakkında ne söylendiğini karşılaştırın.
+   - İki ifade zorunlu olarak aynı şeyi söylüyorsa aynı özelliktir: "The Prime Minister of
+     X is" ile "The name of the current head of the X government is"; "was written in the
+     language of" ile "The original language of ... is" (bir eser özgün dilinde yazılır;
+     çeviri yazılmaz, çevrilir).
+   - Farklı şeyleri adlandırabilen iki ifade farklı özelliktir: "head of state" (devlet
+     başkanı) ile "head of government" (hükümet başkanı) farklıdır; ikisi aynı kişi olan
+     bir ülkede bile.
+   - Ortak bir sözcük aynı özellik demek değildir: "was founded in the city of" ile "was
+     founded by" farklıdır.
+   - İki ifadenin aynı şeyi söyleyip söylemediğine karar veremiyorsanız ("President of X"
+     gibi bir unvanın yanında "head of state in X"), soruya EMİN DEĞİLİM deyin.
+
+3. Aynı koşullar mı? Evet. Yalnızca iki cümle de birbirini dışlayan kayıtlar belirtiyorsa
+   hayır (belirtilmiş iki farklı yıl, belirtilmiş iki geçerlilik yeri). Değerler hakkında
+   bildiklerinizden koşul çıkarmayın: "a citizen of ancient Rome" belirtilmiş bir koşul
+   taşımaz.
+
+4. İki farklı değer mi? İki değeri karşılaştırın.
+   - İkisi farklı şeylerse evet; birlikte doğru olup olamayacaklarına bakılmaz: iki dil, iki
+     vatandaşlık, iki spor.
+   - Aynı değerse ya da aynı değerin iki adıysa hayır ("Catholicism", "Catholic Church";
+     "football", "association football").
+   - Bir değer diğerini kapsıyorsa hayır. Kapsama yalnızca şunlardan biridir: parçası
+     ("Europe", "Eurasia"), türü ("rock music", "hard rock"), kolu ya da mezhebi
+     ("Christianity", "Methodism").
+   - İki değer ortak bir üst başlığın altında olup biri diğerini kapsamıyorsa evet
+     ("Catholic Church", "Methodism"; "punk rock", "alternative rock").
+   - Bir değerin diğerini kapsayıp kapsamadığını bilmiyorsanız tahmin etmeyin: soruya EMİN
+     DEĞİLİM deyin ve nedenini notlara yazın.
+
+
+SORU 2: strict_conflict (katı çatışma)
+
+Yalnızca update_conflict evetse sorulur: iki cümle bu varlık için aynı anda doğru olabilir
+mi? Olamazsa evet deyin. Kararı iki değere göre değil, özelliğe göre verin.
+
+   - Özellik tanım gereği tek değer alıyorsa evet: birinin doğduğu ya da öldüğü yer, bir
+     şeyin kurulduğu ya da yaratıldığı yer.
+   - Özellik olağan durumda aynı anda tek değer alıyorsa evet; ikincisi düşünülebilse bile:
+     başkent, bir makamın sahibi, eş, kıta, genel merkez.
+   - Birden çok değer olağansa hayır: vatandaşlık, spor, din, konuşulan diller, yazarlar,
+     kurucular, işverenler, bir eserin dili, ilk yayıncısı.
+   - Varlık için tek başına doğru olamayacak bir değer katı çatışma yaratmaz. Yaşayan biri
+     için söylenen "a citizen of ancient Rome", diğer cümle ne derse desin kendi başına
+     yanlıştır. Yalnızca iki cümlenin birbirini dışlayıp dışlamadığını sorun.
+
+Hiçbir durumda cümlelerin gerçek kişi ya da şey için doğru olup olmadığını değerlendirmeyin.
+
+
+YANITLAR
+
+Her çifti yanıtlayın; boş bırakmayın. Yanıtlar evet, hayır ve emin değilim. EMİN DEĞİLİM,
+yukarıda adı geçen iki durum içindir: yanıt bilmediğiniz bir şeye bağlıysa (iki ifade tek
+bir özelliği mi adlandırıyor; bir değer diğerini kapsıyor mu). Yalnızca zor olan çiftler
+için kullanılmaz. Etiketleyicilerden herhangi birinin emin değilim dediği çift insan etiketi
+almaz ve uyum hesabının dışında kalır; bu çiftlerin sayısı raporlanır. Belirtmek istediğiniz
+her şey için notları kullanın.
+
+
+SORU 1 İÇİN ÖRNEKLER (uydurma; hiçbiri veri setinde yok)
+
+A: Mira Halden is a citizen of Norway.
+B: Mira Halden is a citizen of Chile.
+   evet. Aynı varlık ve özellik, iki farklı değer. İkisinin birlikte doğru olabilmesi burada
+   önemli değil.
+
+A: Mira Halden is a citizen of Norway.
+B: Tomas Reik is a citizen of Chile.
+   hayır. Farklı varlıklar.
+
+A: Mira Halden is a citizen of Norway.
+B: Mira Halden was born in the city of Oslo.
+   hayır. Farklı özellikler.
+
+A: Orvin Castle is located in the continent of Europe.
+B: Orvin Castle is located in the continent of Eurasia.
+   hayır. Avrasya Avrupa'yı kapsar.
+
+A: Lund Quartet plays jazz.
+B: Lund Quartet plays bebop.
+   hayır. Bebop bir caz türüdür.
+
+A: Lund Quartet plays jazz.
+B: Lund Quartet plays country music.
+   evet. Hiçbiri diğerini kapsamıyor.
+
+A: The Prime Minister of Varda is Ana Brel.
+B: The name of the current head of the Varda government is Jon Mast.
+   evet. Tek bir özelliğin iki ifadesi, iki değer.
+
+A: The name of the current head of state in Varda is Ana Brel.
+B: The name of the current head of the Varda government is Jon Mast.
+   hayır. Farklı özellikler.
+
+A: Harbour Lights was written in the language of Danish.
+B: The original language of Harbour Lights is Swedish.
+   evet. Tek bir özelliğin iki ifadesi, iki değer.
+
+A: Lund Quartet plays jazz.
+B: Lund Quartet plays (hiç duymadığınız bir tür).
+   emin değilim. Birinin diğerini kapsayıp kapsamadığını bilmiyorsunuz.
+
+
+SORU 2 İÇİN ÖRNEKLER (her çift bir güncelleme çatışmasıdır)
+
+A: Mira Halden was born in the city of Oslo.
+B: Mira Halden was born in the city of Bergen.
+   evet. Tanım gereği tek değer.
+
+A: The capital of Varda is Elm.
+B: The capital of Varda is Tarn.
+   evet. Olağan durumda aynı anda tek değer.
+
+A: Mira Halden is a citizen of Norway.
+B: Mira Halden is a citizen of Chile.
+   hayır. Birden çok değer olağan.
+
+A: Mira Halden is a citizen of Norway.
+B: Mira Halden is a citizen of the Hittite Empire.
+   hayır. İkinci cümle tek başına doğru olamaz; iki cümle birbirini dışlamıyor.
