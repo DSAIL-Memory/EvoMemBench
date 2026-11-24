@@ -282,10 +282,11 @@ def render_md(rows: list[dict]) -> str:
              "decision covers every relation of the group; to make an exception, write the other "
              "answer on that relation's row with a reason. Counts are update-conflict pairs under "
              "the model annotator's labels. \"First guideline\" is what the model answered under "
-             "the table of 22 November, which is not final. \"Own answers\" are the first "
-             "author's earlier answers: `P` rows from the seed sheet and `D` rows from the "
-             "disagreement review, both under the ambiguous first rubric, and `S` rows from the "
-             "strict sheet; `+` is yes, `-` is no.")
+             "the table of 22 November, which is not final. \"Own answers\" are the "
+             "annotators' earlier answers: `P` rows from the seed sheet (filled by the "
+             "co-author) and `D` rows from the disagreement review (filled by the first "
+             "author), both under the ambiguous first rubric, and `S` rows from the strict "
+             "sheet; `+` is yes, `-` is no.")
     L.append("")
     L.append("## Decisions")
     L.append("")

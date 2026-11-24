@@ -34,7 +34,9 @@ Buraya yalnızca bitmiş ve kontrol edilmiş iş yazılır; planlanan ve süren 
   (`stage0_results/conflict_pairs/model_annotation/batches/stage1/`): dengeli değerlendirme
   kümesi ile `rejected` ve `discovered_unverified` katmanları, pilot çiftleri hariç.
   (commit `1ece964`, `61295b6`).
-- **İnsan etiketlemesi 60 çifte yapıldı.** Tek etiketleyici (Ege Kutlu), kör, altı alan;
+- **İnsan etiketlemesi 60 çifte yapıldı.** Tek etiketleyici (Ege Kutlu), kör, altı alan
+  *[Düzeltme, 24 Kasım: bu sayfayı Ege Kutlu değil, ortak yazar Şener Özönder doldurdu; bkz.
+  24 Kasım girişi]*;
   Türkçe arayüz, İngilizce kayıt. Tartışmalı 50 çiftin 38'inde `update_conflict` ayrıştırıcıyla,
   12'sinde GPT-5-mini hakemiyle aynı yönde; 10 kontrol çiftinin 10'unda ikisiyle de aynı.
   Hakemle en çok ayrışılan alan `values_incompatible` (60'ta 27 uyum). Dosyalar:
@@ -208,14 +210,16 @@ Buraya yalnızca bitmiş ve kontrol edilmiş iş yazılır; planlanan ve süren 
   olması, model işçilerinin körlüğünün talimata dayanması, 91 satırı modelle doldurulan
   `strict_conflict` sayfasının dışarıda bırakılması. Etiketleyici, 60 çiftlik pilot sayfasını ve 40
   çiftlik ayrışma sayfasını kendisinin doldurduğunu bildirdi (23 Kasım); protokolün §6.7'sine
-  böyle yazıldı. Bu iki sayfada çift başına süre kaydı yok, dayanak etiketleyicinin beyanı.
+  böyle yazıldı *[Düzeltme, 24 Kasım: beyan düzeltildi; pilotu ortak yazar, ayrışma sayfasını
+  birinci yazar doldurdu]*. Bu iki sayfada çift başına süre kaydı yok, dayanak etiketleyicinin beyanı.
 - **`strict_conflict` karar tablosu hazırlandı (protokolün 0. aşaması; doldurulmayı bekliyor).**
   `hnav/labeling/strict_decision_table.py`, 3 test; `strict_review/DECISION_TABLE.md` (okumak
   için) ve `decision_table.csv` (doldurmak için). Altı kural kararı (D1–D6) ve 40 ilişki, onları
   tek değerli yapacak gerekçeye göre dört grupta: tanım gereği tek (6 ilişki, 283 çift kimliği),
   bir anda tek sahibi olan (12 ilişki, 494), birden çok değer olağan (20 ilişki, 1.851), aynı
   ilişkinin iki ifadesi (2, 9). Toplam 2.637 çift kimliği, 1.692 cümle çifti. Her ilişkinin
-  yanında ilk yönergedeki model yanıtı ve birinci yazarın kendi önceki yanıtları var. Gruplama,
+  yanında ilk yönergedeki model yanıtı ve birinci yazarın kendi önceki yanıtları var *[Düzeltme,
+  24 Kasım: `P` ile başlayan yanıtlar ortak yazarın, `D` ile başlayanlar birinci yazarın]*. Gruplama,
   23 Kasım denetiminde görülen tutarsızlığı (aynı gerekçeye iki ayrı yanıt) önlemek için.
 - **Ölçütün ikinci sürümü taslak olarak yazıldı.** `paper/RUBRIC_V2.md`. İlk ölçütün açık bıraktığı
   beş noktayı kapatıyor; dört seçim ([R1]–[R4]) ve `strict_conflict` paragrafı yazarların onayını
@@ -243,4 +247,49 @@ Buraya yalnızca bitmiş ve kontrol edilmiş iş yazılır; planlanan ve süren 
   `conflict_pairs/nli_preliminary/` (NLI ön ölçümünün seçim ve koşu betikleri, özet tablo; seçim
   betiğinin ilk koşudaki 2.135 çifti aynen ürettiği doğrulandı). NLI'ın çift başına skorları
   bilerek depoya alınmadı.
-
+- **Kimin hangi sayfayı doldurduğu düzeltildi (birinci yazarın beyanı, 24 Kasım).** 60 çiftlik
+  pilot sayfasını ortak yazar Şener Özönder doldurdu (birinci yazarın bilgisayarında); 40 cümle
+  çiftlik ayrışma sayfasını birinci yazar Ege Kutlu doldurdu. 23 Kasım'da kayda "ikisini de
+  birinci yazar doldurdu" diye geçmişti. Sonuçları: model ortak yazarın etiketlerine göre
+  kalibre edildi, dolayısıyla modelle uyumu bağımsız kanıt olmayan etiketleyici ortak yazar;
+  ayrışma incelemesindeki 57'de 56 sonucu ise pilotu etiketlememiş kişiden geliyor.
+  `strict_conflict` sayfasının ilk 12 satırını kimin doldurduğu henüz teyit edilmedi.
+  Düzeltilen dosyalar: `paper/PROTOCOL_ANNOTATION.md` (v0.2; §3, §4, §5, §6.3, §6.7),
+  `paper/RUBRIC_V2.md`, `strict_review/DECISION_TABLE.md`, `DEVIR_NOTU.md` ve bu kayıttaki eski
+  girişlere düzeltme notu.
+- **`strict_conflict` kuralı kararlaştırıldı (birinci yazar; ortak yazarın imzası bekliyor).**
+  Tanım: iki cümlenin birbirini dışlaması. Tek başına doğru olamayacak bir cümle katı çatışma
+  yaratmaz (David Crane, ABD / antik Roma; Konfüçyüs, Lu / New York). Bu, 23 Kasım kararının
+  yerini alıyor. Karar tablosu dolduruldu: D1 evet, D2 evet, D3 onay, D4 hayır; "özgün dil" ve
+  "ilk yayıncı" hayır. `strict_decision_table.py apply` ile uygulandı (model koşusu yok):
+  2.637 çift kimliğinin 746'sı (yüzde 28,3), 1.692 cümle çiftinin 441'i (yüzde 26,1) katı
+  çatışma; A grubu 247/283, B grubu 494/494, C grubu 0/1.851. Modelin 3. aşamadaki etiketinden
+  30 çift kimliği ayrılıyor (29'u ilk yayıncı). Dosyalar: `strict_review/decision_table.csv`,
+  `strict_by_rule_labels.csv`, `STRICT_BY_RULE_SUMMARY.md`.
+- **Ölçüt v2 sabitlendi (birinci yazar; ortak yazarın onayı bekliyor).** Dört seçim: (1)
+  "written in the language of" ile "The original language of" aynı özellik; sınama "iki ifade
+  zorunlu olarak aynı şeyi söylüyorsa"; (2) "President of" için sabit eşleme yok; (3) kapsama
+  parçası, türü, kolu ya da mezhebi; veri setinden hiçbir çift için hüküm yok; (4) kapsama ya
+  da iki ifadenin aynı özellik olup olmadığı bilinmiyorsa üçüncü yanıt "emin değilim", o çift
+  insan etiketi almaz. Etiketleyiciye gösterilen metin ayrı dosyalarda:
+  `paper/RUBRIC_V2_ANNOTATOR_EN.txt` ve Türkçe çevirisi `..._TR.txt` (yalnızca yönerge ve
+  uydurma örnekler; `RUBRIC_V2.md` veri setinden çiftleri ve eski yanıtları andığı için
+  etiketleyiciye gösterilmiyor).
+- **Etiketleme araçları güncellendi (alt ajan, dört commit).** `strict_decision_table.py`:
+  `apply` adımı; eksik ya da çelişkili tabloyu reddediyor; `build` dolu tabloyu `--force`
+  olmadan boşaltmıyor. `audit_validation.py`: üçüncü yanıt `unsure` (κ ve bütün oranlar yalnız
+  evet/hayır yanıtları üzerinden, kullanılan ve dışarıda kalan çift sayısıyla); test seti
+  çiftleri ayrı sayfa (`build-test-set`, kimlikler `T000…`), ana sayfa test seti sayfasından
+  bağımsız; `--extra` kaldırıldı. Altı test dosyasında 44 testten 78'e; sızıntı ve içe aktarma
+  testleriyle birlikte 86 geçti.
+- **5. aşamanın ana sayfası üretildi; henüz yanıt yok.** `stage0_results/conflict_pairs/
+  validation/`: 150 cümle çifti (40 tartışmalı, 40 core, 40 benzer negatif, 15 update-only, 15
+  karantina), tohum 20261126, derleme kimliği `841a11d328c139db`. Plan örneklemin protokol
+  kaydından sonra çekilmesini söylüyordu; birinci yazarın isteğiyle 24 Kasım'da, kayıttan önce
+  çekildi (protokol §6.9). Örneklem bileşimi 23 Kasım'da commit edilen tasarımla aynı.
+- **Model etiketleyici yeniden koşulmadı.** Fable 5.2 54.569 çiftin 54.529'unu etiketledi;
+  kalan 40'ı yönergesinin örnekleri. Yönergesi `update_conflict` için ölçüt v2 ile aynı okumayı
+  içeriyor; `strict_conflict` artık kuralla türetiliyor.
+- **Açık:** ortak yazarın ölçüt ve karar tablosu onayı; κ eşiği ve yazar olmayan üçüncü
+  etiketleyici (öneri, henüz karar yok); `strict_conflict` sayfasının ilk 12 satırının sahibi;
+  bugünkü 8+ yerel commit'in push'u.

@@ -95,7 +95,8 @@ betiğin başına `sys.stdout.reconfigure(encoding="utf-8")` koymak yeter.
 - **Etiketleme bir protokole bağlandı:** insan tohumu, modelle ölçekleme, ayrışmaların insan
   incelemesi, iki etiketleyiciyle bağımsız denetim (`paper/PROTOCOL_ANNOTATION.md`).
 - **İnsan sayfalarının kaynağı** (yazarın beyanı): 60 çiftlik pilot ve 40 çiftlik ayrışma
-  sayfasını yazar kendisi doldurdu. `strict_conflict` sayfasının ilk 12 satırı yazarın, kalan 91
+  sayfasını yazar kendisi doldurdu. *[Düzeltme, 24 Kasım: pilotu ortak yazar Şener Özönder,
+  ayrışma sayfasını birinci yazar doldurdu; bkz. `YAPILANLAR.md`, 24 Kasım.]* `strict_conflict` sayfasının ilk 12 satırı yazarın, kalan 91
   satırı bir modele doldurtuldu; o sayfa hiçbir şey için kullanılmıyor.
 - **`strict_conflict` çift çift etiketlenmeyecek, kuralla belirlenecek:** yazarlar bir karar
   tablosu doldurur, kod uygular; model yalnızca çift düzeyinde yargı gereken yerde çalışır.
@@ -210,7 +211,8 @@ Yazılan belgeler: `paper/PROTOCOL_ANNOTATION.md` (taslak v0.1), `paper/RUBRIC_V
   yazarlardan bağımsız olduğu söylenmez.
 - 1.–4. aşamalar önceden kayıtlı değildi; yalnızca sınama ölçütü koşudan önce sabitlenmişti.
 - Model birinci yazarın etiketlerine göre kalibre edildi; onunla uyumu bağımsız kanıt değil.
-  Bağımsız kanıt ikinci etiketleyiciden gelecek.
+  Bağımsız kanıt ikinci etiketleyiciden gelecek. *[Düzeltme, 24 Kasım: model ortak yazarın
+  pilot etiketlerine göre kalibre edildi; bağımsız olan birinci yazarın etiketleri.]*
 - Model işçilerinin körlüğü talimata dayanıyor; depoda çalıştılar ve büyük olasılıkla
   `CLAUDE.md`'yi gördüler (çift düzeyinde etiket içermiyor, etiket kurallarını anlatıyor).
 - İki insan sayfasında çift başına süre kaydı yok; yazarın doldurduğu, kendi beyanına dayanıyor.

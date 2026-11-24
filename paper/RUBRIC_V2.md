@@ -25,7 +25,7 @@ Turkish display translation. The English text is the reference.
 
 The first row is where the 282 disputed "update-only" pairs come from: GPT-5 mini answered
 "compatible" on them, mostly giving a multi-valued relation or subsumption as its reason, while
-the first author read the same row by slot.
+the annotator of the seed sheet (the co-author) read the same row by slot.
 
 ## Instructions
 
@@ -130,12 +130,12 @@ The draft of 23 November left four choices open. They are settled as follows.
 - **Two wordings of one attribute (was R1).** "was written in the language of" and "The
   original language of … is" are one attribute, by the test now stated in check 2: two
   wordings are the same attribute when they necessarily say the same thing. This agrees with
-  the first author's earlier answers (seed sheet P059 and four pairs of the disagreement
-  review). The released dataset keys the two wordings as different relations, so these pairs
+  both annotators' earlier answers (the co-author's on P059 of the seed sheet, the first
+  author's on four pairs of the disagreement review). The released dataset keys the two wordings as different relations, so these pairs
   are among those on which the human label and the released label differ.
 - **Office titles (was R2).** No fixed mapping from "President of" to "head of state" is
-  given. "Prime Minister of" and "head of the … government" stay one attribute, as the first
-  author answered on the earlier sheets; "head of state" and "head of government" stay
+  given. "Prime Minister of" and "head of the … government" stay one attribute, as both
+  annotators answered on the earlier sheets; "head of state" and "head of government" stay
   different. An annotator who cannot tell whether two titles name one office answers unsure.
 - **Containment (was R3).** The list in check 4 stands: part of, kind of, branch or
   denomination of. No pair of the dataset is ruled on here; each annotator applies the list
@@ -153,5 +153,5 @@ The draft of 23 November left four choices open. They are settled as follows.
   language and the first broadcaster of a work). D4 is no: a sentence that could not be true
   on its own does not make a strict conflict. This replaces the decision of 23 November.
 
-Nothing in this rubric is open on the first author's side. It stays a draft until the
-co-author confirms it and signs the decision table.
+Nothing in this rubric is open on the first author's side. The co-author's confirmation and
+signature on the decision table are still to be recorded.

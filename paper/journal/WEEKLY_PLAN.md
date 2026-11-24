@@ -11,27 +11,37 @@ repository, **GPU** = a run on the GPU machine.
 Trust labels are those of the readiness report: **[J]** journal rule, **[S n/8]** seen in n of 8
 sampled papers, **[I]** inference.
 
-## 0. Where the work stands (end of 23 November) and what is missing
+## 0. Where the work stands (24 November, afternoon) and what is missing
 
-Work stopped here on 23 November and resumes on 24 November. Overnight the Claude session
-prepared everything on its side; what is left needs the authors.
+Updated on 24 November on the second computer; the sections below this one are still the text
+of 23 November, and where they disagree with this section, this section holds. The day's log is
+in `YAPILANLAR.md`.
+
+**Decided on 24 November by the first author; the co-author still has to confirm**
+
+- **The `strict_conflict` rule.** The decision table is filled: relations that hold one value
+  by definition or in the ordinary case are strict conflicts, relations with several normal
+  values are not, and a sentence that could not be true on its own makes no strict conflict
+  (D4 = no, replacing the decision of 23 November). Applied by code: 746 of 2,637 pair ids,
+  28.3 per cent; no model pass.
+- **Rubric v2** is fixed, with a third answer "unsure" for two named cases; the text the
+  annotators see is in `paper/RUBRIC_V2_ANNOTATOR_EN.txt` and `..._TR.txt`.
+- **The stage 5 main sheet is built** (150 sentence pairs,
+  `stage0_results/conflict_pairs/validation/validation_label.html`); the 50 test-set pairs get
+  their own sheet later. It was drawn before registration, at the first author's request.
+- **Corrected:** the seed sheet was filled by the co-author, the disagreement review by the
+  first author (`PROTOCOL_ANNOTATION.md` v0.2, §6.7).
 
 **Waiting for the authors, in the order to take them up**
 
-1. **Fill the decision table for `strict_conflict`.** It now exists:
-   `stage0_results/conflict_pairs/strict_review/DECISION_TABLE.md` (to read) and
-   `decision_table.csv` (to fill): six rule decisions D1–D6 and 40 relations in four groups.
-   D4 is the open question of 23 November: do two values that exclude each other make a strict
-   conflict in a multi-valued relation (US and ancient Rome citizenship), or does the relation
-   alone decide? Until the table is filled no pair has a final `strict_conflict` label; the
-   model labels on disk follow an older table.
-2. **Approve rubric v2.** Draft: `paper/RUBRIC_V2.md`. Four choices are marked [R1]–[R4] (two
-   wordings of one attribute; office titles; what counts as containment; unknown containment),
-   and its `strict_conflict` paragraph is completed from the decision table. The second
-   annotator cannot start without it.
+1. **Label the main sheet,** each alone, in separate browsers; keep the filled files out of the
+   repository until both are done.
+2. **The co-author confirms rubric v2 and signs the decision table.** Two proposals are not yet
+   agreed: a kappa threshold for the paper's wording, and a third annotator who is not an
+   author.
 3. **Approve and register the two protocols on 26 November,** before any test record is
    generated.
-   - `paper/PROTOCOL_ANNOTATION.md` (draft v0.1): read and approve.
+   - `paper/PROTOCOL_ANNOTATION.md` (draft v0.2): read and approve.
    - `paper/PROTOCOL_GENERALISATION.md` (draft v0.1) with the additions written out in
      `paper/PROTOCOL_GENERALISATION_ADDITIONS.md`: merge them and fix five values: `[MODEL]`,
      `[ENCODER]`, `[HARDWARE]`, `[HOSTED]`, `[MARGIN]`. A suggestion stands beside each.
@@ -43,23 +53,25 @@ prepared everything on its side; what is left needs the authors.
 
 **Ready, waiting only for the steps above**
 
-- **Stage 5 sheets.** The tool is built and tested (`hnav/labeling/audit_validation.py`): it
-  draws the sample, builds a two-question page that records the seconds spent on each pair, and
-  scores two annotators. A dry run on the real data gives 150 sentence pairs (40 disputed, 40
-  core, 40 look-alike, 15 update-only, 15 quarantined; every pool is large enough); the 50
-  test-set pairs are added when the test set exists. The sheets are **not** drawn yet: the tool
-  refuses a rubric that is still a draft, and the sample is drawn after registration.
-- **Applying the decision table** is a small step once it is filled: a lookup for the relations
-  decided by rule, and a model pass only if D4 is answered yes.
+- **The generalisation protocol is far from ready to register.** A read-through on 24 November
+  found that it does not yet fix: the ten seen and ten unseen relations of the test set, how
+  fictitious entities are made, the paraphrase model and its filter, what the 200–500 records
+  beyond the defined 1,000 are, the layout of the calibration split, the record-level page
+  (query text, layout, order), and how the hosted model's missing 10-token cap is handled.
+  `[HARDWARE]` has no suggestion and `[ENCODER]` names two candidates. These come before the
+  five bracketed values.
+- **The test-set sheet of stage 5** is built with `audit_validation.py build-test-set` once the
+  test set exists.
 
 **Not started: everything of Weeks 1–7.** No test set, no calibration split, no hosted-model
 runner, no baselines, no comparator, no cost measurement.
 
 **Done and usable as it is**
 
-- Human seed (60 pairs) and review of all disagreements (40 sentence pairs), both by the first
-  author.
-- Model labels for all other pairs on five fields; `update_conflict` differs from the released
+- Human seed (60 pairs) by the co-author and review of all disagreements (40 sentence pairs)
+  by the first author (corrected 24 November; the plan of 23 November gave both to the first
+  author).
+- Model labels for all other pairs on six fields; `update_conflict` differs from the released
   label on 57 pair ids, and the first author sided with the model on 56.
 - Tools: blind labelling pages, scorers, batch builder and ingest, decision table, validation
   sample and page, all with tests.
@@ -519,11 +531,12 @@ Never cut:
 
 ## 8. Decisions still open
 
-1. `strict_conflict`: how the reference sheet was filled, and whether the relation table or the
-   decision of 23 November is the rule (E; blocks the Week 0 strict task).
+1. ~~`strict_conflict`~~ decided 24 November by the first author (Section 0); the co-author's
+   signature is open. Also open: the kappa threshold and a third, non-author annotator.
 2. The hosted reference model: Sonnet 5.5 with Haiku 5.5 as a second point, or Haiku 5.5 alone (E).
 3. The five-point margin for "comparable" (E, Ş; at registration).
 4. `[MODEL]`, `[ENCODER]`, `[HARDWARE]` in the protocol (E, Ş; at registration).
 5. The method's name (9 December).
-6. Push and the public state of the repository.
+6. Push: the branch was pushed on 24 November (handoff); the commits of 24 November made on the
+   second computer are local until the author asks.
 7. Preprint on submission day (Week 7).
