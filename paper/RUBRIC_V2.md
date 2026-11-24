@@ -1,12 +1,12 @@
 # Pair labels: annotator instructions, rubric v2
 
-**DRAFT, 23 Nov 2026, for both authors to approve.** Rubric v1 is the text in
+**DRAFT, 24 Nov 2026, for both authors to approve.** Rubric v1 is the text in
 `hnav/labeling/audit_human_review.py`; the seed sheet and the disagreement review were filled
-under it. This version is used from stage 5 of `PROTOCOL_ANNOTATION.md` on. Lines marked
-**[R1]–[R4]** are choices the authors still have to confirm; the `strict_conflict` paragraph
-depends on the decision table (`stage0_results/conflict_pairs/strict_review/DECISION_TABLE.md`).
-A Turkish display translation is made when the stage 5 page is built; this English text stays
-the reference.
+under it. This version is used from stage 5 of `PROTOCOL_ANNOTATION.md` on. The four choices
+left open on 23 November were decided by the first author on 24 November (last section); the
+co-author has not yet confirmed them. The `strict_conflict` paragraph depends on the decision
+table (`stage0_results/conflict_pairs/strict_review/DECISION_TABLE.md`). A Turkish display
+translation is made when the stage 5 page is built; this English text stays the reference.
 
 ## What changed from v1, and why
 
@@ -40,14 +40,16 @@ Go through four checks, then answer the two questions.
      England, England). Related places are different entities (London, Great Britain).
    - The value on the right plays no part in this check.
 2. **Same attribute?** Compare what is being said about the subject.
-   - Two wordings of one attribute are the same attribute: "The Prime Minister of X is" and
-     "The name of the current head of the X government is"; **[R1]** "was written in the
-     language of" and "The original language of … is".
-   - **[R2]** "The President of X is" and "The name of the current head of state in X is" are
-     the same attribute. "Head of state" and "head of government" are different attributes,
-     even for a country where one person is both.
+   - Two wordings are the same attribute when they necessarily say the same thing: "The Prime
+     Minister of X is" and "The name of the current head of the X government is"; "was
+     written in the language of" and "The original language of … is" (a work is written in
+     its original language; a translation is translated, not written).
+   - Two wordings that can name different things are different attributes: "head of state"
+     and "head of government" are different, even for a country where one person is both.
    - A shared word does not make the same attribute: "was founded in the city of" and "was
      founded by" are different.
+   - If you cannot tell whether two wordings say the same thing (a title such as "President
+     of X" beside "head of state in X"), answer **unsure** to the question.
 3. **Same conditions?** Yes, unless both sentences state qualifiers that exclude each other
    (two different stated years, two stated places of validity). Do not infer a condition from
    what you know about the values: "a citizen of ancient Rome" carries no stated condition.
@@ -56,27 +58,41 @@ Go through four checks, then answer the two questions.
      languages, two citizenships, two sports.
    - No when they are the same value, or two names for the same value ("Catholicism",
      "Catholic Church"; "football", "association football").
-   - No when one value contains the other. **[R3]** Containment means exactly one of: a part
-     of ("Europe", "Eurasia"), a kind of ("rock music", "hard rock"), a branch or denomination
+   - No when one value contains the other. Containment means exactly one of: a part of
+     ("Europe", "Eurasia"), a kind of ("rock music", "hard rock"), a branch or denomination
      of ("Christianity", "Methodism").
    - Yes when the two values sit under a common parent without one containing the other
      ("Catholic Church", "Methodism"; "punk rock", "alternative rock").
-   - **[R4]** If you do not know whether one value contains the other, answer yes and say so
-     in the notes.
+   - If you do not know whether one value contains the other, do not guess: answer
+     **unsure** to the question and say why in the notes.
 
 **`update_conflict`** is yes exactly when all four checks are yes: in a store that keeps one
 current value per entity and attribute, one sentence replaces the other's value. This is yes
 for a relation that naturally has several values, too.
 
 **`strict_conflict`** is asked only when `update_conflict` is yes: can the two sentences both
-be true of the entity at the same time? If they cannot, answer yes. *[This paragraph is
-completed from the decision table: which relations hold one value at a time (D1, D2), and
-whether two values that exclude each other count for the others (D4–D6).]* In no case judge
-whether either sentence is true of the real person or thing; judge only whether the two values
-can hold together.
+be true of the entity at the same time? If they cannot, answer yes. Decide it from the
+attribute, not from the two values.
 
-Answer yes or no to both questions for every pair; no blanks, no "unsure". Use the notes for
-anything you want to flag.
+- Yes when the attribute holds one value by definition: where someone was born or died, where
+  something was founded or created.
+- Yes when the attribute holds one value at a time in the ordinary case, although a second is
+  conceivable: the capital, the holder of an office, the spouse, the continent, the
+  headquarters.
+- No when several values are normal: citizenship, sport, religion, languages spoken, authors,
+  founders, employers, the language of a work, its first broadcaster.
+- A value that could not be true of the entity on its own does not make a strict conflict.
+  "A citizen of ancient Rome", said of a living person, is false by itself whatever the other
+  sentence says. Ask only whether the two sentences exclude each other.
+
+In no case judge whether either sentence is true of the real person or thing.
+
+Answer every pair; no blanks. The answers are yes, no and unsure. **Unsure** is for the two
+cases named above, where the answer depends on something you do not know (whether two wordings
+name one attribute; whether one value contains the other). It is not for pairs that are merely
+hard. A pair on which either annotator answers unsure receives no human label and is left out
+of the agreement figures; the number of such pairs is reported. Use the notes for anything you
+want to flag.
 
 ## Examples (invented; none is in the dataset)
 
@@ -90,17 +106,47 @@ anything you want to flag.
 | Lund Quartet plays jazz. | Lund Quartet plays country music. | yes | Neither contains the other. |
 | The Prime Minister of Varda is Ana Brel. | The name of the current head of the Varda government is Jon Mast. | yes | Two wordings of one attribute, two values. |
 | The name of the current head of state in Varda is Ana Brel. | The name of the current head of the Varda government is Jon Mast. | no | Different attributes. |
+| Harbour Lights was written in the language of Danish. | The original language of Harbour Lights is Swedish. | yes | Two wordings of one attribute, two values. |
+| Lund Quartet plays jazz. | Lund Quartet plays a style you have never heard of. | unsure | You do not know whether one contains the other. |
 
-## What the authors still have to confirm
+Examples for the second question (each pair is an update conflict):
 
-- **[R1]** "was written in the language of" and "The original language of … is" are one
-  attribute. The first author answered so on the seed sheet (P059) and four times in the
-  disagreement review.
-- **[R2]** "President of" is "head of state"; "Prime Minister of" is "head of government".
-  No human answer exists for the first; the model workers decided it on their own.
-- **[R3]** The containment list. The first author's earlier answers treat Catholic Church /
-  Christianity, Christianity / Methodism, rock music / rap rock and rock music / hardcore punk
-  as containment, but country music / bluegrass music as two different values. Under [R3] as
-  written, bluegrass is a kind of country music and the last pair would be "no".
-- **[R4]** Unknown containment counts as different.
-- The six decisions D1–D6 of the decision table, which complete the `strict_conflict` paragraph.
+| Sentence A | Sentence B | strict | Why |
+|---|---|---|---|
+| Mira Halden was born in the city of Oslo. | Mira Halden was born in the city of Bergen. | yes | One by definition. |
+| The capital of Varda is Elm. | The capital of Varda is Tarn. | yes | One at a time in the ordinary case. |
+| Mira Halden is a citizen of Norway. | Mira Halden is a citizen of Chile. | no | Several values are normal. |
+| Mira Halden is a citizen of Norway. | Mira Halden is a citizen of the Hittite Empire. | no | The second sentence could not be true on its own; the two do not exclude each other. |
+
+## Choices decided on 24 November (first author; the co-author to confirm)
+
+The draft of 23 November left four choices open. They are settled as follows.
+
+- **Two wordings of one attribute (was R1).** "was written in the language of" and "The
+  original language of … is" are one attribute, by the test now stated in check 2: two
+  wordings are the same attribute when they necessarily say the same thing. This agrees with
+  the first author's earlier answers (seed sheet P059 and four pairs of the disagreement
+  review). The released dataset keys the two wordings as different relations, so these pairs
+  are among those on which the human label and the released label differ.
+- **Office titles (was R2).** No fixed mapping from "President of" to "head of state" is
+  given. "Prime Minister of" and "head of the … government" stay one attribute, as the first
+  author answered on the earlier sheets; "head of state" and "head of government" stay
+  different. An annotator who cannot tell whether two titles name one office answers unsure.
+- **Containment (was R3).** The list in check 4 stands: part of, kind of, branch or
+  denomination of. No pair of the dataset is ruled on here; each annotator applies the list
+  with what they know. This includes country music / bluegrass music, the one disputed pair on
+  which the first author's earlier answer differs from the list as the model applied it.
+- **Unknown containment (was R4).** Changed from the draft. The draft said "answer yes and
+  flag it"; the decision is a third answer, unsure, and such a pair receives no human label.
+- **One sheet or two.** The 150 pairs from the existing dataset and the 50 pairs from the new
+  test set are labelled on two separate sheets, so that the first can be filled before the
+  test set exists.
+
+- **`strict_conflict`.** The paragraph above follows the decision table as the first author
+  filled it on 24 November (`stage0_results/conflict_pairs/strict_review/decision_table.csv`):
+  groups A and B yes, group C no, with two relations of group A moved to no (the original
+  language and the first broadcaster of a work). D4 is no: a sentence that could not be true
+  on its own does not make a strict conflict. This replaces the decision of 23 November.
+
+Nothing in this rubric is open on the first author's side. It stays a draft until the
+co-author confirms it and signs the decision table.

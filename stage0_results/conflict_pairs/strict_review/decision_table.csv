@@ -1,16 +1,16 @@
 relation,group,pair_ids,sentence_pairs,model_first_guideline,own_answers_yes,own_answers_no,own_answer_ids,decision,reason
-D1: Group A (one by definition): strict conflict?,D,,,,,,,,
-"D2: Group B (one holder or seat at a time): strict conflict, although a second holder is conceivable? One answer for the group.",D,,,,,,,,
-D3: Group C (several values are normal): the relation alone is never a strict conflict. Confirm.,D,,,,,,,,
-"D4: In group C, are two values that exclude each other a strict conflict (for example citizenship of two states that never existed in the same period)? If yes, these pairs need a per-pair pass; if no, every group C pair is `no`.",D,,,,,,,,
-"D5: If D4 is yes: does it apply only when the two values never existed in the same period (answer `period`), or also to values that exclude each other for another reason, such as two religions or two sports positions (answer `any`)?",D,,,,,,,,
-D6: If D2 is no: does D4 then also apply to group B (two spouses who never lived at the same time)?,D,,,,,,,,
+D1: Group A (one by definition): strict conflict?,D,,,,,,,yes,"A single event or origin has one value, so two different values cannot both be true. (All decisions in this table: first author, 24 Nov 2026; the co-author's signature is pending.)"
+"D2: Group B (one holder or seat at a time): strict conflict, although a second holder is conceivable? One answer for the group.",D,,,,,,,yes,"In the ordinary case these relations hold one value at a time, and a reader takes two different values as contradictory. The exceptions (two capitals, joint office holders, a country on two continents) are stated as a limitation; the paper reports groups A, B and C in separate rows."
+D3: Group C (several values are normal): the relation alone is never a strict conflict. Confirm.,D,,,,,,,confirm,"Several values are normal for these relations, so the relation alone never makes a strict conflict."
+"D4: In group C, are two values that exclude each other a strict conflict (for example citizenship of two states that never existed in the same period)? If yes, these pairs need a per-pair pass; if no, every group C pair is `no`.",D,,,,,,,no,"Strict conflict asks whether the two sentences exclude each other, not whether one of them could be true on its own. A value that is impossible for the entity (a living person as a citizen of ancient Rome; Confucius working in New York City) makes that sentence false by itself and creates no conflict with the other sentence. Every group C pair is therefore no, and the share of strict conflicts is a lower bound. Replaces the decision of 23 November and the first author's earlier answer on D006."
+"D5: If D4 is yes: does it apply only when the two values never existed in the same period (answer `period`), or also to values that exclude each other for another reason, such as two religions or two sports positions (answer `any`)?",D,,,,,,,,not applicable: D4 is no
+D6: If D2 is no: does D4 then also apply to group B (two spouses who never lived at the same time)?,D,,,,,,,,not applicable: D2 is yes
 was created in the country of,A,121,69,yes,4,0,P023+ P025+ P040+ S003+,,
 died in the city of,A,52,29,yes,0,0,,,
 was born in the city of,A,48,32,yes,0,0,,,
-The origianl broadcaster of | is,A,29,24,yes,0,1,S011-,,
+The origianl broadcaster of | is,A,29,24,yes,0,1,S011-,no,Override of D1: a programme can have a first broadcaster in each country. The first author answered no on S011.
 was founded in the city of,A,26,15,yes,0,0,,,
-The original language of | is,A,7,5,no,0,1,S002-,,
+The original language of | is,A,7,5,no,0,1,S002-,no,"Override of D1: a work can have more than one original language. It is one attribute with 'was written in the language of' (rubric v2, check 2), which is in group C; the first author (S002) and the model both answered no."
 is married to,B,91,56,yes,0,0,,,
 is located in the continent of,B,71,41,yes,0,0,,,
 The headquarters of | is located in the city of,B,70,46,yes,1,0,P014+,,
@@ -43,5 +43,5 @@ was written in the language of,C,34,24,no,0,0,,,
 works in the field of,C,32,18,no,0,4,D032- P016- S006- S010-,,
 's child is,C,30,18,no,0,1,P034-,,
 worked in the city of,C,30,21,no,0,2,D024- P047-,,
-The name of the current head of the | government is / unparsed,P,5,3,yes,4,0,D017+ D036+ D039+ P053+,,
-The original language of | is / was written in the language of,P,4,4,"mixed (1 yes, 3 no)",4,1,D002+ D003+ D007+ D014+ P059-,,
+The name of the current head of the | government is / unparsed,P,5,3,yes,4,0,D017+ D036+ D039+ P053+,yes,"Follows 'The name of the current head of the | government is' (group B, D2)."
+The original language of | is / was written in the language of,P,4,4,"mixed (1 yes, 3 no)",4,1,D002+ D003+ D007+ D014+ P059-,no,"Follows the two relations it joins, which are both no. Replaces the first author's answers on D002, D003, D007 and D014, given under rubric v1."
