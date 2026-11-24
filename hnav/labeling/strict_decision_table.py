@@ -6,7 +6,7 @@ the authors say, relation by relation, whether the relation holds one value at
 a time, and whether two values of a multi-valued relation that exclude each
 other count as a strict conflict. This script prepares the table they fill.
 
-    python hnav/labeling/strict_decision_table.py build
+    python hnav/labeling/strict_decision_table.py build [--force]
     python hnav/labeling/strict_decision_table.py apply [--table <filled.csv>] [--dry-run]
 
 ``build`` writes ``decision_table.csv`` (one row per relation, an empty
@@ -20,6 +20,9 @@ The relations are grouped so that one argument gets one answer. The audit of
 23 November found the same argument ("more than one is conceivable") answered
 both ways across relations; deciding by group prevents that. A group decision
 can be overridden for a single relation, with a reason.
+
+``build`` writes every ``decision`` empty, so it refuses to replace a table in
+which a ``decision`` or ``reason`` cell is filled unless ``--force`` is given.
 
 ``apply`` turns the filled table into a ``strict_conflict`` label for every
 pair id the table covers (the pairs the model annotator calls an update
@@ -36,7 +39,8 @@ that produced it.
                 group C is ``pending`` (rule ``D3+D4=yes``): those pairs wait for
                 a per-pair pass that is not done here.
     D5          ``period`` or ``any``; required when D4 is yes, must be empty
-                otherwise. Which pairs fall under ``period`` cannot be told from
+                otherwise (a D5 or D6 row that is not asked may still carry a
+                reason, such as "not applicable"). Which pairs fall under ``period`` cannot be told from
                 the relation, so all of group C is pending whatever D5 says; the
                 answer is carried into the pending list as the scope of the pass.
     D6          yes/no; required when D2 is no and D4 is yes, must be empty
@@ -318,7 +322,22 @@ def render_md(rows: list[dict]) -> str:
     return "\n".join(L)
 
 
+def filled_cells(path: pathlib.Path) -> list[str]:
+    """Rows of an existing table whose ``decision`` or ``reason`` is filled, as 'line N (name)'."""
+    with open(path, newline="", encoding="utf-8") as f:
+        return [f"line {i} ({(r.get('relation') or '')[:40]})"
+                for i, r in enumerate(csv.DictReader(f), start=2)
+                if (r.get("decision") or "").strip() or (r.get("reason") or "").strip()]
+
+
 def build(args) -> int:
+    target = pathlib.Path(args.out_dir) / TABLE.name
+    if target.exists() and not args.force:
+        filled = filled_cells(target)
+        if filled:
+            raise SystemExit(f"{target} already carries {len(filled)} filled decision or reason "
+                             f"cells ({', '.join(filled[:3])}{', ...' if len(filled) > 3 else ''}); "
+                             f"build would empty them. Nothing written; pass --force to replace it")
     gold = list(read_jsonl(pathlib.Path(args.gold)))
     gold_by_id = {g["pair_id"]: g for g in gold}
     model = read_model(pathlib.Path(args.model_labels))
@@ -701,6 +720,8 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--strict-key", default=str(STRICT_KEY))
     b.add_argument("--strict-sheet", default=str(STRICT_SHEET))
     b.add_argument("--out-dir", default=str(OUT))
+    b.add_argument("--force", action="store_true",
+                   help="replace a table in which decisions or reasons are already filled")
     b.set_defaults(func=build)
     a = sub.add_parser("apply")
     a.add_argument("--table", default=str(TABLE), help="the filled decision table")

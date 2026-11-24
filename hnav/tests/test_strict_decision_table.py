@@ -467,35 +467,73 @@ def test_d4_yes_leaves_group_c_pending_for_a_later_pass(applied):
     assert (labels["sh_6k:c1"]["strict_conflict"], labels["sh_6k:c1"]["rule"]) == ("no", "D2")
 
 
-def test_the_committed_table_is_refused_while_unfilled_and_covers_the_counted_pairs(tmp_path):
+def test_an_empty_table_is_refused_and_names_the_missing_decisions(applied, tmp_path):
+    with pytest.raises(SystemExit, match=r"decisions still missing: D1, D2, D3, D4\)"):
+        applied({}, {})                              # the table exactly as ``build`` wrote it
+    with pytest.raises(SystemExit, match="decisions still missing"):
+        applied({}, {}, dry_run=True)
+    assert not (tmp_path / "out").exists()
+
+
+def test_a_rule_row_that_is_not_asked_may_carry_a_reason_but_no_decision(applied):
+    def note(table):
+        for r in table:
+            if r["relation"][:2] in ("D5", "D6"):
+                r["reason"] = "not applicable: D4 is no"
+        return table
+    _, labels, s = applied(BASE, OK_ROWS, edit=note)
+    assert labels == _expect(BASE, OK_ROWS) and s["decisions"]["D5"] == s["decisions"]["D6"] == ""
+
+
+def test_build_does_not_empty_a_filled_table_without_force(applied, tmp_path):
+    table = tmp_path / "table" / "decision_table.csv"
+    argv = ["build", "--gold", str(tmp_path / "gold.jsonl"), "--model-labels", str(tmp_path / "model.csv"),
+            "--pilot-key", "none", "--pilot-sheet", "none", "--review-key", "none",
+            "--review-sheet", "none", "--strict-key", "none", "--strict-sheet", "none",
+            "--out-dir", str(tmp_path / "table")]
+    empty = table.read_bytes()
+    assert dt.main(argv) == 0 and table.read_bytes() == empty      # an unfilled table is rebuilt freely
+    for cells in ({"decision": "yes"}, {"reason": "not applicable"}):
+        with open(table, newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        rows[5].update(cells)                                       # the D6 row, line 7
+        with open(table, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=dt.COLS)
+            w.writeheader()
+            w.writerows(rows)
+        filled = table.read_bytes()
+        with pytest.raises(SystemExit, match=r"already carries 1 filled decision or reason cells \(line 7 \(D6"):
+            dt.main(argv)
+        assert table.read_bytes() == filled
+        assert dt.main(argv + ["--force"]) == 0 and table.read_bytes() == empty
+
+
+def test_the_committed_table_covers_the_counted_pairs_and_applies_once_filled(tmp_path):
+    """Totals are recounted here from the gold file and the model's labels, not taken from the tool."""
+    import gzip
     with open(dt.TABLE, newline="", encoding="utf-8") as f:
         table = list(csv.DictReader(f))
-    if any(r["decision"].strip() for r in table):
-        pytest.skip("the authors have filled the decision table; the refusal no longer applies")
-    with pytest.raises(SystemExit, match=r"decisions still missing: D1, D2, D3, D4\)"):
-        dt.main(["apply", "--out-dir", str(tmp_path / "real")])
-    with pytest.raises(SystemExit, match="decisions still missing"):
-        dt.main(["apply", "--dry-run"])
-    assert not (tmp_path / "real").exists()
-
-    # a copy filled here (never the committed file) covers exactly the pairs the table counts
-    want_ids = sum(int(r["pair_ids"]) for r in table if r["group"] != "D")
-    want_texts = sum(int(r["sentence_pairs"]) for r in table if r["group"] != "D")
-    assert (want_ids, want_texts) == (2637, 1692)
-    for r in table:
-        if r["group"] == "D":
-            r["decision"] = BASE[r["relation"][:2]]
-        elif r["relation"] == R_PAC:
-            r["decision"] = "no"
-    with open(tmp_path / "copy.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=dt.COLS)
-        w.writeheader()
-        w.writerows(table)
-    assert dt.main(["apply", "--table", str(tmp_path / "copy.csv"), "--out-dir", str(tmp_path / "copy")]) == 0
-    with open(tmp_path / "copy" / "strict_by_rule_labels.csv", newline="", encoding="utf-8") as f:
+    with open(dt.MODEL_LABELS, newline="", encoding="utf-8") as f:
+        update = {r["pair_id"] for r in csv.DictReader(f) if r["update_conflict"].strip().lower() == "yes"}
+    texts = set()
+    with gzip.open(dt.GOLD, "rt", encoding="utf-8") as f:
+        for line in f:
+            g = json.loads(line)
+            if g["pair_id"] in update:
+                texts.add(frozenset((g["fact_a"], g["fact_b"])))
+                update.discard(g["pair_id"])
+    assert not update                                  # every labelled pair id is in the gold file
+    relation_rows = [r for r in table if r["group"] != "D"]
+    assert (sum(int(r["pair_ids"]) for r in relation_rows), len(texts)) == (2637, 1692)
+    assert sum(int(r["sentence_pairs"]) for r in relation_rows) == 1692
+    if not any(r["decision"].strip() for r in table):
+        pytest.skip("the committed decision table is not filled yet")
+    assert dt.main(["apply", "--out-dir", str(tmp_path / "real")]) == 0     # written to tmp, not the repo
+    with open(tmp_path / "real" / "strict_by_rule_labels.csv", newline="", encoding="utf-8") as f:
         labels = list(csv.DictReader(f))
-    assert len(labels) == len({r["pair_id"] for r in labels}) == want_ids
-    s = json.loads((tmp_path / "copy" / "STRICT_BY_RULE_SUMMARY.json").read_text(encoding="utf-8"))
-    assert s["overall"]["sentence_pairs"]["n"] == want_texts
-    by_group = {g: sum(int(r["pair_ids"]) for r in table if r["group"] == g) for g in "ABCP"}
-    assert {g: s["by_group"][g]["pair_ids"]["n"] for g in "ABCP"} == by_group
+    assert len(labels) == len({r["pair_id"] for r in labels}) == 2637
+    assert {r["strict_conflict"] for r in labels} <= {"yes", "no", "pending"}
+    s = json.loads((tmp_path / "real" / "STRICT_BY_RULE_SUMMARY.json").read_text(encoding="utf-8"))
+    assert s["overall"]["sentence_pairs"]["n"] == 1692
+    assert {g: s["by_group"][g]["pair_ids"]["n"] for g in "ABCP"} == {
+        g: sum(int(r["pair_ids"]) for r in relation_rows if r["group"] == g) for g in "ABCP"}
