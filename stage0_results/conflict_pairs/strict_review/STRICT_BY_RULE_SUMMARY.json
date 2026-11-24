@@ -1,0 +1,687 @@
+{
+ "what": "strict_conflict by rule from the authors' decision table, for the pairs the model annotator calls an update conflict. Not the model's labels and not gold_strict.",
+ "decisions": {
+  "D1": "yes",
+  "D2": "yes",
+  "D3": "confirm",
+  "D4": "no",
+  "D5": "",
+  "D6": ""
+ },
+ "pending_scope": null,
+ "overrides": [
+  {
+   "relation": "The origianl broadcaster of | is",
+   "group": "A",
+   "decision": "no",
+   "rule": "override",
+   "reason": "Override of D1: a programme can have a first broadcaster in each country. The first author answered no on S011."
+  },
+  {
+   "relation": "The original language of | is",
+   "group": "A",
+   "decision": "no",
+   "rule": "override",
+   "reason": "Override of D1: a work can have more than one original language. It is one attribute with 'was written in the language of' (rubric v2, check 2), which is in group C; the first author (S002) and the model both answered no."
+  }
+ ],
+ "overall": {
+  "pair_ids": {
+   "n": 2637,
+   "yes": 746,
+   "no": 1891,
+   "pending": 0,
+   "share_yes": 0.28289723170269243,
+   "share_no": 0.7171027682973076,
+   "share_pending": 0.0,
+   "share_yes_if_every_pending_is_yes": 0.28289723170269243
+  },
+  "sentence_pairs": {
+   "n": 1692,
+   "yes": 441,
+   "no": 1251,
+   "pending": 0,
+   "share_yes": 0.26063829787234044,
+   "share_no": 0.7393617021276596,
+   "share_pending": 0.0,
+   "share_yes_if_every_pending_is_yes": 0.26063829787234044
+  }
+ },
+ "by_group": {
+  "A": {
+   "pair_ids": {
+    "n": 283,
+    "yes": 247,
+    "no": 36,
+    "pending": 0,
+    "share_yes": 0.872791519434629,
+    "share_no": 0.127208480565371,
+    "share_pending": 0.0
+   },
+   "sentence_pairs": {
+    "n": 174,
+    "yes": 145,
+    "no": 29,
+    "pending": 0,
+    "share_yes": 0.8333333333333334,
+    "share_no": 0.16666666666666666,
+    "share_pending": 0.0
+   }
+  },
+  "B": {
+   "pair_ids": {
+    "n": 494,
+    "yes": 494,
+    "no": 0,
+    "pending": 0,
+    "share_yes": 1.0,
+    "share_no": 0.0,
+    "share_pending": 0.0
+   },
+   "sentence_pairs": {
+    "n": 293,
+    "yes": 293,
+    "no": 0,
+    "pending": 0,
+    "share_yes": 1.0,
+    "share_no": 0.0,
+    "share_pending": 0.0
+   }
+  },
+  "C": {
+   "pair_ids": {
+    "n": 1851,
+    "yes": 0,
+    "no": 1851,
+    "pending": 0,
+    "share_yes": 0.0,
+    "share_no": 1.0,
+    "share_pending": 0.0
+   },
+   "sentence_pairs": {
+    "n": 1218,
+    "yes": 0,
+    "no": 1218,
+    "pending": 0,
+    "share_yes": 0.0,
+    "share_no": 1.0,
+    "share_pending": 0.0
+   }
+  },
+  "P": {
+   "pair_ids": {
+    "n": 9,
+    "yes": 5,
+    "no": 4,
+    "pending": 0,
+    "share_yes": 0.5555555555555556,
+    "share_no": 0.4444444444444444,
+    "share_pending": 0.0
+   },
+   "sentence_pairs": {
+    "n": 7,
+    "yes": 3,
+    "no": 4,
+    "pending": 0,
+    "share_yes": 0.42857142857142855,
+    "share_no": 0.5714285714285714,
+    "share_pending": 0.0
+   }
+  }
+ },
+ "by_relation": [
+  {
+   "relation": "The origianl broadcaster of | is",
+   "group": "A",
+   "label": "no",
+   "rule": "override",
+   "pair_ids": 29,
+   "sentence_pairs": 24
+  },
+  {
+   "relation": "The original language of | is",
+   "group": "A",
+   "label": "no",
+   "rule": "override",
+   "pair_ids": 7,
+   "sentence_pairs": 5
+  },
+  {
+   "relation": "died in the city of",
+   "group": "A",
+   "label": "yes",
+   "rule": "D1",
+   "pair_ids": 52,
+   "sentence_pairs": 29
+  },
+  {
+   "relation": "was born in the city of",
+   "group": "A",
+   "label": "yes",
+   "rule": "D1",
+   "pair_ids": 48,
+   "sentence_pairs": 32
+  },
+  {
+   "relation": "was created in the country of",
+   "group": "A",
+   "label": "yes",
+   "rule": "D1",
+   "pair_ids": 121,
+   "sentence_pairs": 69
+  },
+  {
+   "relation": "was founded in the city of",
+   "group": "A",
+   "label": "yes",
+   "rule": "D1",
+   "pair_ids": 26,
+   "sentence_pairs": 15
+  },
+  {
+   "relation": "The Governor of | is",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 2,
+   "sentence_pairs": 1
+  },
+  {
+   "relation": "The capital of | is",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 67,
+   "sentence_pairs": 38
+  },
+  {
+   "relation": "The chairperson of | is",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 39,
+   "sentence_pairs": 24
+  },
+  {
+   "relation": "The chief executive officer of | is",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 43,
+   "sentence_pairs": 23
+  },
+  {
+   "relation": "The director of | is",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 26,
+   "sentence_pairs": 13
+  },
+  {
+   "relation": "The head coach of | is",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 18,
+   "sentence_pairs": 13
+  },
+  {
+   "relation": "The headquarters of | is located in the city of",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 70,
+   "sentence_pairs": 46
+  },
+  {
+   "relation": "The name of the current head of state in | is",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 26,
+   "sentence_pairs": 13
+  },
+  {
+   "relation": "The name of the current head of the | government is",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 36,
+   "sentence_pairs": 22
+  },
+  {
+   "relation": "is located in the continent of",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 71,
+   "sentence_pairs": 41
+  },
+  {
+   "relation": "is married to",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 91,
+   "sentence_pairs": 56
+  },
+  {
+   "relation": "unparsed",
+   "group": "B",
+   "label": "yes",
+   "rule": "D2",
+   "pair_ids": 5,
+   "sentence_pairs": 3
+  },
+  {
+   "relation": "'s child is",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 30,
+   "sentence_pairs": 18
+  },
+  {
+   "relation": "The author of | is",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 150,
+   "sentence_pairs": 99
+  },
+  {
+   "relation": "The company that produced | is",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 35,
+   "sentence_pairs": 22
+  },
+  {
+   "relation": "The official language of | is",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 47,
+   "sentence_pairs": 26
+  },
+  {
+   "relation": "The type of music that | plays is",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 52,
+   "sentence_pairs": 34
+  },
+  {
+   "relation": "The univeristy where | was educated is",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 74,
+   "sentence_pairs": 46
+  },
+  {
+   "relation": "is a citizen of",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 331,
+   "sentence_pairs": 228
+  },
+  {
+   "relation": "is affiliated with the religion of",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 161,
+   "sentence_pairs": 110
+  },
+  {
+   "relation": "is associated with the sport of",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 224,
+   "sentence_pairs": 135
+  },
+  {
+   "relation": "is employed by",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 43,
+   "sentence_pairs": 30
+  },
+  {
+   "relation": "is famous for",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 47,
+   "sentence_pairs": 35
+  },
+  {
+   "relation": "plays the position of",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 136,
+   "sentence_pairs": 96
+  },
+  {
+   "relation": "speaks the language of",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 48,
+   "sentence_pairs": 32
+  },
+  {
+   "relation": "was created by",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 93,
+   "sentence_pairs": 59
+  },
+  {
+   "relation": "was developed by",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 74,
+   "sentence_pairs": 49
+  },
+  {
+   "relation": "was founded by",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 116,
+   "sentence_pairs": 73
+  },
+  {
+   "relation": "was performed by",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 94,
+   "sentence_pairs": 63
+  },
+  {
+   "relation": "was written in the language of",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 34,
+   "sentence_pairs": 24
+  },
+  {
+   "relation": "worked in the city of",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 30,
+   "sentence_pairs": 21
+  },
+  {
+   "relation": "works in the field of",
+   "group": "C",
+   "label": "no",
+   "rule": "D3+D4=no",
+   "pair_ids": 32,
+   "sentence_pairs": 18
+  },
+  {
+   "relation": "The name of the current head of the | government is / unparsed",
+   "group": "P",
+   "label": "yes",
+   "rule": "P->D2",
+   "pair_ids": 5,
+   "sentence_pairs": 3
+  },
+  {
+   "relation": "The original language of | is / was written in the language of",
+   "group": "P",
+   "label": "no",
+   "rule": "P->override|D3+D4=no",
+   "pair_ids": 4,
+   "sentence_pairs": 4
+  }
+ ],
+ "vs_model_first_guideline": {
+  "what": "pair ids whose label by rule differs from the model's strict_conflict under the first guideline; pending labels are not compared",
+  "overall": {
+   "compared": 2637,
+   "differ": 30,
+   "pending_not_compared": 0
+  },
+  "by_group": {
+   "A": {
+    "compared": 283,
+    "differ": 29,
+    "pending_not_compared": 0
+   },
+   "B": {
+    "compared": 494,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "C": {
+    "compared": 1851,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "P": {
+    "compared": 9,
+    "differ": 1,
+    "pending_not_compared": 0
+   }
+  },
+  "by_relation": {
+   "The origianl broadcaster of | is": {
+    "compared": 29,
+    "differ": 29,
+    "pending_not_compared": 0
+   },
+   "The original language of | is": {
+    "compared": 7,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "died in the city of": {
+    "compared": 52,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "was born in the city of": {
+    "compared": 48,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "was created in the country of": {
+    "compared": 121,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "was founded in the city of": {
+    "compared": 26,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The Governor of | is": {
+    "compared": 2,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The capital of | is": {
+    "compared": 67,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The chairperson of | is": {
+    "compared": 39,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The chief executive officer of | is": {
+    "compared": 43,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The director of | is": {
+    "compared": 26,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The head coach of | is": {
+    "compared": 18,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The headquarters of | is located in the city of": {
+    "compared": 70,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The name of the current head of state in | is": {
+    "compared": 26,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The name of the current head of the | government is": {
+    "compared": 36,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "is located in the continent of": {
+    "compared": 71,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "is married to": {
+    "compared": 91,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "unparsed": {
+    "compared": 5,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "'s child is": {
+    "compared": 30,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The author of | is": {
+    "compared": 150,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The company that produced | is": {
+    "compared": 35,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The official language of | is": {
+    "compared": 47,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The type of music that | plays is": {
+    "compared": 52,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The univeristy where | was educated is": {
+    "compared": 74,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "is a citizen of": {
+    "compared": 331,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "is affiliated with the religion of": {
+    "compared": 161,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "is associated with the sport of": {
+    "compared": 224,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "is employed by": {
+    "compared": 43,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "is famous for": {
+    "compared": 47,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "plays the position of": {
+    "compared": 136,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "speaks the language of": {
+    "compared": 48,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "was created by": {
+    "compared": 93,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "was developed by": {
+    "compared": 74,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "was founded by": {
+    "compared": 116,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "was performed by": {
+    "compared": 94,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "was written in the language of": {
+    "compared": 34,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "worked in the city of": {
+    "compared": 30,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "works in the field of": {
+    "compared": 32,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The name of the current head of the | government is / unparsed": {
+    "compared": 5,
+    "differ": 0,
+    "pending_not_compared": 0
+   },
+   "The original language of | is / was written in the language of": {
+    "compared": 4,
+    "differ": 1,
+    "pending_not_compared": 0
+   }
+  }
+ },
+ "table": "decision_table.csv"
+}
