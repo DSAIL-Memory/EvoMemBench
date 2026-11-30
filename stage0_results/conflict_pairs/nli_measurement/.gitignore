@@ -1,0 +1,6 @@
+# Per-pair NLI scores are never committed: the method verifies with this model,
+# so its output stays away from the label files and from every annotator.
+nli_pair_scores*.jsonl
+nli_pair_scores*
+# Stub runs (hash scorer) are not data.
+*_STUB*

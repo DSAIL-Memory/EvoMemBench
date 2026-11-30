@@ -69,6 +69,9 @@ set of rows, with the figures per stratum and overall; the annotators must then
 be the same in both parts. The three cases write to different files
 (VALIDATION_SUMMARY, VALIDATION_TESTSET_SUMMARY, VALIDATION_COMBINED_SUMMARY).
 
+A later round is built with ``--seed``, ``--exclude-key <earlier key>`` (no sentence
+pair of an earlier sheet is drawn again), ``--no-disputed`` and ``--quota``.
+
 The page cannot be built from a rubric that is still a draft: ``build`` refuses
 a rubric file that contains "DRAFT" or an open "[R" marker. Nothing here
 changes the gold dataset.
@@ -445,7 +448,19 @@ def build(args) -> int:
         for rid, v in json.loads(rk.read_text(encoding="utf-8"))["rows"].items():
             disputed[rid] = {"shown_pair_id": v["shown_pair_id"], "update_conflict": stage4.get(rid)}
             seen |= {p["pair_id"] for p in v["pairs"]}
-    rows, drawn = select(gold, model, disputed, seen, seed=args.seed)
+    # A later round: pairs shown on an earlier validation sheet are not drawn again.
+    for ek in args.exclude_key or []:
+        for v in json.loads(pathlib.Path(ek).read_text(encoding="utf-8"))["rows"].values():
+            seen |= set(v["pair_ids"])
+    if args.no_disputed:            # their sentence pairs stay out of the agreement strata
+        disputed = {}
+    quotas = dict(QUOTAS)
+    for q in args.quota or []:
+        name, _, n = q.partition("=")
+        if name not in quotas or not n.isdigit():
+            raise SystemExit(f"--quota {q!r}: expected one of {sorted(quotas)} followed by =N")
+        quotas[name] = int(n)
+    rows, drawn = select(gold, model, disputed, seen, seed=args.seed, quotas=quotas)
     return _write_part("main", rows, drawn, args)
 
 
@@ -668,9 +683,12 @@ def render_md(rep: dict) -> str:
         L.append(f"- disputed rows: {d['sides_with_released_label']} with the released label, "
                  f"{d['sides_with_model']} with the model, of {d['n_used']} used "
                  f"({d['n_excluded_unsure']} of {d['n']} excluded as unsure)")
-        L.append(f"- time: median {_f(t['median_seconds'], 1)} s per pair over {t['rows_with_time']} "
-                 f"rows, {_f(t['total_minutes'], 1)} min in all; {t['rows_under_3_seconds']} rows "
-                 f"under 3 s; {t['rows_without_completion_time']} rows without a completion time")
+        if t["rows_with_time"]:
+            L.append(f"- time: median {_f(t['median_seconds'], 1)} s per pair over {t['rows_with_time']} "
+                     f"rows, {_f(t['total_minutes'], 1)} min in all; {t['rows_under_3_seconds']} rows "
+                     f"under 3 s; {t['rows_without_completion_time']} rows without a completion time")
+        else:
+            L.append("- time: the file holds answers only; no time per pair is recorded in it")
         L.append("")
         L.append("| comparison | used | agree | rate | Wilson 95 % | excluded (unsure) |")
         L.append("| --- | ---: | ---: | ---: | --- | ---: |")
@@ -761,6 +779,12 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--seed", type=int, default=SEED)
     b.add_argument("--lang", choices=sorted(I18N), default="en")
     b.add_argument("--dry-run", action="store_true", help="print the strata and write nothing")
+    b.add_argument("--exclude-key", action="append", default=None,
+                   help="key of an earlier validation sheet; its sentence pairs are not drawn again")
+    b.add_argument("--no-disputed", action="store_true",
+                   help="leave the stage 4 pairs off the sheet (a later round: both annotators know them)")
+    b.add_argument("--quota", action="append", default=None, metavar="STRATUM=N",
+                   help="change the number drawn from an agreement stratum")
     b.set_defaults(func=build)
     t = sub.add_parser("build-test-set", help="the test-set pairs on a sheet, page and key of their own")
     t.add_argument("--pairs", required=True, help="JSONL of test-set pairs (format in the module docstring)")

@@ -1,0 +1,2642 @@
+{
+ "what": "review_id -> sentence pair, stratum and machine labels; not opened by an annotator before both sheets are frozen",
+ "part": "main",
+ "seed": 2026112402,
+ "build_id": "d1c72647e9964fb6",
+ "n_rows": 150,
+ "strata": {
+  "disputed": {
+   "eligible": 0,
+   "requested": 0,
+   "drawn": 0
+  },
+  "core": {
+   "eligible": 1457,
+   "requested": 50,
+   "drawn": 50
+  },
+  "lookalike": {
+   "eligible": 92,
+   "requested": 50,
+   "drawn": 50
+  },
+  "update_only": {
+   "eligible": 98,
+   "requested": 25,
+   "drawn": 25
+  },
+  "quarantined": {
+   "eligible": 44,
+   "requested": 25,
+   "drawn": 25
+  }
+ },
+ "rows": {
+  "V000": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:1339-1476",
+   "pair_ids": [
+    "sh_32k:1339-1476",
+    "sh_64k:1378-1676"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V001": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:1413-3198",
+   "pair_ids": [
+    "sh_64k:1413-3198"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V002": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:60-1467",
+   "pair_ids": [
+    "sh_32k:60-1467",
+    "sh_64k:52-3378"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V003": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_32k:190-1060",
+   "pair_ids": [
+    "sh_32k:190-1060"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V004": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:3438-4131",
+   "pair_ids": [
+    "sh_64k:3438-4131"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V005": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:214-1086",
+   "pair_ids": [
+    "sh_32k:214-1086",
+    "sh_64k:77-1403"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V006": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1748-3906",
+   "pair_ids": [
+    "sh_64k:1748-3906"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V007": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:474-477",
+   "pair_ids": [
+    "sh_64k:474-477"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V008": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1265-1997",
+   "pair_ids": [
+    "sh_64k:1265-1997"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V009": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:2414-4446",
+   "pair_ids": [
+    "sh_64k:2414-4446"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V010": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:169-188",
+   "pair_ids": [
+    "sh_64k:169-188"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V011": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:2641-3197",
+   "pair_ids": [
+    "sh_64k:2641-3197"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V012": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:265-2252",
+   "pair_ids": [
+    "sh_32k:265-2252",
+    "sh_64k:322-4490"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V013": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:1398-1525",
+   "pair_ids": [
+    "sh_32k:1398-1525",
+    "sh_64k:1668-2289"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V014": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:2124-2849",
+   "pair_ids": [
+    "sh_64k:2124-2849"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V015": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:354-3712",
+   "pair_ids": [
+    "sh_64k:354-3712"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V016": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_32k:1768-1801",
+   "pair_ids": [
+    "sh_32k:1768-1801",
+    "sh_64k:732-978"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V017": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:2996-3303",
+   "pair_ids": [
+    "sh_64k:2996-3303"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V018": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:1579-3326",
+   "pair_ids": [
+    "sh_64k:1579-3326"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V019": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:565-3867",
+   "pair_ids": [
+    "sh_64k:565-3867"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V020": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:381-1671",
+   "pair_ids": [
+    "sh_32k:381-1671",
+    "sh_64k:1071-3266"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V021": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:846-847",
+   "pair_ids": [
+    "sh_32k:846-847",
+    "sh_64k:1602-1684"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V022": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:277-4292",
+   "pair_ids": [
+    "sh_64k:277-4292"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V023": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:206-1792",
+   "pair_ids": [
+    "sh_32k:206-1792",
+    "sh_64k:1280-2215"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V024": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:718-791",
+   "pair_ids": [
+    "sh_32k:718-791",
+    "sh_64k:631-4215",
+    "sh_6k:4-234"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V025": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:3261-3357",
+   "pair_ids": [
+    "sh_64k:3261-3357"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V026": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:586-2038",
+   "pair_ids": [
+    "sh_32k:586-2038",
+    "sh_64k:1848-4350"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V027": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:754-3791",
+   "pair_ids": [
+    "sh_64k:754-3791"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V028": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:1976-4051",
+   "pair_ids": [
+    "sh_64k:1976-4051"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V029": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1608-4512",
+   "pair_ids": [
+    "sh_64k:1608-4512"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V030": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:430-1907",
+   "pair_ids": [
+    "sh_64k:430-1907"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V031": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1388-1897",
+   "pair_ids": [
+    "sh_64k:1388-1897"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V032": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:37-153",
+   "pair_ids": [
+    "sh_32k:37-153",
+    "sh_64k:1096-2383"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V033": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:1192-2601",
+   "pair_ids": [
+    "sh_64k:1192-2601"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V034": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:655-2101",
+   "pair_ids": [
+    "sh_32k:655-2101",
+    "sh_64k:583-3868",
+    "sh_6k:55-441"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V035": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:3604-4416",
+   "pair_ids": [
+    "sh_64k:3604-4416"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V036": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:2430-4461",
+   "pair_ids": [
+    "sh_64k:2430-4461"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V037": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:1110-1668",
+   "pair_ids": [
+    "sh_32k:1110-1668"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V038": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1402-2765",
+   "pair_ids": [
+    "sh_64k:1402-2765"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V039": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_32k:560-896",
+   "pair_ids": [
+    "sh_32k:560-896"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V040": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:490-1563",
+   "pair_ids": [
+    "sh_32k:490-1563",
+    "sh_64k:698-2179"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V041": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:505-2087",
+   "pair_ids": [
+    "sh_32k:505-2087",
+    "sh_64k:440-3343"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V042": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:137-1201",
+   "pair_ids": [
+    "sh_32k:137-1201",
+    "sh_64k:1119-1199"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V043": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:451-2752",
+   "pair_ids": [
+    "sh_64k:451-2752"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V044": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:919-969",
+   "pair_ids": [
+    "sh_64k:919-969"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V045": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:259-2351",
+   "pair_ids": [
+    "sh_64k:259-2351"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V046": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:1148-2013",
+   "pair_ids": [
+    "sh_32k:1148-2013",
+    "sh_64k:1479-3411"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V047": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:1033-2071",
+   "pair_ids": [
+    "sh_64k:1033-2071"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V048": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:2339-4023",
+   "pair_ids": [
+    "sh_64k:2339-4023"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V049": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:437-4100",
+   "pair_ids": [
+    "sh_64k:437-4100"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V050": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:1847-2834",
+   "pair_ids": [
+    "sh_64k:1847-2834"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V051": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:1159-4246",
+   "pair_ids": [
+    "sh_64k:1159-4246"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V052": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1341-1583",
+   "pair_ids": [
+    "sh_64k:1341-1583"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V053": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:922-1499",
+   "pair_ids": [
+    "sh_64k:922-1499"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V054": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:1119-2827",
+   "pair_ids": [
+    "sh_64k:1119-2827"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V055": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:546-1281",
+   "pair_ids": [
+    "sh_64k:546-1281"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V056": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:3949-3988",
+   "pair_ids": [
+    "sh_64k:3949-3988"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V057": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1146-4477",
+   "pair_ids": [
+    "sh_64k:1146-4477"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V058": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:932-2439",
+   "pair_ids": [
+    "sh_64k:932-2439"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V059": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:181-1822",
+   "pair_ids": [
+    "sh_32k:181-1822",
+    "sh_64k:1410-2891"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V060": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:403-1093",
+   "pair_ids": [
+    "sh_32k:403-1093",
+    "sh_64k:1726-2445"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V061": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:1419-3791",
+   "pair_ids": [
+    "sh_64k:1419-3791"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V062": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:235-1342",
+   "pair_ids": [
+    "sh_32k:235-1342",
+    "sh_64k:477-2826"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V063": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:198-704",
+   "pair_ids": [
+    "sh_64k:198-704"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V064": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_32k:355-1597",
+   "pair_ids": [
+    "sh_32k:355-1597"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V065": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:702-3860",
+   "pair_ids": [
+    "sh_64k:702-3860"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V066": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:65-1266",
+   "pair_ids": [
+    "sh_64k:65-1266"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V067": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:239-836",
+   "pair_ids": [
+    "sh_64k:239-836"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V068": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:416-2642",
+   "pair_ids": [
+    "sh_64k:416-2642"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V069": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:2168-4352",
+   "pair_ids": [
+    "sh_64k:2168-4352"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V070": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:1627-4077",
+   "pair_ids": [
+    "sh_64k:1627-4077"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V071": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:526-4302",
+   "pair_ids": [
+    "sh_64k:526-4302"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V072": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:1535-3799",
+   "pair_ids": [
+    "sh_64k:1535-3799"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V073": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:157-2151",
+   "pair_ids": [
+    "sh_32k:157-2151",
+    "sh_64k:141-4071"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V074": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:102-370",
+   "pair_ids": [
+    "sh_32k:102-370",
+    "sh_64k:1918-3053",
+    "sh_6k:105-211"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V075": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:985-1706",
+   "pair_ids": [
+    "sh_32k:985-1706",
+    "sh_64k:3039-3124"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V076": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:158-1246",
+   "pair_ids": [
+    "sh_64k:158-1246"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V077": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:251-4040",
+   "pair_ids": [
+    "sh_64k:251-4040"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V078": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1296-4524",
+   "pair_ids": [
+    "sh_64k:1296-4524"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V079": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_32k:398-1770",
+   "pair_ids": [
+    "sh_32k:398-1770",
+    "sh_64k:1222-2943"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V080": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:317-3290",
+   "pair_ids": [
+    "sh_64k:317-3290"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V081": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:2312-2545",
+   "pair_ids": [
+    "sh_64k:2312-2545"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V082": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:880-1033",
+   "pair_ids": [
+    "sh_32k:880-1033",
+    "sh_64k:1051-1836"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V083": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:1130-1164",
+   "pair_ids": [
+    "sh_32k:1130-1164",
+    "sh_64k:1046-2541",
+    "sh_6k:115-432"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V084": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:2030-2276",
+   "pair_ids": [
+    "sh_32k:2030-2276",
+    "sh_64k:748-4095"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V085": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:451-2859",
+   "pair_ids": [
+    "sh_64k:451-2859"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V086": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:73-904",
+   "pair_ids": [
+    "sh_32k:73-904",
+    "sh_64k:355-888"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V087": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:1263-3086",
+   "pair_ids": [
+    "sh_64k:1263-3086"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V088": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:2643-3329",
+   "pair_ids": [
+    "sh_64k:2643-3329"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V089": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:171-2416",
+   "pair_ids": [
+    "sh_64k:171-2416"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V090": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:1105-3320",
+   "pair_ids": [
+    "sh_64k:1105-3320"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V091": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:1530-1863",
+   "pair_ids": [
+    "sh_32k:1530-1863",
+    "sh_64k:1464-3032"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V092": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:387-2262",
+   "pair_ids": [
+    "sh_64k:387-2262"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V093": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:3520-4416",
+   "pair_ids": [
+    "sh_64k:3520-4416"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V094": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:2995-4569",
+   "pair_ids": [
+    "sh_64k:2995-4569"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V095": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_32k:791-1935",
+   "pair_ids": [
+    "sh_32k:791-1935"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V096": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1970-2890",
+   "pair_ids": [
+    "sh_64k:1970-2890"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V097": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:552-746",
+   "pair_ids": [
+    "sh_32k:552-746",
+    "sh_64k:2715-3242",
+    "sh_6k:210-239"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V098": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:20-171",
+   "pair_ids": [
+    "sh_32k:20-171",
+    "sh_64k:1457-1774"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V099": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:2951-4566",
+   "pair_ids": [
+    "sh_64k:2951-4566"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V100": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:1593-2783",
+   "pair_ids": [
+    "sh_64k:1593-2783"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V101": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:3636-3924",
+   "pair_ids": [
+    "sh_64k:3636-3924"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V102": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:715-1186",
+   "pair_ids": [
+    "sh_64k:715-1186"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V103": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:421-599",
+   "pair_ids": [
+    "sh_32k:421-599",
+    "sh_64k:1081-2592"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V104": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:895-904",
+   "pair_ids": [
+    "sh_32k:895-904",
+    "sh_64k:355-1159"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V105": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:1370-4003",
+   "pair_ids": [
+    "sh_64k:1370-4003"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V106": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:8-908",
+   "pair_ids": [
+    "sh_32k:8-908",
+    "sh_64k:572-2462",
+    "sh_6k:132-230"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V107": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:1165-1372",
+   "pair_ids": [
+    "sh_32k:1165-1372",
+    "sh_64k:741-4181"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V108": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:2235-3326",
+   "pair_ids": [
+    "sh_64k:2235-3326"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V109": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:312-1990",
+   "pair_ids": [
+    "sh_32k:312-1990",
+    "sh_64k:2525-4295"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V110": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1652-4285",
+   "pair_ids": [
+    "sh_64k:1652-4285"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V111": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:2045-2255",
+   "pair_ids": [
+    "sh_32k:2045-2255",
+    "sh_64k:586-2181"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V112": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:603-1354",
+   "pair_ids": [
+    "sh_64k:603-1354"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V113": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:2176-3555",
+   "pair_ids": [
+    "sh_64k:2176-3555"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V114": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:474-2826",
+   "pair_ids": [
+    "sh_64k:474-2826"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V115": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:2073-4189",
+   "pair_ids": [
+    "sh_64k:2073-4189"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V116": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1718-3919",
+   "pair_ids": [
+    "sh_64k:1718-3919"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V117": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:510-2057",
+   "pair_ids": [
+    "sh_64k:510-2057"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V118": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:462-1669",
+   "pair_ids": [
+    "sh_32k:462-1669"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V119": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:589-2851",
+   "pair_ids": [
+    "sh_64k:589-2851"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V120": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:1201-3394",
+   "pair_ids": [
+    "sh_64k:1201-3394"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V121": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:607-1564",
+   "pair_ids": [
+    "sh_32k:607-1564",
+    "sh_64k:2818-3113"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V122": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:681-2658",
+   "pair_ids": [
+    "sh_64k:681-2658"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V123": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:190-344",
+   "pair_ids": [
+    "sh_32k:190-344",
+    "sh_64k:1166-2068"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V124": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:3575-4016",
+   "pair_ids": [
+    "sh_64k:3575-4016"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V125": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:1270-1750",
+   "pair_ids": [
+    "sh_32k:1270-1750",
+    "sh_64k:423-2170"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V126": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:631-3260",
+   "pair_ids": [
+    "sh_64k:631-3260"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V127": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:1118-1361",
+   "pair_ids": [
+    "sh_32k:1118-1361",
+    "sh_64k:2251-2364",
+    "sh_6k:79-365"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V128": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:443-3754",
+   "pair_ids": [
+    "sh_64k:443-3754"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V129": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:2950-3875",
+   "pair_ids": [
+    "sh_64k:2950-3875"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V130": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:2642-2783",
+   "pair_ids": [
+    "sh_64k:2642-2783"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V131": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1173-4270",
+   "pair_ids": [
+    "sh_64k:1173-4270"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V132": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:2783-3936",
+   "pair_ids": [
+    "sh_64k:2783-3936"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V133": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:979-1267",
+   "pair_ids": [
+    "sh_32k:979-1267",
+    "sh_64k:3375-4511"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V134": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:350-3562",
+   "pair_ids": [
+    "sh_64k:350-3562"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V135": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:162-3373",
+   "pair_ids": [
+    "sh_64k:162-3373"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V136": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:533-1971",
+   "pair_ids": [
+    "sh_32k:533-1971",
+    "sh_64k:1027-3729"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V137": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_32k:403-2249",
+   "pair_ids": [
+    "sh_32k:403-2249",
+    "sh_64k:2168-2445"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V138": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:1358-1572",
+   "pair_ids": [
+    "sh_32k:1358-1572",
+    "sh_64k:1934-4106"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V139": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:1941-3690",
+   "pair_ids": [
+    "sh_64k:1941-3690"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V140": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1827-1886",
+   "pair_ids": [
+    "sh_64k:1827-1886"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V141": {
+   "stratum": "core",
+   "shown_pair_id": "sh_32k:437-1597",
+   "pair_ids": [
+    "sh_32k:437-1597",
+    "sh_64k:614-3327"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": true
+   },
+   "stage4": null
+  },
+  "V142": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_64k:945-2640",
+   "pair_ids": [
+    "sh_64k:945-2640"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V143": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1158-2865",
+   "pair_ids": [
+    "sh_64k:1158-2865"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V144": {
+   "stratum": "core",
+   "shown_pair_id": "sh_64k:1595-3626",
+   "pair_ids": [
+    "sh_64k:1595-3626"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": true,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V145": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:2393-3968",
+   "pair_ids": [
+    "sh_64k:2393-3968"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V146": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:245-2278",
+   "pair_ids": [
+    "sh_32k:245-2278",
+    "sh_64k:696-4398",
+    "sh_6k:243-281"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V147": {
+   "stratum": "update_only",
+   "shown_pair_id": "sh_32k:1336-1624",
+   "pair_ids": [
+    "sh_32k:1336-1624",
+    "sh_64k:895-3699"
+   ],
+   "sources": {
+    "gold_update": true,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": true,
+    "model_update": true,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V148": {
+   "stratum": "lookalike",
+   "shown_pair_id": "sh_64k:1918-2374",
+   "pair_ids": [
+    "sh_64k:1918-2374"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": false,
+    "judge_strict": false,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  },
+  "V149": {
+   "stratum": "quarantined",
+   "shown_pair_id": "sh_64k:230-2102",
+   "pair_ids": [
+    "sh_64k:230-2102"
+   ],
+   "sources": {
+    "gold_update": false,
+    "gold_strict": false,
+    "judge_update": true,
+    "judge_strict": true,
+    "parser_same_key": false,
+    "model_update": false,
+    "model_strict_first_guideline": false
+   },
+   "stage4": null
+  }
+ }
+}

@@ -60,9 +60,21 @@ over the pairs both annotators answered yes or no, and is given with the number 
 and the number left out as unsure. The 40 pairs of stage 4 are reported apart from the 110 that
 no human had labelled before.
 
-*Not yet agreed by the authors:* a threshold on kappa for the wording of the paper (proposed:
-0.80 and above "validated"; 0.67 to 0.80 stated as a limitation; below 0.67 the phrase
-"human-validated" is not used), and a third annotator who is not an author.
+**Thresholds for the wording of the paper,** fixed on 24 November at the first author's
+instruction, after both sheets were filled and before either was scored against a machine
+label. (That the two sheets agree on all but one pair was already known to the authors.)
+
+- Between the annotators, `update_conflict`: Cohen's kappa of 0.80 or more is reported as
+  "validated by two annotators"; 0.67 to 0.80 is stated as a limitation; below 0.67 the phrase
+  "human-validated" is not used.
+- The model's `update_conflict` labels against the human label (the pairs on which both
+  annotators give the same yes or no): they are described as "validated against human labels"
+  if kappa over a sheet is 0.80 or more and agreement on its pairs that no human had
+  labelled before is 0.90 or more. Each sheet is reported with how it was filled. Agreement is reported for every stratum whatever the outcome.
+- `strict_conflict` has no threshold; it is assigned by rule and the agreement is reported.
+- No label produced by a model is called a human label or a gold label, whatever the scores.
+
+*Not yet agreed:* a third annotator who is not an author.
 
 ## 5. Results so far
 
@@ -76,6 +88,12 @@ no human had labelled before.
   ids (40 sentence pairs). Annotator A agreed with the model on 56 of the 57. Ten of the 40
   sentence pairs had been in the seed and shown to the model as examples; on the 30 others A
   agreed with the model on 29. The model had been calibrated on B's seed labels, not on A's.
+- **Independent audit (stage 5), first sheet (§6, item 12).** The two annotators, working
+  separately, give the same `update_conflict` answer on 149 of 150 pairs (kappa 0.987) and the
+  same `strict_conflict` answer on 149 (kappa 0.964); they differ on one pair. Neither answered
+  unsure. The model's `update_conflict` agrees with A on 150 and with B on 149. On the 40 pairs
+  of stage 4 both side with the model on all 40. On the 110 pairs every source agrees on, no
+  pair is contradicted by both annotators (Wilson 95 per cent upper limit 0.034).
 - **Rules (stage 0), as decided by A on 24 November.** Relations that hold one value by
   definition and those that hold one at a time in the ordinary case are strict conflicts;
   relations for which several values are normal are not, whatever the two values are; the
@@ -124,6 +142,15 @@ no human had labelled before.
     was replaced on 24 November: a sentence that could not be true on its own does not make a
     strict conflict. Some answers given under rubric v1 differ from what v2 prescribes; they
     are kept as given.
+12. **How the first stage 5 sheet was filled.** Each annotator decided every answer alone,
+    and neither saw the other's answers (authors' statement, 24 and 25 November). The answers
+    were then entered into the sheet file with a software tool, which chose no answer. The
+    released files therefore hold the answers only; the page's time columns do not record
+    reading time and are not released, and this sheet has no record of reading time. A
+    second sheet was drawn on
+    24 November (seed 2026112402; 150 sentence pairs, none of them on the first sheet and none
+    from stage 4; 50 on which every source says conflict, 50 look-alike negatives, 25 on which
+    GPT-5 mini alone says no and 25 on which it alone says yes).
 
 ## 7. What the paper may say
 

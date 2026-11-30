@@ -147,6 +147,28 @@ def test_quotas_seed_and_dry_run(world, tmp_path):
     assert drawn["update_only"]["drawn"] == 0 and len(rows) == 3
 
 
+def test_a_later_round_repeats_no_pair_and_can_drop_the_disputed_ones(world, tmp_path):
+    first = world("r1", quota="core=2")
+    k1 = _key(first)
+    shown1 = {v["shown_pair_id"] for v in k1["rows"].values()}
+    core1 = {v["shown_pair_id"] for v in k1["rows"].values() if v["stratum"] == "core"}
+    assert len(core1) == 2 and k1["strata"]["core"] == {"eligible": 4, "requested": 2, "drawn": 2}
+
+    second = world("r2", seed=7, exclude_key=first / "validation_key.json", no_disputed=True)
+    k2 = _key(second)
+    shown2 = {v["shown_pair_id"] for v in k2["rows"].values()}
+    assert not shown1 & shown2                              # nothing shown before comes back
+    assert "disputed" not in {v["stratum"] for v in k2["rows"].values()}
+    assert k2["strata"]["disputed"] == {"eligible": 0, "requested": 0, "drawn": 0}
+    # the two core pairs left over, and nothing else: every other stratum was exhausted in round 1
+    assert {v["shown_pair_id"] for v in k2["rows"].values()} == {f"sh_6k:c{i}" for i in range(4)} - core1
+    assert set(DISPUTED.values()).isdisjoint(shown2)        # disputed pairs do not leak into a stratum
+    assert k2["build_id"] != k1["build_id"]
+
+    with pytest.raises(SystemExit):
+        world("bad", quota="nonsense=3")
+
+
 # ── page ─────────────────────────────────────────────────────────────────────
 
 def test_page_asks_two_questions_and_records_time(world):
