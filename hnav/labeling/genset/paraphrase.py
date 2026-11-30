@@ -59,7 +59,6 @@ from __future__ import annotations
 
 import argparse
 import contextlib
-import fcntl
 import hashlib
 import json
 import os
@@ -73,6 +72,12 @@ import urllib.request
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
+
+try:  # POSIX
+    import fcntl
+except ImportError:  # Windows: msvcrt locks a byte range instead
+    fcntl = None
+    import msvcrt
 
 REPO = Path(__file__).resolve().parents[3]
 if __package__ in (None, ""):  # run as a script
@@ -129,7 +134,11 @@ def acquire_lock(path: Path | str):
     lp.parent.mkdir(parents=True, exist_ok=True)
     handle = open(lp, "a+")
     try:
-        fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if fcntl is not None:
+            fcntl.flock(handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        else:
+            handle.seek(0)
+            msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
     except OSError:
         handle.close()
         raise FileInUse(f"{path} is in use by another rewording process (lock {lp}); "
@@ -147,9 +156,14 @@ def exclusive(*paths):
         yield
     finally:
         for h in handles:
-            with contextlib.suppress(OSError):
-                os.unlink(h.name)           # still held: nobody else owns this file
-            h.close()
+            if fcntl is not None:
+                with contextlib.suppress(OSError):
+                    os.unlink(h.name)       # still held: nobody else owns this file
+                h.close()
+            else:                           # Windows cannot delete an open file
+                h.close()
+                with contextlib.suppress(OSError):
+                    os.unlink(h.name)
 
 
 class BackendCallError(BackendError):
@@ -340,8 +354,8 @@ class ClaudeCliBackend:
             t0 = time.monotonic()
             try:
                 proc = subprocess.run(self.command(level), input=user_message(batch),
-                                      capture_output=True, text=True, cwd=self.workdir,
-                                      timeout=self.timeout)
+                                      capture_output=True, text=True, encoding="utf-8",
+                                      cwd=self.workdir, timeout=self.timeout)
             except (OSError, subprocess.TimeoutExpired) as e:
                 raise BackendCallError(f"cannot run {self.executable}: {e}") from None
             self.last_call["duration_s"] = round(time.monotonic() - t0, 3)

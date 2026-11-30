@@ -9,3 +9,8 @@
 *.yml  text eol=lf
 *.env  text eol=lf
 *.template text eol=lf
+
+# Inputs of the test-set generator and its development stores are hashed (prompt SHA,
+# registry SHA, plan SHA). A CRLF checkout on Windows changes those hashes.
+hnav/labeling/genset/**     text eol=lf
+stage0_results/genset_dev/** text eol=lf
