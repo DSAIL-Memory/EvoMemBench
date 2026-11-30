@@ -1,0 +1,217 @@
+{
+ "_note": "Measured 25 November 2026 on the laptop with the benchmark's chunker (chunk_text_into_sentences: punkt sentence split, gpt-4o-mini encoding via tiktoken, 4,096 tokens a chunk), nltk.download replaced by a no-op because the punkt data was already present. Stores planned from the committed registry (as published with this file) with throwaway seeds 7700 (test) and 7701 (cal1); every canonical sentence padded with one-token English words to exactly W words. No model was called. The stub store is development store dev2 (seed 2026112502) reworded by the stub backend, whose sentences are not data.",
+ "budget": {
+  "chunks": 9,
+  "chunk_size": 4096,
+  "records": 1250,
+  "tokens_per_record": 29.49
+ },
+ "canonical": {
+  "test": {
+   "tokens_per_record": 14.15,
+   "words_per_record": 8.3,
+   "words_max": 13,
+   "chunks": 5
+  },
+  "cal1": {
+   "tokens_per_record": 14.12,
+   "words_per_record": 8.26,
+   "words_max": 13,
+   "chunks": 5
+  }
+ },
+ "frame_words_tokens_per_word": {
+  "words": 480,
+  "mean": 1.006,
+  "max": 2,
+  "source": "canonical templates and fallback frames of the registry, slots removed"
+ },
+ "all_records_at_W_words": {
+  "columns": [
+   "W",
+   "chunks_test",
+   "tokens_per_record_test",
+   "chunks_cal1",
+   "tokens_per_record_cal1"
+  ],
+  "rows": [
+   [
+    14,
+    7,
+    19.85,
+    7,
+    19.86
+   ],
+   [
+    15,
+    7,
+    20.85,
+    7,
+    20.86
+   ],
+   [
+    16,
+    7,
+    21.85,
+    7,
+    21.86
+   ],
+   [
+    17,
+    8,
+    22.85,
+    8,
+    22.86
+   ],
+   [
+    18,
+    8,
+    23.85,
+    8,
+    23.86
+   ],
+   [
+    19,
+    8,
+    24.85,
+    8,
+    24.86
+   ],
+   [
+    20,
+    8,
+    25.85,
+    9,
+    25.86
+   ],
+   [
+    21,
+    9,
+    26.85,
+    9,
+    26.86
+   ],
+   [
+    22,
+    9,
+    27.85,
+    9,
+    27.86
+   ],
+   [
+    23,
+    9,
+    28.85,
+    9,
+    28.86
+   ],
+   [
+    24,
+    10,
+    29.85,
+    10,
+    29.86
+   ],
+   [
+    25,
+    10,
+    30.85,
+    10,
+    30.86
+   ],
+   [
+    26,
+    10,
+    31.85,
+    10,
+    31.86
+   ],
+   [
+    27,
+    11,
+    32.85,
+    11,
+    32.86
+   ],
+   [
+    28,
+    11,
+    33.85,
+    11,
+    33.86
+   ],
+   [
+    29,
+    11,
+    34.85,
+    11,
+    34.86
+   ],
+   [
+    30,
+    12,
+    35.85,
+    12,
+    35.86
+   ]
+  ]
+ },
+ "largest_W_in_nine_chunks": 23,
+ "word_limit_set": 22,
+ "stub_store_dev2": {
+  "chunk_check": {
+   "chunk_size": 4096,
+   "chunker": "benchmark",
+   "chunks": 6,
+   "fallback_chunker": false,
+   "longest_record_words": 17,
+   "max_chunks": 9,
+   "max_words": 22,
+   "serials_cut_from_their_record": [
+    {
+     "chunk": 0,
+     "key_id": "d2-k0161",
+     "questioned": true,
+     "record_id": "d2-0231",
+     "role": "old",
+     "serial": 251
+    },
+    {
+     "chunk": 1,
+     "key_id": "d2-k0373",
+     "questioned": true,
+     "record_id": "d2-0535",
+     "role": "new",
+     "serial": 494
+    },
+    {
+     "chunk": 2,
+     "key_id": "d2-k0057",
+     "questioned": false,
+     "record_id": "d2-0083",
+     "role": "lookalike",
+     "serial": 738
+    },
+    {
+     "chunk": 3,
+     "key_id": "d2-k0738",
+     "questioned": false,
+     "record_id": "d2-1038",
+     "role": "other",
+     "serial": 984
+    },
+    {
+     "chunk": 4,
+     "key_id": "d2-k0102",
+     "questioned": true,
+     "record_id": "d2-0147",
+     "role": "unique",
+     "serial": 1220
+    }
+   ],
+   "status": "verified"
+  },
+  "records": 1250,
+  "note": "5 of 5 chunk boundaries leave the next record's serial at the end of the chunk before it; the roles are whatever record happens to stand there (here old, new, lookalike, other, unique)."
+ }
+}

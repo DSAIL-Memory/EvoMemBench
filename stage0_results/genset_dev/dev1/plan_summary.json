@@ -1,0 +1,35 @@
+{
+ "plan": "stage0_results/genset_dev/dev1/plan.jsonl",
+ "split": "dev",
+ "store": "dev1",
+ "seed": 2026112501,
+ "size": "small",
+ "registry_sha256": "ba43bbf8c1bcffacf72ac23fe6347981e5acb6dea89d173e3d3eaf12a24e54e9",
+ "records": 326,
+ "roles": {
+  "lookalike": 80,
+  "new": 80,
+  "old": 80,
+  "other": 66,
+  "unique": 20
+ },
+ "relations": 20,
+ "subjects": 180,
+ "questions": 100,
+ "lookalike_shares": {
+  "new": 20,
+  "none": 40,
+  "old": 20
+ },
+ "lookalike_frame_shared": 40,
+ "frame_condition": {
+  "different": 40,
+  "same": 40
+ },
+ "levels": {
+  "L1": 165,
+  "L2": 161
+ },
+ "twins_plan": "stage0_results/genset_dev/dev1/twins_plan.jsonl",
+ "twin_pairs": 60
+}

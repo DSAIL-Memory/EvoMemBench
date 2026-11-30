@@ -1,0 +1,321 @@
+{
+ "_note": "Relation table of paper/PROTOCOL_TESTSET_DESIGN.md section 1. s = seen (benchmark relations in the test store and the calibration stores), u = unseen (test store only), c = calibration only, in the order the design lists them. kind follows the groups of stage0_results/conflict_pairs/strict_review/decision_table.csv: A and B are single, C is multi. Table of 25 November 2026: six of the twenty test relations have a person as value (s08-s10, u08-u10); the rule and the seeded draw are in data/README.md. substring_rule 'scorer' applies the pool rules to the values as the scorer normalises them.",
+ "pool_split_seed": 20261126,
+ "name_seed": 20261127,
+ "substring_rule": "scorer",
+ "pool_min": {
+  "seen": 40,
+  "other": 20
+ },
+ "composition": {
+  "conflicted_per_relation": 15,
+  "unique_per_relation": 5,
+  "others": 250,
+  "max_chunks": 9,
+  "chunk_size": 4096
+ },
+ "stores": {
+  "test": {
+   "split": "test",
+   "slot": 0,
+   "record_prefix": "t",
+   "key_prefix": "k"
+  },
+  "cal1": {
+   "split": "calibration",
+   "slot": 1,
+   "record_prefix": "c1-",
+   "key_prefix": "c1-k"
+  },
+  "cal2": {
+   "split": "calibration",
+   "slot": 2,
+   "record_prefix": "c2-",
+   "key_prefix": "c2-k"
+  },
+  "cal3": {
+   "split": "calibration",
+   "slot": 3,
+   "record_prefix": "c3-",
+   "key_prefix": "c3-k"
+  },
+  "cal4": {
+   "split": "calibration",
+   "slot": 4,
+   "record_prefix": "c4-",
+   "key_prefix": "c4-k"
+  }
+ },
+ "relations": [
+  {
+   "id": "s01",
+   "group": "seen",
+   "canonical": "{s} was born in the city of {o}.",
+   "subject_type": "person",
+   "pool": "city",
+   "kind": "single",
+   "question": "In which city was {s} born?"
+  },
+  {
+   "id": "s02",
+   "group": "seen",
+   "canonical": "The headquarters of {s} is located in the city of {o}.",
+   "subject_type": "organisation",
+   "pool": "city",
+   "kind": "single",
+   "question": "In which city is the headquarters of {s} located?"
+  },
+  {
+   "id": "s03",
+   "group": "seen",
+   "canonical": "The capital of {s} is {o}.",
+   "subject_type": "country",
+   "pool": "city",
+   "kind": "single",
+   "question": "What is the capital of {s}?"
+  },
+  {
+   "id": "s04",
+   "group": "seen",
+   "canonical": "{s} is a citizen of {o}.",
+   "subject_type": "person",
+   "pool": "country",
+   "kind": "multi",
+   "question": "What is the country of citizenship of {s}?"
+  },
+  {
+   "id": "s05",
+   "group": "seen",
+   "canonical": "{s} is associated with the sport of {o}.",
+   "subject_type": "person",
+   "pool": "sport",
+   "kind": "multi",
+   "question": "Which sport is {s} associated with?"
+  },
+  {
+   "id": "s06",
+   "group": "seen",
+   "canonical": "{s} plays the position of {o}.",
+   "subject_type": "person",
+   "pool": "position",
+   "kind": "multi",
+   "question": "Which position does {s} play?"
+  },
+  {
+   "id": "s07",
+   "group": "seen",
+   "canonical": "{s} was developed by {o}.",
+   "subject_type": "product",
+   "pool": "developer",
+   "kind": "multi",
+   "question": "Which organisation developed {s}?"
+  },
+  {
+   "id": "s08",
+   "group": "seen",
+   "canonical": "{s} is married to {o}.",
+   "subject_type": "person",
+   "pool": "public figure",
+   "kind": "single",
+   "question": "Who is {s} married to?"
+  },
+  {
+   "id": "s09",
+   "group": "seen",
+   "canonical": "The author of {s} is {o}.",
+   "subject_type": "book",
+   "pool": "writer",
+   "kind": "multi",
+   "question": "Who is the author of {s}?"
+  },
+  {
+   "id": "s10",
+   "group": "seen",
+   "canonical": "{s} was founded by {o}.",
+   "subject_type": "organisation",
+   "pool": "business person",
+   "kind": "multi",
+   "question": "Who founded {s}?"
+  },
+  {
+   "id": "u01",
+   "group": "unseen",
+   "canonical": "The currency of {s} is the {o}.",
+   "subject_type": "country",
+   "pool": "currency",
+   "kind": "single",
+   "question": "What is the currency of {s}?"
+  },
+  {
+   "id": "u02",
+   "group": "unseen",
+   "canonical": "The blood type of {s} is {o}.",
+   "subject_type": "person",
+   "pool": "blood type",
+   "kind": "single",
+   "question": "What is the blood type of {s}?"
+  },
+  {
+   "id": "u03",
+   "group": "unseen",
+   "canonical": "The home stadium of {s} is {o}.",
+   "subject_type": "team",
+   "pool": "stadium",
+   "kind": "single",
+   "question": "What is the home stadium of {s}?"
+  },
+  {
+   "id": "u04",
+   "group": "unseen",
+   "canonical": "The port of registry of {s} is {o}.",
+   "subject_type": "ship",
+   "pool": "port",
+   "kind": "single",
+   "question": "What is the port of registry of {s}?"
+  },
+  {
+   "id": "u05",
+   "group": "unseen",
+   "canonical": "The main hub of {s} is {o}.",
+   "subject_type": "airline",
+   "pool": "airport",
+   "kind": "single",
+   "question": "What is the main hub of {s}?"
+  },
+  {
+   "id": "u06",
+   "group": "unseen",
+   "canonical": "The highest mountain of {s} is {o}.",
+   "subject_type": "country",
+   "pool": "mountain",
+   "kind": "single",
+   "question": "What is the highest mountain of {s}?"
+  },
+  {
+   "id": "u07",
+   "group": "unseen",
+   "canonical": "The official flower of {s} is the {o}.",
+   "subject_type": "town",
+   "pool": "flower",
+   "kind": "single",
+   "question": "What is the official flower of {s}?"
+  },
+  {
+   "id": "u08",
+   "group": "unseen",
+   "canonical": "The architect of {s} is {o}.",
+   "subject_type": "building",
+   "pool": "architect",
+   "kind": "single",
+   "question": "Who is the architect of {s}?"
+  },
+  {
+   "id": "u09",
+   "group": "unseen",
+   "canonical": "The captain of {s} is {o}.",
+   "subject_type": "team",
+   "pool": "athlete",
+   "kind": "single",
+   "question": "Who is the captain of {s}?"
+  },
+  {
+   "id": "u10",
+   "group": "unseen",
+   "canonical": "The patron saint of {s} is {o}.",
+   "subject_type": "town",
+   "pool": "saint",
+   "kind": "single",
+   "question": "Who is the patron saint of {s}?"
+  },
+  {
+   "id": "c01",
+   "group": "calibration",
+   "canonical": "{s} died in the city of {o}.",
+   "subject_type": "person",
+   "pool": "city",
+   "kind": "single",
+   "question": "In which city did {s} die?"
+  },
+  {
+   "id": "c02",
+   "group": "calibration",
+   "canonical": "{s} was founded in the city of {o}.",
+   "subject_type": "organisation",
+   "pool": "city",
+   "kind": "single",
+   "question": "In which city was {s} founded?"
+  },
+  {
+   "id": "c03",
+   "group": "calibration",
+   "canonical": "{s} was created in the country of {o}.",
+   "subject_type": "song",
+   "pool": "country",
+   "kind": "single",
+   "question": "In which country was {s} created?"
+  },
+  {
+   "id": "c04",
+   "group": "calibration",
+   "canonical": "{s} is located in the continent of {o}.",
+   "subject_type": "country",
+   "pool": "continent",
+   "kind": "single",
+   "question": "On which continent is {s} located?"
+  },
+  {
+   "id": "c05",
+   "group": "calibration",
+   "canonical": "{s} is affiliated with the religion of {o}.",
+   "subject_type": "person",
+   "pool": "religion",
+   "kind": "multi",
+   "question": "Which religion is {s} affiliated with?"
+  },
+  {
+   "id": "c06",
+   "group": "calibration",
+   "canonical": "{s} speaks the language of {o}.",
+   "subject_type": "person",
+   "pool": "language",
+   "kind": "multi",
+   "question": "Which language does {s} speak?"
+  },
+  {
+   "id": "c07",
+   "group": "calibration",
+   "canonical": "The university where {s} was educated is {o}.",
+   "subject_type": "person",
+   "pool": "university",
+   "kind": "multi",
+   "question": "At which university was {s} educated?"
+  },
+  {
+   "id": "c08",
+   "group": "calibration",
+   "canonical": "{s} is employed by {o}.",
+   "subject_type": "person",
+   "pool": "employer",
+   "kind": "multi",
+   "question": "Which organisation is {s} employed by?"
+  },
+  {
+   "id": "c09",
+   "group": "calibration",
+   "canonical": "The chairperson of {s} is {o}.",
+   "subject_type": "organisation",
+   "pool": "business person",
+   "kind": "single",
+   "question": "Who is the chairperson of {s}?"
+  },
+  {
+   "id": "c10",
+   "group": "calibration",
+   "canonical": "{s} was performed by {o}.",
+   "subject_type": "song",
+   "pool": "musician",
+   "kind": "multi",
+   "question": "Who performed {s}?"
+  }
+ ]
+}

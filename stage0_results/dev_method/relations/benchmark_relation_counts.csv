@@ -1,0 +1,38 @@
+relation,core_pairs,sh_6k,sh_32k,sh_64k,calibration_pairs,value_type,group,kind
+is a citizen of,319,13,92,214,105,other,C,multi
+is associated with the sport of,164,13,53,98,66,other,C,multi
+is affiliated with the religion of,156,5,45,106,50,other,C,multi
+The author of | is,149,8,42,99,50,person,C,multi
+plays the position of,128,3,35,90,38,other,C,multi
+was created in the country of,123,11,41,71,52,other,A,single
+was founded by,116,8,36,72,44,person,C,multi
+was created by,93,2,33,58,35,person,C,multi
+is married to,91,8,28,55,36,person,B,single
+was performed by,87,7,26,54,33,person,C,multi
+The univeristy where | was educated is,74,4,24,46,28,other,C,multi
+was developed by,74,2,24,48,26,other,C,multi
+The headquarters of | is located in the city of,71,2,22,47,24,other,B,single
+is located in the continent of,71,7,24,40,31,other,B,single
+The capital of | is,66,8,22,36,30,other,B,single
+died in the city of,52,8,15,29,23,other,A,single
+was born in the city of,48,2,14,32,16,other,A,single
+The official language of | is,46,4,16,26,20,other,C,multi
+The chief executive officer of | is,43,5,15,23,20,person,B,single
+The chairperson of | is,39,3,12,24,15,person,B,single
+is employed by,39,1,12,26,13,other,C,multi
+The name of the current head of the | government is,36,1,13,22,14,person,B,single
+The type of music that | plays is,36,0,12,24,12,other,C,multi
+The company that produced | is,35,1,12,22,13,other,C,multi
+was written in the language of,34,1,10,23,11,other,C,multi
+The origianl broadcaster of | is,29,0,5,24,5,other,A,single
+was founded in the city of,27,3,8,16,11,other,A,single
+The director of | is,26,4,10,12,14,person,B,single
+The name of the current head of state in | is,26,3,10,13,13,person,B,single
+'s child is,21,2,7,12,9,person,C,multi
+is famous for,20,2,5,13,7,other,C,multi
+The head coach of | is,18,0,6,12,6,person,B,single
+works in the field of,12,0,5,7,5,other,C,multi
+The original language of | is,7,0,2,5,2,other,A,single
+worked in the city of,7,0,3,4,3,other,C,multi
+speaks the language of,3,0,0,3,0,other,C,multi
+The Governor of | is,2,0,1,1,1,person,B,single

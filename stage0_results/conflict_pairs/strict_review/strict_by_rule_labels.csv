@@ -1,0 +1,2638 @@
+pair_id,relation,group,strict_conflict,rule
+sh_32k:1794-1985,The origianl broadcaster of | is,A,no,override
+sh_32k:519-1724,The origianl broadcaster of | is,A,no,override
+sh_32k:528-1605,The origianl broadcaster of | is,A,no,override
+sh_32k:703-1330,The origianl broadcaster of | is,A,no,override
+sh_32k:965-1531,The origianl broadcaster of | is,A,no,override
+sh_64k:1397-3945,The origianl broadcaster of | is,A,no,override
+sh_64k:140-2348,The origianl broadcaster of | is,A,no,override
+sh_64k:1545-3209,The origianl broadcaster of | is,A,no,override
+sh_64k:1589-3013,The origianl broadcaster of | is,A,no,override
+sh_64k:1675-1987,The origianl broadcaster of | is,A,no,override
+sh_64k:1757-3655,The origianl broadcaster of | is,A,no,override
+sh_64k:1970-2890,The origianl broadcaster of | is,A,no,override
+sh_64k:2260-3560,The origianl broadcaster of | is,A,no,override
+sh_64k:2326-4250,The origianl broadcaster of | is,A,no,override
+sh_64k:2372-2474,The origianl broadcaster of | is,A,no,override
+sh_64k:2414-4446,The origianl broadcaster of | is,A,no,override
+sh_64k:2563-3390,The origianl broadcaster of | is,A,no,override
+sh_64k:2877-3102,The origianl broadcaster of | is,A,no,override
+sh_64k:2990-3218,The origianl broadcaster of | is,A,no,override
+sh_64k:314-2243,The origianl broadcaster of | is,A,no,override
+sh_64k:329-4096,The origianl broadcaster of | is,A,no,override
+sh_64k:3403-3742,The origianl broadcaster of | is,A,no,override
+sh_64k:3897-4379,The origianl broadcaster of | is,A,no,override
+sh_64k:474-3576,The origianl broadcaster of | is,A,no,override
+sh_64k:560-1170,The origianl broadcaster of | is,A,no,override
+sh_64k:655-1725,The origianl broadcaster of | is,A,no,override
+sh_64k:712-3596,The origianl broadcaster of | is,A,no,override
+sh_64k:740-982,The origianl broadcaster of | is,A,no,override
+sh_64k:815-3764,The origianl broadcaster of | is,A,no,override
+sh_32k:33-200,The original language of | is,A,no,override
+sh_32k:807-1874,The original language of | is,A,no,override
+sh_64k:2078-2512,The original language of | is,A,no,override
+sh_64k:247-535,The original language of | is,A,no,override
+sh_64k:3857-4499,The original language of | is,A,no,override
+sh_64k:493-4433,The original language of | is,A,no,override
+sh_64k:642-3661,The original language of | is,A,no,override
+sh_32k:1210-1255,died in the city of,A,yes,D1
+sh_32k:1270-1432,died in the city of,A,yes,D1
+sh_32k:1660-1751,died in the city of,A,yes,D1
+sh_32k:181-546,died in the city of,A,yes,D1
+sh_32k:187-1695,died in the city of,A,yes,D1
+sh_32k:1998-2216,died in the city of,A,yes,D1
+sh_32k:254-484,died in the city of,A,yes,D1
+sh_32k:27-1068,died in the city of,A,yes,D1
+sh_32k:295-1450,died in the city of,A,yes,D1
+sh_32k:360-1862,died in the city of,A,yes,D1
+sh_32k:371-1496,died in the city of,A,yes,D1
+sh_32k:499-1233,died in the city of,A,yes,D1
+sh_32k:663-817,died in the city of,A,yes,D1
+sh_32k:909-1847,died in the city of,A,yes,D1
+sh_32k:926-1757,died in the city of,A,yes,D1
+sh_64k:1-4498,died in the city of,A,yes,D1
+sh_64k:1047-1319,died in the city of,A,yes,D1
+sh_64k:1141-3833,died in the city of,A,yes,D1
+sh_64k:1198-2638,died in the city of,A,yes,D1
+sh_64k:1313-2234,died in the city of,A,yes,D1
+sh_64k:135-889,died in the city of,A,yes,D1
+sh_64k:1410-2256,died in the city of,A,yes,D1
+sh_64k:1418-2570,died in the city of,A,yes,D1
+sh_64k:1440-3423,died in the city of,A,yes,D1
+sh_64k:1511-3318,died in the city of,A,yes,D1
+sh_64k:1572-3983,died in the city of,A,yes,D1
+sh_64k:1685-2280,died in the city of,A,yes,D1
+sh_64k:2170-3795,died in the city of,A,yes,D1
+sh_64k:2199-3089,died in the city of,A,yes,D1
+sh_64k:2222-2620,died in the city of,A,yes,D1
+sh_64k:2266-2944,died in the city of,A,yes,D1
+sh_64k:231-2880,died in the city of,A,yes,D1
+sh_64k:2378-4441,died in the city of,A,yes,D1
+sh_64k:2612-2626,died in the city of,A,yes,D1
+sh_64k:321-1203,died in the city of,A,yes,D1
+sh_64k:332-3510,died in the city of,A,yes,D1
+sh_64k:370-2997,died in the city of,A,yes,D1
+sh_64k:393-4328,died in the city of,A,yes,D1
+sh_64k:4021-4502,died in the city of,A,yes,D1
+sh_64k:42-4508,died in the city of,A,yes,D1
+sh_64k:522-2754,died in the city of,A,yes,D1
+sh_64k:555-2871,died in the city of,A,yes,D1
+sh_64k:856-2420,died in the city of,A,yes,D1
+sh_64k:864-3401,died in the city of,A,yes,D1
+sh_6k:117-283,died in the city of,A,yes,D1
+sh_6k:121-142,died in the city of,A,yes,D1
+sh_6k:125-450,died in the city of,A,yes,D1
+sh_6k:128-270,died in the city of,A,yes,D1
+sh_6k:170-394,died in the city of,A,yes,D1
+sh_6k:206-372,died in the city of,A,yes,D1
+sh_6k:292-451,died in the city of,A,yes,D1
+sh_6k:37-51,died in the city of,A,yes,D1
+sh_32k:0-569,was born in the city of,A,yes,D1
+sh_32k:1053-1879,was born in the city of,A,yes,D1
+sh_32k:1222-2005,was born in the city of,A,yes,D1
+sh_32k:126-1766,was born in the city of,A,yes,D1
+sh_32k:1298-1965,was born in the city of,A,yes,D1
+sh_32k:1332-1461,was born in the city of,A,yes,D1
+sh_32k:1353-1910,was born in the city of,A,yes,D1
+sh_32k:1667-1984,was born in the city of,A,yes,D1
+sh_32k:1822-2127,was born in the city of,A,yes,D1
+sh_32k:269-607,was born in the city of,A,yes,D1
+sh_32k:306-1923,was born in the city of,A,yes,D1
+sh_32k:321-573,was born in the city of,A,yes,D1
+sh_32k:673-1116,was born in the city of,A,yes,D1
+sh_32k:749-1374,was born in the city of,A,yes,D1
+sh_64k:1063-4519,was born in the city of,A,yes,D1
+sh_64k:113-1563,was born in the city of,A,yes,D1
+sh_64k:1135-4434,was born in the city of,A,yes,D1
+sh_64k:1138-3603,was born in the city of,A,yes,D1
+sh_64k:1270-2258,was born in the city of,A,yes,D1
+sh_64k:1289-2967,was born in the city of,A,yes,D1
+sh_64k:1342-4066,was born in the city of,A,yes,D1
+sh_64k:1402-2765,was born in the city of,A,yes,D1
+sh_64k:170-3573,was born in the city of,A,yes,D1
+sh_64k:1722-2772,was born in the city of,A,yes,D1
+sh_64k:1930-3889,was born in the city of,A,yes,D1
+sh_64k:2090-3267,was born in the city of,A,yes,D1
+sh_64k:2165-2902,was born in the city of,A,yes,D1
+sh_64k:2659-3045,was born in the city of,A,yes,D1
+sh_64k:2699-3112,was born in the city of,A,yes,D1
+sh_64k:2822-4238,was born in the city of,A,yes,D1
+sh_64k:2891-3448,was born in the city of,A,yes,D1
+sh_64k:3005-4440,was born in the city of,A,yes,D1
+sh_64k:3225-4489,was born in the city of,A,yes,D1
+sh_64k:3304-4151,was born in the city of,A,yes,D1
+sh_64k:3863-4110,was born in the city of,A,yes,D1
+sh_64k:406-4382,was born in the city of,A,yes,D1
+sh_64k:4060-4553,was born in the city of,A,yes,D1
+sh_64k:419-3281,was born in the city of,A,yes,D1
+sh_64k:4210-4322,was born in the city of,A,yes,D1
+sh_64k:436-3247,was born in the city of,A,yes,D1
+sh_64k:653-1360,was born in the city of,A,yes,D1
+sh_64k:678-2426,was born in the city of,A,yes,D1
+sh_64k:702-3113,was born in the city of,A,yes,D1
+sh_64k:816-3095,was born in the city of,A,yes,D1
+sh_64k:840-4542,was born in the city of,A,yes,D1
+sh_64k:938-1485,was born in the city of,A,yes,D1
+sh_6k:0-306,was born in the city of,A,yes,D1
+sh_6k:342-366,was born in the city of,A,yes,D1
+sh_32k:1058-1137,was created in the country of,A,yes,D1
+sh_32k:1161-1322,was created in the country of,A,yes,D1
+sh_32k:1169-2011,was created in the country of,A,yes,D1
+sh_32k:118-497,was created in the country of,A,yes,D1
+sh_32k:1201-1468,was created in the country of,A,yes,D1
+sh_32k:1206-1967,was created in the country of,A,yes,D1
+sh_32k:1277-1405,was created in the country of,A,yes,D1
+sh_32k:136-1494,was created in the country of,A,yes,D1
+sh_32k:137-413,was created in the country of,A,yes,D1
+sh_32k:1402-2183,was created in the country of,A,yes,D1
+sh_32k:144-733,was created in the country of,A,yes,D1
+sh_32k:1495-1524,was created in the country of,A,yes,D1
+sh_32k:151-2028,was created in the country of,A,yes,D1
+sh_32k:1528-1613,was created in the country of,A,yes,D1
+sh_32k:1586-1674,was created in the country of,A,yes,D1
+sh_32k:1736-1989,was created in the country of,A,yes,D1
+sh_32k:1799-2006,was created in the country of,A,yes,D1
+sh_32k:1817-2072,was created in the country of,A,yes,D1
+sh_32k:204-705,was created in the country of,A,yes,D1
+sh_32k:219-621,was created in the country of,A,yes,D1
+sh_32k:244-679,was created in the country of,A,yes,D1
+sh_32k:259-597,was created in the country of,A,yes,D1
+sh_32k:270-1600,was created in the country of,A,yes,D1
+sh_32k:328-1628,was created in the country of,A,yes,D1
+sh_32k:337-1523,was created in the country of,A,yes,D1
+sh_32k:345-1406,was created in the country of,A,yes,D1
+sh_32k:380-1098,was created in the country of,A,yes,D1
+sh_32k:450-714,was created in the country of,A,yes,D1
+sh_32k:485-1016,was created in the country of,A,yes,D1
+sh_32k:534-1987,was created in the country of,A,yes,D1
+sh_32k:548-1191,was created in the country of,A,yes,D1
+sh_32k:554-1721,was created in the country of,A,yes,D1
+sh_32k:706-2066,was created in the country of,A,yes,D1
+sh_32k:736-1107,was created in the country of,A,yes,D1
+sh_32k:741-2286,was created in the country of,A,yes,D1
+sh_32k:755-1395,was created in the country of,A,yes,D1
+sh_32k:827-876,was created in the country of,A,yes,D1
+sh_32k:835-1902,was created in the country of,A,yes,D1
+sh_32k:849-2124,was created in the country of,A,yes,D1
+sh_32k:853-1936,was created in the country of,A,yes,D1
+sh_32k:914-2112,was created in the country of,A,yes,D1
+sh_64k:1036-2593,was created in the country of,A,yes,D1
+sh_64k:1048-3856,was created in the country of,A,yes,D1
+sh_64k:1117-3203,was created in the country of,A,yes,D1
+sh_64k:1119-1494,was created in the country of,A,yes,D1
+sh_64k:117-1411,was created in the country of,A,yes,D1
+sh_64k:1199-2827,was created in the country of,A,yes,D1
+sh_64k:12-3516,was created in the country of,A,yes,D1
+sh_64k:1311-4521,was created in the country of,A,yes,D1
+sh_64k:1327-3429,was created in the country of,A,yes,D1
+sh_64k:133-2925,was created in the country of,A,yes,D1
+sh_64k:1339-2820,was created in the country of,A,yes,D1
+sh_64k:1372-2763,was created in the country of,A,yes,D1
+sh_64k:1537-2532,was created in the country of,A,yes,D1
+sh_64k:1681-3279,was created in the country of,A,yes,D1
+sh_64k:1707-4269,was created in the country of,A,yes,D1
+sh_64k:1801-4304,was created in the country of,A,yes,D1
+sh_64k:1805-1883,was created in the country of,A,yes,D1
+sh_64k:1806-2392,was created in the country of,A,yes,D1
+sh_64k:1822-3125,was created in the country of,A,yes,D1
+sh_64k:1825-2675,was created in the country of,A,yes,D1
+sh_64k:1874-2500,was created in the country of,A,yes,D1
+sh_64k:1980-3821,was created in the country of,A,yes,D1
+sh_64k:2006-3956,was created in the country of,A,yes,D1
+sh_64k:2021-2521,was created in the country of,A,yes,D1
+sh_64k:2121-3617,was created in the country of,A,yes,D1
+sh_64k:2240-2357,was created in the country of,A,yes,D1
+sh_64k:2380-2828,was created in the country of,A,yes,D1
+sh_64k:2504-2689,was created in the country of,A,yes,D1
+sh_64k:2534-3193,was created in the country of,A,yes,D1
+sh_64k:2676-4394,was created in the country of,A,yes,D1
+sh_64k:277-4292,was created in the country of,A,yes,D1
+sh_64k:2773-4472,was created in the country of,A,yes,D1
+sh_64k:2810-3730,was created in the country of,A,yes,D1
+sh_64k:2850-2883,was created in the country of,A,yes,D1
+sh_64k:2869-4500,was created in the country of,A,yes,D1
+sh_64k:2964-4165,was created in the country of,A,yes,D1
+sh_64k:2975-4267,was created in the country of,A,yes,D1
+sh_64k:299-1565,was created in the country of,A,yes,D1
+sh_64k:3038-3047,was created in the country of,A,yes,D1
+sh_64k:3042-3798,was created in the country of,A,yes,D1
+sh_64k:3115-3639,was created in the country of,A,yes,D1
+sh_64k:3150-4550,was created in the country of,A,yes,D1
+sh_64k:3154-4132,was created in the country of,A,yes,D1
+sh_64k:3175-3763,was created in the country of,A,yes,D1
+sh_64k:3262-4448,was created in the country of,A,yes,D1
+sh_64k:3299-4311,was created in the country of,A,yes,D1
+sh_64k:3372-4274,was created in the country of,A,yes,D1
+sh_64k:3575-3826,was created in the country of,A,yes,D1
+sh_64k:3649-4180,was created in the country of,A,yes,D1
+sh_64k:397-608,was created in the country of,A,yes,D1
+sh_64k:4016-4078,was created in the country of,A,yes,D1
+sh_64k:41-342,was created in the country of,A,yes,D1
+sh_64k:412-2278,was created in the country of,A,yes,D1
+sh_64k:4158-4421,was created in the country of,A,yes,D1
+sh_64k:452-742,was created in the country of,A,yes,D1
+sh_64k:470-1435,was created in the country of,A,yes,D1
+sh_64k:473-1236,was created in the country of,A,yes,D1
+sh_64k:53-2460,was created in the country of,A,yes,D1
+sh_64k:546-1281,was created in the country of,A,yes,D1
+sh_64k:592-4121,was created in the country of,A,yes,D1
+sh_64k:613-3230,was created in the country of,A,yes,D1
+sh_64k:675-2051,was created in the country of,A,yes,D1
+sh_64k:676-3477,was created in the country of,A,yes,D1
+sh_64k:695-782,was created in the country of,A,yes,D1
+sh_64k:721-1060,was created in the country of,A,yes,D1
+sh_64k:890-3104,was created in the country of,A,yes,D1
+sh_64k:892-1273,was created in the country of,A,yes,D1
+sh_64k:925-3069,was created in the country of,A,yes,D1
+sh_64k:95-447,was created in the country of,A,yes,D1
+sh_6k:100-186,was created in the country of,A,yes,D1
+sh_6k:102-353,was created in the country of,A,yes,D1
+sh_6k:155-358,was created in the country of,A,yes,D1
+sh_6k:160-382,was created in the country of,A,yes,D1
+sh_6k:161-267,was created in the country of,A,yes,D1
+sh_6k:216-348,was created in the country of,A,yes,D1
+sh_6k:257-436,was created in the country of,A,yes,D1
+sh_6k:272-389,was created in the country of,A,yes,D1
+sh_6k:359-403,was created in the country of,A,yes,D1
+sh_6k:57-150,was created in the country of,A,yes,D1
+sh_6k:59-261,was created in the country of,A,yes,D1
+sh_32k:1408-2217,was founded in the city of,A,yes,D1
+sh_32k:1573-1712,was founded in the city of,A,yes,D1
+sh_32k:1574-2076,was founded in the city of,A,yes,D1
+sh_32k:249-1961,was founded in the city of,A,yes,D1
+sh_32k:398-475,was founded in the city of,A,yes,D1
+sh_32k:428-1315,was founded in the city of,A,yes,D1
+sh_32k:682-1818,was founded in the city of,A,yes,D1
+sh_32k:973-1357,was founded in the city of,A,yes,D1
+sh_64k:1222-3344,was founded in the city of,A,yes,D1
+sh_64k:1239-4024,was founded in the city of,A,yes,D1
+sh_64k:1526-4058,was founded in the city of,A,yes,D1
+sh_64k:17-1816,was founded in the city of,A,yes,D1
+sh_64k:1868-2914,was founded in the city of,A,yes,D1
+sh_64k:2125-3428,was founded in the city of,A,yes,D1
+sh_64k:2555-2853,was founded in the city of,A,yes,D1
+sh_64k:289-1466,was founded in the city of,A,yes,D1
+sh_64k:2939-3960,was founded in the city of,A,yes,D1
+sh_64k:344-2379,was founded in the city of,A,yes,D1
+sh_64k:368-3291,was founded in the city of,A,yes,D1
+sh_64k:374-1812,was founded in the city of,A,yes,D1
+sh_64k:671-1439,was founded in the city of,A,yes,D1
+sh_64k:84-3841,was founded in the city of,A,yes,D1
+sh_64k:964-3170,was founded in the city of,A,yes,D1
+sh_6k:237-265,was founded in the city of,A,yes,D1
+sh_6k:30-205,was founded in the city of,A,yes,D1
+sh_6k:40-43,was founded in the city of,A,yes,D1
+sh_32k:1439-1831,The Governor of | is,B,yes,D2
+sh_64k:3180-3314,The Governor of | is,B,yes,D2
+sh_32k:1120-1629,The capital of | is,B,yes,D2
+sh_32k:1133-1472,The capital of | is,B,yes,D2
+sh_32k:119-1620,The capital of | is,B,yes,D2
+sh_32k:1250-1756,The capital of | is,B,yes,D2
+sh_32k:1291-2016,The capital of | is,B,yes,D2
+sh_32k:1339-1567,The capital of | is,B,yes,D2
+sh_32k:15-1602,The capital of | is,B,yes,D2
+sh_32k:1912-2042,The capital of | is,B,yes,D2
+sh_32k:199-1828,The capital of | is,B,yes,D2
+sh_32k:210-1034,The capital of | is,B,yes,D2
+sh_32k:251-2024,The capital of | is,B,yes,D2
+sh_32k:308-576,The capital of | is,B,yes,D2
+sh_32k:356-1427,The capital of | is,B,yes,D2
+sh_32k:361-1783,The capital of | is,B,yes,D2
+sh_32k:387-750,The capital of | is,B,yes,D2
+sh_32k:394-726,The capital of | is,B,yes,D2
+sh_32k:400-2000,The capital of | is,B,yes,D2
+sh_32k:491-498,The capital of | is,B,yes,D2
+sh_32k:502-819,The capital of | is,B,yes,D2
+sh_32k:543-728,The capital of | is,B,yes,D2
+sh_32k:633-871,The capital of | is,B,yes,D2
+sh_32k:90-2191,The capital of | is,B,yes,D2
+sh_32k:932-1087,The capital of | is,B,yes,D2
+sh_64k:1022-3790,The capital of | is,B,yes,D2
+sh_64k:1039-2271,The capital of | is,B,yes,D2
+sh_64k:1210-3114,The capital of | is,B,yes,D2
+sh_64k:1243-4437,The capital of | is,B,yes,D2
+sh_64k:1284-2226,The capital of | is,B,yes,D2
+sh_64k:13-2546,The capital of | is,B,yes,D2
+sh_64k:1378-3775,The capital of | is,B,yes,D2
+sh_64k:1388-1897,The capital of | is,B,yes,D2
+sh_64k:1398-4297,The capital of | is,B,yes,D2
+sh_64k:1433-4316,The capital of | is,B,yes,D2
+sh_64k:149-2970,The capital of | is,B,yes,D2
+sh_64k:1700-2935,The capital of | is,B,yes,D2
+sh_64k:1776-1948,The capital of | is,B,yes,D2
+sh_64k:1804-2427,The capital of | is,B,yes,D2
+sh_64k:1851-2870,The capital of | is,B,yes,D2
+sh_64k:2194-4449,The capital of | is,B,yes,D2
+sh_64k:2430-4461,The capital of | is,B,yes,D2
+sh_64k:2618-2846,The capital of | is,B,yes,D2
+sh_64k:2711-3492,The capital of | is,B,yes,D2
+sh_64k:2863-3695,The capital of | is,B,yes,D2
+sh_64k:2884-4281,The capital of | is,B,yes,D2
+sh_64k:3062-4276,The capital of | is,B,yes,D2
+sh_64k:3100-3264,The capital of | is,B,yes,D2
+sh_64k:3132-4186,The capital of | is,B,yes,D2
+sh_64k:3529-4020,The capital of | is,B,yes,D2
+sh_64k:38-475,The capital of | is,B,yes,D2
+sh_64k:3804-3966,The capital of | is,B,yes,D2
+sh_64k:467-2005,The capital of | is,B,yes,D2
+sh_64k:551-1688,The capital of | is,B,yes,D2
+sh_64k:646-3527,The capital of | is,B,yes,D2
+sh_64k:658-3257,The capital of | is,B,yes,D2
+sh_64k:666-4335,The capital of | is,B,yes,D2
+sh_64k:673-2407,The capital of | is,B,yes,D2
+sh_64k:674-786,The capital of | is,B,yes,D2
+sh_64k:68-4029,The capital of | is,B,yes,D2
+sh_64k:97-3369,The capital of | is,B,yes,D2
+sh_6k:156-179,The capital of | is,B,yes,D2
+sh_6k:158-341,The capital of | is,B,yes,D2
+sh_6k:163-171,The capital of | is,B,yes,D2
+sh_6k:167-209,The capital of | is,B,yes,D2
+sh_6k:185-449,The capital of | is,B,yes,D2
+sh_6k:21-177,The capital of | is,B,yes,D2
+sh_6k:247-396,The capital of | is,B,yes,D2
+sh_6k:284-388,The capital of | is,B,yes,D2
+sh_32k:1033-1288,The chairperson of | is,B,yes,D2
+sh_32k:1046-1185,The chairperson of | is,B,yes,D2
+sh_32k:1225-1415,The chairperson of | is,B,yes,D2
+sh_32k:147-280,The chairperson of | is,B,yes,D2
+sh_32k:148-720,The chairperson of | is,B,yes,D2
+sh_32k:1481-2123,The chairperson of | is,B,yes,D2
+sh_32k:1535-1764,The chairperson of | is,B,yes,D2
+sh_32k:1993-2158,The chairperson of | is,B,yes,D2
+sh_32k:626-710,The chairperson of | is,B,yes,D2
+sh_32k:711-2260,The chairperson of | is,B,yes,D2
+sh_32k:764-1513,The chairperson of | is,B,yes,D2
+sh_32k:931-1478,The chairperson of | is,B,yes,D2
+sh_64k:1083-3883,The chairperson of | is,B,yes,D2
+sh_64k:1100-1867,The chairperson of | is,B,yes,D2
+sh_64k:1300-4282,The chairperson of | is,B,yes,D2
+sh_64k:1379-2651,The chairperson of | is,B,yes,D2
+sh_64k:1608-4512,The chairperson of | is,B,yes,D2
+sh_64k:1732-2300,The chairperson of | is,B,yes,D2
+sh_64k:1766-2096,The chairperson of | is,B,yes,D2
+sh_64k:1836-4167,The chairperson of | is,B,yes,D2
+sh_64k:1864-2175,The chairperson of | is,B,yes,D2
+sh_64k:2142-2945,The chairperson of | is,B,yes,D2
+sh_64k:2152-2855,The chairperson of | is,B,yes,D2
+sh_64k:2346-4104,The chairperson of | is,B,yes,D2
+sh_64k:2650-3911,The chairperson of | is,B,yes,D2
+sh_64k:2742-3606,The chairperson of | is,B,yes,D2
+sh_64k:2752-4069,The chairperson of | is,B,yes,D2
+sh_64k:300-4518,The chairperson of | is,B,yes,D2
+sh_64k:3084-3471,The chairperson of | is,B,yes,D2
+sh_64k:3765-4367,The chairperson of | is,B,yes,D2
+sh_64k:451-2859,The chairperson of | is,B,yes,D2
+sh_64k:453-1017,The chairperson of | is,B,yes,D2
+sh_64k:537-2548,The chairperson of | is,B,yes,D2
+sh_64k:556-1237,The chairperson of | is,B,yes,D2
+sh_64k:647-2356,The chairperson of | is,B,yes,D2
+sh_64k:970-4048,The chairperson of | is,B,yes,D2
+sh_6k:1-232,The chairperson of | is,B,yes,D2
+sh_6k:54-445,The chairperson of | is,B,yes,D2
+sh_6k:80-222,The chairperson of | is,B,yes,D2
+sh_32k:1082-2279,The chief executive officer of | is,B,yes,D2
+sh_32k:1152-2027,The chief executive officer of | is,B,yes,D2
+sh_32k:117-143,The chief executive officer of | is,B,yes,D2
+sh_32k:121-551,The chief executive officer of | is,B,yes,D2
+sh_32k:1252-1344,The chief executive officer of | is,B,yes,D2
+sh_32k:1934-1976,The chief executive officer of | is,B,yes,D2
+sh_32k:195-976,The chief executive officer of | is,B,yes,D2
+sh_32k:226-508,The chief executive officer of | is,B,yes,D2
+sh_32k:46-1071,The chief executive officer of | is,B,yes,D2
+sh_32k:488-2104,The chief executive officer of | is,B,yes,D2
+sh_32k:514-550,The chief executive officer of | is,B,yes,D2
+sh_32k:559-2081,The chief executive officer of | is,B,yes,D2
+sh_32k:610-1088,The chief executive officer of | is,B,yes,D2
+sh_32k:880-2258,The chief executive officer of | is,B,yes,D2
+sh_32k:953-1464,The chief executive officer of | is,B,yes,D2
+sh_64k:1051-4516,The chief executive officer of | is,B,yes,D2
+sh_64k:1052-3457,The chief executive officer of | is,B,yes,D2
+sh_64k:1305-1555,The chief executive officer of | is,B,yes,D2
+sh_64k:1380-3675,The chief executive officer of | is,B,yes,D2
+sh_64k:1499-2749,The chief executive officer of | is,B,yes,D2
+sh_64k:1576-2688,The chief executive officer of | is,B,yes,D2
+sh_64k:1793-2146,The chief executive officer of | is,B,yes,D2
+sh_64k:1972-3745,The chief executive officer of | is,B,yes,D2
+sh_64k:2143-2574,The chief executive officer of | is,B,yes,D2
+sh_64k:2283-2575,The chief executive officer of | is,B,yes,D2
+sh_64k:295-2946,The chief executive officer of | is,B,yes,D2
+sh_64k:30-1797,The chief executive officer of | is,B,yes,D2
+sh_64k:356-3169,The chief executive officer of | is,B,yes,D2
+sh_64k:3679-3861,The chief executive officer of | is,B,yes,D2
+sh_64k:380-1009,The chief executive officer of | is,B,yes,D2
+sh_64k:3921-4306,The chief executive officer of | is,B,yes,D2
+sh_64k:472-4577,The chief executive officer of | is,B,yes,D2
+sh_64k:514-3744,The chief executive officer of | is,B,yes,D2
+sh_64k:540-1803,The chief executive officer of | is,B,yes,D2
+sh_64k:580-1875,The chief executive officer of | is,B,yes,D2
+sh_64k:780-1110,The chief executive officer of | is,B,yes,D2
+sh_64k:922-2708,The chief executive officer of | is,B,yes,D2
+sh_64k:947-4044,The chief executive officer of | is,B,yes,D2
+sh_6k:109-275,The chief executive officer of | is,B,yes,D2
+sh_6k:13-201,The chief executive officer of | is,B,yes,D2
+sh_6k:136-393,The chief executive officer of | is,B,yes,D2
+sh_6k:347-408,The chief executive officer of | is,B,yes,D2
+sh_6k:85-188,The chief executive officer of | is,B,yes,D2
+sh_32k:1064-1370,The director of | is,B,yes,D2
+sh_32k:1217-1813,The director of | is,B,yes,D2
+sh_32k:1388-1857,The director of | is,B,yes,D2
+sh_32k:145-556,The director of | is,B,yes,D2
+sh_32k:231-818,The director of | is,B,yes,D2
+sh_32k:260-1950,The director of | is,B,yes,D2
+sh_32k:322-2146,The director of | is,B,yes,D2
+sh_32k:87-868,The director of | is,B,yes,D2
+sh_32k:873-1317,The director of | is,B,yes,D2
+sh_32k:979-1267,The director of | is,B,yes,D2
+sh_64k:1507-4000,The director of | is,B,yes,D2
+sh_64k:2022-2635,The director of | is,B,yes,D2
+sh_64k:2480-4370,The director of | is,B,yes,D2
+sh_64k:3060-3406,The director of | is,B,yes,D2
+sh_64k:3375-4511,The director of | is,B,yes,D2
+sh_64k:3558-3933,The director of | is,B,yes,D2
+sh_64k:3609-3782,The director of | is,B,yes,D2
+sh_64k:693-1988,The director of | is,B,yes,D2
+sh_64k:751-1818,The director of | is,B,yes,D2
+sh_64k:764-2952,The director of | is,B,yes,D2
+sh_64k:830-2836,The director of | is,B,yes,D2
+sh_64k:847-2813,The director of | is,B,yes,D2
+sh_6k:207-354,The director of | is,B,yes,D2
+sh_6k:236-443,The director of | is,B,yes,D2
+sh_6k:64-392,The director of | is,B,yes,D2
+sh_6k:7-428,The director of | is,B,yes,D2
+sh_32k:1147-2273,The head coach of | is,B,yes,D2
+sh_32k:184-525,The head coach of | is,B,yes,D2
+sh_32k:240-652,The head coach of | is,B,yes,D2
+sh_32k:410-653,The head coach of | is,B,yes,D2
+sh_32k:693-1442,The head coach of | is,B,yes,D2
+sh_32k:950-1790,The head coach of | is,B,yes,D2
+sh_64k:2150-3270,The head coach of | is,B,yes,D2
+sh_64k:2519-3082,The head coach of | is,B,yes,D2
+sh_64k:326-2629,The head coach of | is,B,yes,D2
+sh_64k:367-1912,The head coach of | is,B,yes,D2
+sh_64k:4043-4338,The head coach of | is,B,yes,D2
+sh_64k:4302-4392,The head coach of | is,B,yes,D2
+sh_64k:464-1038,The head coach of | is,B,yes,D2
+sh_64k:496-2607,The head coach of | is,B,yes,D2
+sh_64k:526-2267,The head coach of | is,B,yes,D2
+sh_64k:570-1546,The head coach of | is,B,yes,D2
+sh_64k:734-2899,The head coach of | is,B,yes,D2
+sh_64k:771-3305,The head coach of | is,B,yes,D2
+sh_32k:1132-2148,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:115-1305,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:1285-1543,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:1331-2246,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:1399-1991,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:1504-2126,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:1542-2289,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:1609-2166,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:1713-2226,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:253-617,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:343-656,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:366-1018,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:448-1356,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:467-1956,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:515-997,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:545-585,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:555-1591,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:56-2262,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:605-1056,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:672-1802,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:76-1786,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:851-864,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1064-3079,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1235-4107,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1291-2492,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1318-2347,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1387-1832,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1436-3099,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1476-2530,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1502-3211,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1506-4406,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1534-3412,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1596-4259,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1641-4478,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1664-3036,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1718-3919,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1770-2479,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1813-1844,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1846-2463,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:185-942,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1860-4420,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1931-3163,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:1942-2206,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:214-2186,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2209-2948,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2227-3708,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2316-4425,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2339-4023,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2559-2697,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2634-4522,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2656-3293,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2724-3994,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2815-3975,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:2864-3622,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:318-371,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:3228-4400,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:3383-4257,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:3577-3987,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:3724-3998,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:4544-4562,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:489-2912,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:490-1294,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:530-2979,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:683-1800,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:688-3049,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:776-2759,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:909-2039,The headquarters of | is located in the city of,B,yes,D2
+sh_64k:91-3056,The headquarters of | is located in the city of,B,yes,D2
+sh_6k:12-114,The headquarters of | is located in the city of,B,yes,D2
+sh_6k:173-409,The headquarters of | is located in the city of,B,yes,D2
+sh_32k:1044-1533,The name of the current head of state in | is,B,yes,D2
+sh_32k:1130-1630,The name of the current head of state in | is,B,yes,D2
+sh_32k:1182-1259,The name of the current head of state in | is,B,yes,D2
+sh_32k:1195-2084,The name of the current head of state in | is,B,yes,D2
+sh_32k:1361-1413,The name of the current head of state in | is,B,yes,D2
+sh_32k:1425-1925,The name of the current head of state in | is,B,yes,D2
+sh_32k:188-407,The name of the current head of state in | is,B,yes,D2
+sh_32k:403-1777,The name of the current head of state in | is,B,yes,D2
+sh_32k:671-2033,The name of the current head of state in | is,B,yes,D2
+sh_32k:882-1118,The name of the current head of state in | is,B,yes,D2
+sh_64k:1292-3081,The name of the current head of state in | is,B,yes,D2
+sh_64k:1326-2643,The name of the current head of state in | is,B,yes,D2
+sh_64k:1434-3806,The name of the current head of state in | is,B,yes,D2
+sh_64k:2020-4061,The name of the current head of state in | is,B,yes,D2
+sh_64k:2024-3628,The name of the current head of state in | is,B,yes,D2
+sh_64k:2030-3683,The name of the current head of state in | is,B,yes,D2
+sh_64k:2118-4579,The name of the current head of state in | is,B,yes,D2
+sh_64k:212-1524,The name of the current head of state in | is,B,yes,D2
+sh_64k:2364-4532,The name of the current head of state in | is,B,yes,D2
+sh_64k:2445-4571,The name of the current head of state in | is,B,yes,D2
+sh_64k:2541-3210,The name of the current head of state in | is,B,yes,D2
+sh_64k:267-2251,The name of the current head of state in | is,B,yes,D2
+sh_64k:4309-4457,The name of the current head of state in | is,B,yes,D2
+sh_6k:115-126,The name of the current head of state in | is,B,yes,D2
+sh_6k:159-365,The name of the current head of state in | is,B,yes,D2
+sh_6k:79-249,The name of the current head of state in | is,B,yes,D2
+sh_32k:1093-2249,The name of the current head of the | government is,B,yes,D2
+sh_32k:1164-1922,The name of the current head of the | government is,B,yes,D2
+sh_32k:1208-1338,The name of the current head of the | government is,B,yes,D2
+sh_32k:1473-2100,The name of the current head of the | government is,B,yes,D2
+sh_32k:2049-2211,The name of the current head of the | government is,B,yes,D2
+sh_32k:21-324,The name of the current head of the | government is,B,yes,D2
+sh_32k:258-1901,The name of the current head of the | government is,B,yes,D2
+sh_32k:486-1145,The name of the current head of the | government is,B,yes,D2
+sh_32k:57-2187,The name of the current head of the | government is,B,yes,D2
+sh_32k:62-590,The name of the current head of the | government is,B,yes,D2
+sh_32k:712-1065,The name of the current head of the | government is,B,yes,D2
+sh_32k:821-1194,The name of the current head of the | government is,B,yes,D2
+sh_32k:889-1816,The name of the current head of the | government is,B,yes,D2
+sh_64k:1046-4312,The name of the current head of the | government is,B,yes,D2
+sh_64k:1240-3382,The name of the current head of the | government is,B,yes,D2
+sh_64k:1356-3585,The name of the current head of the | government is,B,yes,D2
+sh_64k:136-3017,The name of the current head of the | government is,B,yes,D2
+sh_64k:1462-4401,The name of the current head of the | government is,B,yes,D2
+sh_64k:1465-2037,The name of the current head of the | government is,B,yes,D2
+sh_64k:1724-3433,The name of the current head of the | government is,B,yes,D2
+sh_64k:1726-2168,The name of the current head of the | government is,B,yes,D2
+sh_64k:1773-4007,The name of the current head of the | government is,B,yes,D2
+sh_64k:1780-4534,The name of the current head of the | government is,B,yes,D2
+sh_64k:2264-2663,The name of the current head of the | government is,B,yes,D2
+sh_64k:2343-2924,The name of the current head of the | government is,B,yes,D2
+sh_64k:2567-3183,The name of the current head of the | government is,B,yes,D2
+sh_64k:2719-3875,The name of the current head of the | government is,B,yes,D2
+sh_64k:323-596,The name of the current head of the | government is,B,yes,D2
+sh_64k:3578-3991,The name of the current head of the | government is,B,yes,D2
+sh_64k:407-1382,The name of the current head of the | government is,B,yes,D2
+sh_64k:4119-4320,The name of the current head of the | government is,B,yes,D2
+sh_64k:429-855,The name of the current head of the | government is,B,yes,D2
+sh_64k:454-2950,The name of the current head of the | government is,B,yes,D2
+sh_64k:774-4570,The name of the current head of the | government is,B,yes,D2
+sh_64k:857-2139,The name of the current head of the | government is,B,yes,D2
+sh_6k:324-351,The name of the current head of the | government is,B,yes,D2
+sh_32k:10-1673,is located in the continent of,B,yes,D2
+sh_32k:101-2117,is located in the continent of,B,yes,D2
+sh_32k:102-2299,is located in the continent of,B,yes,D2
+sh_32k:1189-2220,is located in the continent of,B,yes,D2
+sh_32k:1241-1363,is located in the continent of,B,yes,D2
+sh_32k:1492-1682,is located in the continent of,B,yes,D2
+sh_32k:1561-1937,is located in the continent of,B,yes,D2
+sh_32k:1655-2107,is located in the continent of,B,yes,D2
+sh_32k:179-825,is located in the continent of,B,yes,D2
+sh_32k:1855-2176,is located in the continent of,B,yes,D2
+sh_32k:186-223,is located in the continent of,B,yes,D2
+sh_32k:238-447,is located in the continent of,B,yes,D2
+sh_32k:362-1539,is located in the continent of,B,yes,D2
+sh_32k:370-1850,is located in the continent of,B,yes,D2
+sh_32k:437-1597,is located in the continent of,B,yes,D2
+sh_32k:454-1160,is located in the continent of,B,yes,D2
+sh_32k:470-1741,is located in the continent of,B,yes,D2
+sh_32k:568-1935,is located in the continent of,B,yes,D2
+sh_32k:688-1364,is located in the continent of,B,yes,D2
+sh_32k:718-791,is located in the continent of,B,yes,D2
+sh_32k:841-2002,is located in the continent of,B,yes,D2
+sh_32k:85-1659,is located in the continent of,B,yes,D2
+sh_32k:885-1239,is located in the continent of,B,yes,D2
+sh_32k:966-1500,is located in the continent of,B,yes,D2
+sh_64k:1137-1939,is located in the continent of,B,yes,D2
+sh_64k:1155-2282,is located in the continent of,B,yes,D2
+sh_64k:1162-2783,is located in the continent of,B,yes,D2
+sh_64k:1231-2064,is located in the continent of,B,yes,D2
+sh_64k:1234-2825,is located in the continent of,B,yes,D2
+sh_64k:1331-3219,is located in the continent of,B,yes,D2
+sh_64k:1355-3046,is located in the continent of,B,yes,D2
+sh_64k:1487-1574,is located in the continent of,B,yes,D2
+sh_64k:1553-1570,is located in the continent of,B,yes,D2
+sh_64k:1593-4099,is located in the continent of,B,yes,D2
+sh_64k:163-2968,is located in the continent of,B,yes,D2
+sh_64k:165-3051,is located in the continent of,B,yes,D2
+sh_64k:1703-3201,is located in the continent of,B,yes,D2
+sh_64k:1784-3519,is located in the continent of,B,yes,D2
+sh_64k:1918-2369,is located in the continent of,B,yes,D2
+sh_64k:1940-2472,is located in the continent of,B,yes,D2
+sh_64k:20-2681,is located in the continent of,B,yes,D2
+sh_64k:220-4506,is located in the continent of,B,yes,D2
+sh_64k:224-3948,is located in the continent of,B,yes,D2
+sh_64k:2291-4504,is located in the continent of,B,yes,D2
+sh_64k:2374-2468,is located in the continent of,B,yes,D2
+sh_64k:2645-3827,is located in the continent of,B,yes,D2
+sh_64k:3006-3260,is located in the continent of,B,yes,D2
+sh_64k:3040-3936,is located in the continent of,B,yes,D2
+sh_64k:3053-3224,is located in the continent of,B,yes,D2
+sh_64k:3106-3320,is located in the continent of,B,yes,D2
+sh_64k:3198-3851,is located in the continent of,B,yes,D2
+sh_64k:320-1413,is located in the continent of,B,yes,D2
+sh_64k:3419-4373,is located in the continent of,B,yes,D2
+sh_64k:3467-4323,is located in the continent of,B,yes,D2
+sh_64k:416-2642,is located in the continent of,B,yes,D2
+sh_64k:427-2048,is located in the continent of,B,yes,D2
+sh_64k:595-2009,is located in the continent of,B,yes,D2
+sh_64k:614-3327,is located in the continent of,B,yes,D2
+sh_64k:631-4215,is located in the continent of,B,yes,D2
+sh_64k:744-4004,is located in the continent of,B,yes,D2
+sh_64k:795-829,is located in the continent of,B,yes,D2
+sh_64k:838-3482,is located in the continent of,B,yes,D2
+sh_64k:94-3982,is located in the continent of,B,yes,D2
+sh_64k:943-1798,is located in the continent of,B,yes,D2
+sh_6k:228-280,is located in the continent of,B,yes,D2
+sh_6k:373-442,is located in the continent of,B,yes,D2
+sh_6k:4-234,is located in the continent of,B,yes,D2
+sh_6k:41-435,is located in the continent of,B,yes,D2
+sh_6k:56-440,is located in the continent of,B,yes,D2
+sh_6k:75-220,is located in the continent of,B,yes,D2
+sh_6k:98-127,is located in the continent of,B,yes,D2
+sh_32k:1281-1518,is married to,B,yes,D2
+sh_32k:1297-1556,is married to,B,yes,D2
+sh_32k:130-404,is married to,B,yes,D2
+sh_32k:1441-1455,is married to,B,yes,D2
+sh_32k:1487-2133,is married to,B,yes,D2
+sh_32k:1553-2178,is married to,B,yes,D2
+sh_32k:177-907,is married to,B,yes,D2
+sh_32k:1807-1869,is married to,B,yes,D2
+sh_32k:1832-1853,is married to,B,yes,D2
+sh_32k:1927-2125,is married to,B,yes,D2
+sh_32k:2272-2281,is married to,B,yes,D2
+sh_32k:30-2095,is married to,B,yes,D2
+sh_32k:300-358,is married to,B,yes,D2
+sh_32k:37-153,is married to,B,yes,D2
+sh_32k:4-2222,is married to,B,yes,D2
+sh_32k:411-1159,is married to,B,yes,D2
+sh_32k:422-1283,is married to,B,yes,D2
+sh_32k:424-2078,is married to,B,yes,D2
+sh_32k:529-1557,is married to,B,yes,D2
+sh_32k:558-1321,is married to,B,yes,D2
+sh_32k:574-2105,is married to,B,yes,D2
+sh_32k:591-1896,is married to,B,yes,D2
+sh_32k:604-995,is married to,B,yes,D2
+sh_32k:669-1059,is married to,B,yes,D2
+sh_32k:678-740,is married to,B,yes,D2
+sh_32k:71-1964,is married to,B,yes,D2
+sh_32k:831-1029,is married to,B,yes,D2
+sh_32k:925-2268,is married to,B,yes,D2
+sh_64k:1073-2758,is married to,B,yes,D2
+sh_64k:1087-2045,is married to,B,yes,D2
+sh_64k:1096-2383,is married to,B,yes,D2
+sh_64k:1102-1890,is married to,B,yes,D2
+sh_64k:1115-1660,is married to,B,yes,D2
+sh_64k:1178-3301,is married to,B,yes,D2
+sh_64k:1187-3570,is married to,B,yes,D2
+sh_64k:1213-2275,is married to,B,yes,D2
+sh_64k:1262-2069,is married to,B,yes,D2
+sh_64k:1295-1390,is married to,B,yes,D2
+sh_64k:1344-3605,is married to,B,yes,D2
+sh_64k:15-361,is married to,B,yes,D2
+sh_64k:1551-2797,is married to,B,yes,D2
+sh_64k:1597-2400,is married to,B,yes,D2
+sh_64k:1662-2542,is married to,B,yes,D2
+sh_64k:1667-2847,is married to,B,yes,D2
+sh_64k:1672-3123,is married to,B,yes,D2
+sh_64k:1749-2514,is married to,B,yes,D2
+sh_64k:1789-4403,is married to,B,yes,D2
+sh_64k:2029-3586,is married to,B,yes,D2
+sh_64k:2047-3233,is married to,B,yes,D2
+sh_64k:208-3494,is married to,B,yes,D2
+sh_64k:2255-2502,is married to,B,yes,D2
+sh_64k:237-1547,is married to,B,yes,D2
+sh_64k:2586-4343,is married to,B,yes,D2
+sh_64k:2606-3229,is married to,B,yes,D2
+sh_64k:265-3136,is married to,B,yes,D2
+sh_64k:2662-3918,is married to,B,yes,D2
+sh_64k:2845-3593,is married to,B,yes,D2
+sh_64k:2942-4015,is married to,B,yes,D2
+sh_64k:3235-3548,is married to,B,yes,D2
+sh_64k:3284-3350,is married to,B,yes,D2
+sh_64k:352-907,is married to,B,yes,D2
+sh_64k:3642-3943,is married to,B,yes,D2
+sh_64k:3862-3973,is married to,B,yes,D2
+sh_64k:401-4206,is married to,B,yes,D2
+sh_64k:4572-4574,is married to,B,yes,D2
+sh_64k:459-3899,is married to,B,yes,D2
+sh_64k:49-529,is married to,B,yes,D2
+sh_64k:497-700,is married to,B,yes,D2
+sh_64k:512-833,is married to,B,yes,D2
+sh_64k:604-1026,is married to,B,yes,D2
+sh_64k:609-2296,is married to,B,yes,D2
+sh_64k:618-762,is married to,B,yes,D2
+sh_64k:640-2124,is married to,B,yes,D2
+sh_64k:682-2082,is married to,B,yes,D2
+sh_64k:703-3407,is married to,B,yes,D2
+sh_64k:714-1926,is married to,B,yes,D2
+sh_64k:724-3078,is married to,B,yes,D2
+sh_64k:770-3725,is married to,B,yes,D2
+sh_64k:881-2630,is married to,B,yes,D2
+sh_64k:920-2774,is married to,B,yes,D2
+sh_64k:963-1077,is married to,B,yes,D2
+sh_64k:966-3587,is married to,B,yes,D2
+sh_64k:979-1613,is married to,B,yes,D2
+sh_6k:120-139,is married to,B,yes,D2
+sh_6k:141-424,is married to,B,yes,D2
+sh_6k:164-335,is married to,B,yes,D2
+sh_6k:407-420,is married to,B,yes,D2
+sh_6k:447-452,is married to,B,yes,D2
+sh_6k:58-369,is married to,B,yes,D2
+sh_6k:62-233,is married to,B,yes,D2
+sh_6k:84-135,is married to,B,yes,D2
+sh_32k:369-538,unparsed,B,yes,D2
+sh_32k:631-664,unparsed,B,yes,D2
+sh_64k:349-3776,unparsed,B,yes,D2
+sh_64k:499-4560,unparsed,B,yes,D2
+sh_64k:971-2848,unparsed,B,yes,D2
+sh_32k:1136-1424,'s child is,C,no,D3+D4=no
+sh_32k:1237-1978,'s child is,C,no,D3+D4=no
+sh_32k:1537-2265,'s child is,C,no,D3+D4=no
+sh_32k:1544-2263,'s child is,C,no,D3+D4=no
+sh_32k:1545-1865,'s child is,C,no,D3+D4=no
+sh_32k:1656-1710,'s child is,C,no,D3+D4=no
+sh_32k:318-1883,'s child is,C,no,D3+D4=no
+sh_32k:69-1295,'s child is,C,no,D3+D4=no
+sh_32k:779-1393,'s child is,C,no,D3+D4=no
+sh_32k:884-954,'s child is,C,no,D3+D4=no
+sh_32k:92-1278,'s child is,C,no,D3+D4=no
+sh_64k:1012-1343,'s child is,C,no,D3+D4=no
+sh_64k:1031-3300,'s child is,C,no,D3+D4=no
+sh_64k:105-1121,'s child is,C,no,D3+D4=no
+sh_64k:1614-3748,'s child is,C,no,D3+D4=no
+sh_64k:1674-3041,'s child is,C,no,D3+D4=no
+sh_64k:176-325,'s child is,C,no,D3+D4=no
+sh_64k:1884-2702,'s child is,C,no,D3+D4=no
+sh_64k:1973-2710,'s child is,C,no,D3+D4=no
+sh_64k:1999-3752,'s child is,C,no,D3+D4=no
+sh_64k:2317-3173,'s child is,C,no,D3+D4=no
+sh_64k:2905-4052,'s child is,C,no,D3+D4=no
+sh_64k:311-1873,'s child is,C,no,D3+D4=no
+sh_64k:3258-4378,'s child is,C,no,D3+D4=no
+sh_64k:667-2730,'s child is,C,no,D3+D4=no
+sh_64k:681-2658,'s child is,C,no,D3+D4=no
+sh_64k:746-2358,'s child is,C,no,D3+D4=no
+sh_64k:973-1054,'s child is,C,no,D3+D4=no
+sh_6k:191-332,'s child is,C,no,D3+D4=no
+sh_6k:61-231,'s child is,C,no,D3+D4=no
+sh_32k:1032-1163,The author of | is,C,no,D3+D4=no
+sh_32k:105-1025,The author of | is,C,no,D3+D4=no
+sh_32k:1066-1072,The author of | is,C,no,D3+D4=no
+sh_32k:107-1095,The author of | is,C,no,D3+D4=no
+sh_32k:1091-1607,The author of | is,C,no,D3+D4=no
+sh_32k:11-1135,The author of | is,C,no,D3+D4=no
+sh_32k:1154-1891,The author of | is,C,no,D3+D4=no
+sh_32k:1172-2034,The author of | is,C,no,D3+D4=no
+sh_32k:1178-1905,The author of | is,C,no,D3+D4=no
+sh_32k:1235-2135,The author of | is,C,no,D3+D4=no
+sh_32k:1273-2058,The author of | is,C,no,D3+D4=no
+sh_32k:1309-1423,The author of | is,C,no,D3+D4=no
+sh_32k:1335-2261,The author of | is,C,no,D3+D4=no
+sh_32k:1477-2144,The author of | is,C,no,D3+D4=no
+sh_32k:1511-1914,The author of | is,C,no,D3+D4=no
+sh_32k:1540-1719,The author of | is,C,no,D3+D4=no
+sh_32k:1585-2120,The author of | is,C,no,D3+D4=no
+sh_32k:1593-2214,The author of | is,C,no,D3+D4=no
+sh_32k:1638-1789,The author of | is,C,no,D3+D4=no
+sh_32k:1657-1727,The author of | is,C,no,D3+D4=no
+sh_32k:1714-2160,The author of | is,C,no,D3+D4=no
+sh_32k:1939-2224,The author of | is,C,no,D3+D4=no
+sh_32k:2055-2174,The author of | is,C,no,D3+D4=no
+sh_32k:255-565,The author of | is,C,no,D3+D4=no
+sh_32k:273-2143,The author of | is,C,no,D3+D4=no
+sh_32k:333-579,The author of | is,C,no,D3+D4=no
+sh_32k:338-1092,The author of | is,C,no,D3+D4=no
+sh_32k:443-1521,The author of | is,C,no,D3+D4=no
+sh_32k:506-2197,The author of | is,C,no,D3+D4=no
+sh_32k:516-1126,The author of | is,C,no,D3+D4=no
+sh_32k:560-1026,The author of | is,C,no,D3+D4=no
+sh_32k:588-990,The author of | is,C,no,D3+D4=no
+sh_32k:632-1679,The author of | is,C,no,D3+D4=no
+sh_32k:739-2242,The author of | is,C,no,D3+D4=no
+sh_32k:753-2203,The author of | is,C,no,D3+D4=no
+sh_32k:788-1214,The author of | is,C,no,D3+D4=no
+sh_32k:790-1796,The author of | is,C,no,D3+D4=no
+sh_32k:81-896,The author of | is,C,no,D3+D4=no
+sh_32k:893-1911,The author of | is,C,no,D3+D4=no
+sh_32k:903-1618,The author of | is,C,no,D3+D4=no
+sh_32k:971-1562,The author of | is,C,no,D3+D4=no
+sh_32k:974-1326,The author of | is,C,no,D3+D4=no
+sh_32k:998-1870,The author of | is,C,no,D3+D4=no
+sh_64k:10-394,The author of | is,C,no,D3+D4=no
+sh_64k:1000-2053,The author of | is,C,no,D3+D4=no
+sh_64k:1074-1730,The author of | is,C,no,D3+D4=no
+sh_64k:1122-2728,The author of | is,C,no,D3+D4=no
+sh_64k:1123-3431,The author of | is,C,no,D3+D4=no
+sh_64k:1149-2366,The author of | is,C,no,D3+D4=no
+sh_64k:1167-3381,The author of | is,C,no,D3+D4=no
+sh_64k:1196-2746,The author of | is,C,no,D3+D4=no
+sh_64k:1260-4393,The author of | is,C,no,D3+D4=no
+sh_64k:1290-2457,The author of | is,C,no,D3+D4=no
+sh_64k:1297-4010,The author of | is,C,no,D3+D4=no
+sh_64k:1347-2687,The author of | is,C,no,D3+D4=no
+sh_64k:1391-4126,The author of | is,C,no,D3+D4=no
+sh_64k:1437-3321,The author of | is,C,no,D3+D4=no
+sh_64k:1442-1937,The author of | is,C,no,D3+D4=no
+sh_64k:1453-3676,The author of | is,C,no,D3+D4=no
+sh_64k:1469-2576,The author of | is,C,no,D3+D4=no
+sh_64k:1478-4468,The author of | is,C,no,D3+D4=no
+sh_64k:1501-1587,The author of | is,C,no,D3+D4=no
+sh_64k:1504-3213,The author of | is,C,no,D3+D4=no
+sh_64k:1577-2428,The author of | is,C,no,D3+D4=no
+sh_64k:1582-2416,The author of | is,C,no,D3+D4=no
+sh_64k:161-395,The author of | is,C,no,D3+D4=no
+sh_64k:1670-3361,The author of | is,C,no,D3+D4=no
+sh_64k:171-3015,The author of | is,C,no,D3+D4=no
+sh_64k:1719-2872,The author of | is,C,no,D3+D4=no
+sh_64k:1748-3906,The author of | is,C,no,D3+D4=no
+sh_64k:1754-2799,The author of | is,C,no,D3+D4=no
+sh_64k:178-3243,The author of | is,C,no,D3+D4=no
+sh_64k:1790-2506,The author of | is,C,no,D3+D4=no
+sh_64k:1827-1886,The author of | is,C,no,D3+D4=no
+sh_64k:1841-4404,The author of | is,C,no,D3+D4=no
+sh_64k:1893-3741,The author of | is,C,no,D3+D4=no
+sh_64k:1902-4383,The author of | is,C,no,D3+D4=no
+sh_64k:1903-4256,The author of | is,C,no,D3+D4=no
+sh_64k:1955-2180,The author of | is,C,no,D3+D4=no
+sh_64k:201-3954,The author of | is,C,no,D3+D4=no
+sh_64k:2013-3111,The author of | is,C,no,D3+D4=no
+sh_64k:2018-2419,The author of | is,C,no,D3+D4=no
+sh_64k:2041-4307,The author of | is,C,no,D3+D4=no
+sh_64k:2100-3924,The author of | is,C,no,D3+D4=no
+sh_64k:218-3398,The author of | is,C,no,D3+D4=no
+sh_64k:2233-3029,The author of | is,C,no,D3+D4=no
+sh_64k:230-1839,The author of | is,C,no,D3+D4=no
+sh_64k:2393-3616,The author of | is,C,no,D3+D4=no
+sh_64k:240-967,The author of | is,C,no,D3+D4=no
+sh_64k:244-304,The author of | is,C,no,D3+D4=no
+sh_64k:2465-3796,The author of | is,C,no,D3+D4=no
+sh_64k:2475-3823,The author of | is,C,no,D3+D4=no
+sh_64k:2476-2911,The author of | is,C,no,D3+D4=no
+sh_64k:2482-2767,The author of | is,C,no,D3+D4=no
+sh_64k:2507-4123,The author of | is,C,no,D3+D4=no
+sh_64k:2572-3330,The author of | is,C,no,D3+D4=no
+sh_64k:2661-3711,The author of | is,C,no,D3+D4=no
+sh_64k:2736-3801,The author of | is,C,no,D3+D4=no
+sh_64k:275-826,The author of | is,C,no,D3+D4=no
+sh_64k:2777-3167,The author of | is,C,no,D3+D4=no
+sh_64k:2804-4475,The author of | is,C,no,D3+D4=no
+sh_64k:2835-3773,The author of | is,C,no,D3+D4=no
+sh_64k:2879-3636,The author of | is,C,no,D3+D4=no
+sh_64k:2928-4337,The author of | is,C,no,D3+D4=no
+sh_64k:293-4564,The author of | is,C,no,D3+D4=no
+sh_64k:2932-3356,The author of | is,C,no,D3+D4=no
+sh_64k:2995-4569,The author of | is,C,no,D3+D4=no
+sh_64k:3146-3425,The author of | is,C,no,D3+D4=no
+sh_64k:3185-3518,The author of | is,C,no,D3+D4=no
+sh_64k:3686-3816,The author of | is,C,no,D3+D4=no
+sh_64k:373-1834,The author of | is,C,no,D3+D4=no
+sh_64k:3824-4085,The author of | is,C,no,D3+D4=no
+sh_64k:3968-4231,The author of | is,C,no,D3+D4=no
+sh_64k:422-1560,The author of | is,C,no,D3+D4=no
+sh_64k:442-3384,The author of | is,C,no,D3+D4=no
+sh_64k:444-1458,The author of | is,C,no,D3+D4=no
+sh_64k:462-1779,The author of | is,C,no,D3+D4=no
+sh_64k:491-1338,The author of | is,C,no,D3+D4=no
+sh_64k:504-1238,The author of | is,C,no,D3+D4=no
+sh_64k:564-3810,The author of | is,C,no,D3+D4=no
+sh_64k:565-3867,The author of | is,C,no,D3+D4=no
+sh_64k:605-3678,The author of | is,C,no,D3+D4=no
+sh_64k:622-2790,The author of | is,C,no,D3+D4=no
+sh_64k:639-919,The author of | is,C,no,D3+D4=no
+sh_64k:670-2027,The author of | is,C,no,D3+D4=no
+sh_64k:687-2335,The author of | is,C,no,D3+D4=no
+sh_64k:7-1219,The author of | is,C,no,D3+D4=no
+sh_64k:717-3502,The author of | is,C,no,D3+D4=no
+sh_64k:74-1791,The author of | is,C,no,D3+D4=no
+sh_64k:821-1325,The author of | is,C,no,D3+D4=no
+sh_64k:842-2089,The author of | is,C,no,D3+D4=no
+sh_64k:885-2102,The author of | is,C,no,D3+D4=no
+sh_64k:9-3534,The author of | is,C,no,D3+D4=no
+sh_64k:908-4094,The author of | is,C,no,D3+D4=no
+sh_64k:910-2360,The author of | is,C,no,D3+D4=no
+sh_64k:928-3944,The author of | is,C,no,D3+D4=no
+sh_64k:933-2149,The author of | is,C,no,D3+D4=no
+sh_64k:949-3489,The author of | is,C,no,D3+D4=no
+sh_64k:961-2547,The author of | is,C,no,D3+D4=no
+sh_64k:969-3190,The author of | is,C,no,D3+D4=no
+sh_64k:977-3090,The author of | is,C,no,D3+D4=no
+sh_64k:981-3126,The author of | is,C,no,D3+D4=no
+sh_6k:10-301,The author of | is,C,no,D3+D4=no
+sh_6k:107-146,The author of | is,C,no,D3+D4=no
+sh_6k:124-401,The author of | is,C,no,D3+D4=no
+sh_6k:27-344,The author of | is,C,no,D3+D4=no
+sh_6k:271-398,The author of | is,C,no,D3+D4=no
+sh_6k:32-305,The author of | is,C,no,D3+D4=no
+sh_6k:327-430,The author of | is,C,no,D3+D4=no
+sh_6k:76-77,The author of | is,C,no,D3+D4=no
+sh_32k:1110-2206,The company that produced | is,C,no,D3+D4=no
+sh_32k:1113-1166,The company that produced | is,C,no,D3+D4=no
+sh_32k:1128-1650,The company that produced | is,C,no,D3+D4=no
+sh_32k:1197-2182,The company that produced | is,C,no,D3+D4=no
+sh_32k:1369-1856,The company that produced | is,C,no,D3+D4=no
+sh_32k:1980-2306,The company that produced | is,C,no,D3+D4=no
+sh_32k:440-1765,The company that produced | is,C,no,D3+D4=no
+sh_32k:553-2145,The company that produced | is,C,no,D3+D4=no
+sh_32k:643-982,The company that produced | is,C,no,D3+D4=no
+sh_32k:681-1226,The company that produced | is,C,no,D3+D4=no
+sh_32k:860-1248,The company that produced | is,C,no,D3+D4=no
+sh_32k:904-1505,The company that produced | is,C,no,D3+D4=no
+sh_64k:1168-2192,The company that produced | is,C,no,D3+D4=no
+sh_64k:1233-1744,The company that produced | is,C,no,D3+D4=no
+sh_64k:131-3454,The company that produced | is,C,no,D3+D4=no
+sh_64k:1405-4459,The company that produced | is,C,no,D3+D4=no
+sh_64k:1419-4545,The company that produced | is,C,no,D3+D4=no
+sh_64k:1422-1451,The company that produced | is,C,no,D3+D4=no
+sh_64k:1471-2040,The company that produced | is,C,no,D3+D4=no
+sh_64k:155-649,The company that produced | is,C,no,D3+D4=no
+sh_64k:1637-2187,The company that produced | is,C,no,D3+D4=no
+sh_64k:1842-2438,The company that produced | is,C,no,D3+D4=no
+sh_64k:1862-3470,The company that produced | is,C,no,D3+D4=no
+sh_64k:2016-2565,The company that produced | is,C,no,D3+D4=no
+sh_64k:211-3027,The company that produced | is,C,no,D3+D4=no
+sh_64k:2564-3569,The company that produced | is,C,no,D3+D4=no
+sh_64k:278-2007,The company that produced | is,C,no,D3+D4=no
+sh_64k:297-3252,The company that produced | is,C,no,D3+D4=no
+sh_64k:3332-4492,The company that produced | is,C,no,D3+D4=no
+sh_64k:355-3034,The company that produced | is,C,no,D3+D4=no
+sh_64k:366-2459,The company that produced | is,C,no,D3+D4=no
+sh_64k:3791-3931,The company that produced | is,C,no,D3+D4=no
+sh_64k:863-1425,The company that produced | is,C,no,D3+D4=no
+sh_64k:960-4264,The company that produced | is,C,no,D3+D4=no
+sh_6k:196-356,The company that produced | is,C,no,D3+D4=no
+sh_32k:1114-1814,The official language of | is,C,no,D3+D4=no
+sh_32k:1127-1230,The official language of | is,C,no,D3+D4=no
+sh_32k:1271-1866,The official language of | is,C,no,D3+D4=no
+sh_32k:1306-1313,The official language of | is,C,no,D3+D4=no
+sh_32k:1362-1997,The official language of | is,C,no,D3+D4=no
+sh_32k:1416-2051,The official language of | is,C,no,D3+D4=no
+sh_32k:1448-1732,The official language of | is,C,no,D3+D4=no
+sh_32k:150-2253,The official language of | is,C,no,D3+D4=no
+sh_32k:1631-2111,The official language of | is,C,no,D3+D4=no
+sh_32k:192-1410,The official language of | is,C,no,D3+D4=no
+sh_32k:1930-1972,The official language of | is,C,no,D3+D4=no
+sh_32k:283-1675,The official language of | is,C,no,D3+D4=no
+sh_32k:344-1060,The official language of | is,C,no,D3+D4=no
+sh_32k:382-2156,The official language of | is,C,no,D3+D4=no
+sh_32k:544-2208,The official language of | is,C,no,D3+D4=no
+sh_32k:648-980,The official language of | is,C,no,D3+D4=no
+sh_32k:77-1806,The official language of | is,C,no,D3+D4=no
+sh_64k:1035-1075,The official language of | is,C,no,D3+D4=no
+sh_64k:1069-4483,The official language of | is,C,no,D3+D4=no
+sh_64k:1166-1856,The official language of | is,C,no,D3+D4=no
+sh_64k:1280-3882,The official language of | is,C,no,D3+D4=no
+sh_64k:1414-3703,The official language of | is,C,no,D3+D4=no
+sh_64k:1454-3887,The official language of | is,C,no,D3+D4=no
+sh_64k:1520-1741,The official language of | is,C,no,D3+D4=no
+sh_64k:1579-2235,The official language of | is,C,no,D3+D4=no
+sh_64k:1598-3145,The official language of | is,C,no,D3+D4=no
+sh_64k:1746-3475,The official language of | is,C,no,D3+D4=no
+sh_64k:1878-2026,The official language of | is,C,no,D3+D4=no
+sh_64k:2336-3495,The official language of | is,C,no,D3+D4=no
+sh_64k:2373-3538,The official language of | is,C,no,D3+D4=no
+sh_64k:2436-3326,The official language of | is,C,no,D3+D4=no
+sh_64k:27-4363,The official language of | is,C,no,D3+D4=no
+sh_64k:2800-3442,The official language of | is,C,no,D3+D4=no
+sh_64k:330-1761,The official language of | is,C,no,D3+D4=no
+sh_64k:3324-4230,The official language of | is,C,no,D3+D4=no
+sh_64k:3474-4460,The official language of | is,C,no,D3+D4=no
+sh_64k:3700-3797,The official language of | is,C,no,D3+D4=no
+sh_64k:409-2517,The official language of | is,C,no,D3+D4=no
+sh_64k:410-3803,The official language of | is,C,no,D3+D4=no
+sh_64k:414-2377,The official language of | is,C,no,D3+D4=no
+sh_64k:4366-4565,The official language of | is,C,no,D3+D4=no
+sh_64k:581-4327,The official language of | is,C,no,D3+D4=no
+sh_64k:86-867,The official language of | is,C,no,D3+D4=no
+sh_6k:116-151,The official language of | is,C,no,D3+D4=no
+sh_6k:240-439,The official language of | is,C,no,D3+D4=no
+sh_6k:242-295,The official language of | is,C,no,D3+D4=no
+sh_6k:89-383,The official language of | is,C,no,D3+D4=no
+sh_32k:1050-1962,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:1052-1973,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:1111-1310,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:1153-1218,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:116-1002,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:1165-1372,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:1383-2241,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:1411-2119,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:217-595,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:245-2278,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:298-770,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:432-636,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:504-692,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:583-1146,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:61-1329,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:683-2046,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:808-1048,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:110-2794,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:1142-4513,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:1244-2242,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:1275-2486,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:1392-4528,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:1415-3858,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:1426-2961,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:16-3718,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:169-188,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:1747-2718,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:1927-3536,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:2075-3878,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:2177-4333,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:2221-4412,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:2406-2631,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:2494-3561,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:257-1463,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:274-1631,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:2927-3374,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:3172-3355,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:3353-3386,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:3464-4125,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:3604-4552,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:3691-3980,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:3756-3813,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:3986-4402,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:488-2298,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:568-4028,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:657-3077,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:696-4398,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:741-4181,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:761-2197,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:924-1544,The type of music that | plays is,C,no,D3+D4=no
+sh_64k:988-4098,The type of music that | plays is,C,no,D3+D4=no
+sh_6k:243-281,The type of music that | plays is,C,no,D3+D4=no
+sh_32k:1198-1325,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1272-2256,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1284-1715,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1391-1437,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1471-2007,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1559-1909,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1692-1892,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:18-879,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1810-2041,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1948-2053,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:2045-2255,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:227-1824,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:246-406,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:297-1465,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:330-1319,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:34-2307,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:348-1244,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:592-2257,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:758-784,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:778-897,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:83-1599,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:855-1963,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:967-1821,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:991-1240,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1044-3311,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1079-3814,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1186-3799,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1253-4244,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1293-3333,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1330-1969,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1461-2609,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1497-1557,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1521-3537,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1528-3026,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1542-3684,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1552-3156,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1581-2063,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1693-2204,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1777-3927,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:179-487,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1796-3802,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:191-228,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:1945-2984,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:2153-4493,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:2334-3638,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:2527-4074,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:2745-3788,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:2781-4118,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:2816-4435,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:2981-3054,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:3009-4075,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:3063-4112,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:313-1127,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:333-576,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:3551-4248,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:3565-4405,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:359-1896,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:4090-4510,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:531-4505,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:54-4111,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:579-4482,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:586-2181,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:597-3715,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:607-2597,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:715-1535,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:848-1673,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:87-2052,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:965-1954,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:976-1174,The univeristy where | was educated is,C,no,D3+D4=no
+sh_64k:980-2261,The univeristy where | was educated is,C,no,D3+D4=no
+sh_6k:144-309,The univeristy where | was educated is,C,no,D3+D4=no
+sh_6k:286-399,The univeristy where | was educated is,C,no,D3+D4=no
+sh_6k:349-453,The univeristy where | was educated is,C,no,D3+D4=no
+sh_6k:97-208,The univeristy where | was educated is,C,no,D3+D4=no
+sh_32k:1040-1882,is a citizen of,C,no,D3+D4=no
+sh_32k:109-1943,is a citizen of,C,no,D3+D4=no
+sh_32k:1190-1414,is a citizen of,C,no,D3+D4=no
+sh_32k:1246-2017,is a citizen of,C,no,D3+D4=no
+sh_32k:1256-1906,is a citizen of,C,no,D3+D4=no
+sh_32k:1275-1387,is a citizen of,C,no,D3+D4=no
+sh_32k:129-992,is a citizen of,C,no,D3+D4=no
+sh_32k:1292-2274,is a citizen of,C,no,D3+D4=no
+sh_32k:132-628,is a citizen of,C,no,D3+D4=no
+sh_32k:1345-2185,is a citizen of,C,no,D3+D4=no
+sh_32k:1392-1699,is a citizen of,C,no,D3+D4=no
+sh_32k:1398-1454,is a citizen of,C,no,D3+D4=no
+sh_32k:146-1475,is a citizen of,C,no,D3+D4=no
+sh_32k:1482-1836,is a citizen of,C,no,D3+D4=no
+sh_32k:1488-1663,is a citizen of,C,no,D3+D4=no
+sh_32k:149-1037,is a citizen of,C,no,D3+D4=no
+sh_32k:1498-2209,is a citizen of,C,no,D3+D4=no
+sh_32k:1501-1944,is a citizen of,C,no,D3+D4=no
+sh_32k:1503-2168,is a citizen of,C,no,D3+D4=no
+sh_32k:1516-2290,is a citizen of,C,no,D3+D4=no
+sh_32k:1520-2271,is a citizen of,C,no,D3+D4=no
+sh_32k:1582-2065,is a citizen of,C,no,D3+D4=no
+sh_32k:16-1019,is a citizen of,C,no,D3+D4=no
+sh_32k:160-1014,is a citizen of,C,no,D3+D4=no
+sh_32k:1633-1703,is a citizen of,C,no,D3+D4=no
+sh_32k:164-717,is a citizen of,C,no,D3+D4=no
+sh_32k:1686-2029,is a citizen of,C,no,D3+D4=no
+sh_32k:173-1626,is a citizen of,C,no,D3+D4=no
+sh_32k:1761-1849,is a citizen of,C,no,D3+D4=no
+sh_32k:178-1303,is a citizen of,C,no,D3+D4=no
+sh_32k:1793-2022,is a citizen of,C,no,D3+D4=no
+sh_32k:1837-1921,is a citizen of,C,no,D3+D4=no
+sh_32k:1838-2309,is a citizen of,C,no,D3+D4=no
+sh_32k:1871-2154,is a citizen of,C,no,D3+D4=no
+sh_32k:1884-2122,is a citizen of,C,no,D3+D4=no
+sh_32k:203-334,is a citizen of,C,no,D3+D4=no
+sh_32k:2040-2108,is a citizen of,C,no,D3+D4=no
+sh_32k:215-347,is a citizen of,C,no,D3+D4=no
+sh_32k:2161-2247,is a citizen of,C,no,D3+D4=no
+sh_32k:2170-2282,is a citizen of,C,no,D3+D4=no
+sh_32k:265-2252,is a citizen of,C,no,D3+D4=no
+sh_32k:282-1933,is a citizen of,C,no,D3+D4=no
+sh_32k:291-956,is a citizen of,C,no,D3+D4=no
+sh_32k:303-2014,is a citizen of,C,no,D3+D4=no
+sh_32k:307-641,is a citizen of,C,no,D3+D4=no
+sh_32k:314-1138,is a citizen of,C,no,D3+D4=no
+sh_32k:325-1952,is a citizen of,C,no,D3+D4=no
+sh_32k:327-862,is a citizen of,C,no,D3+D4=no
+sh_32k:346-2291,is a citizen of,C,no,D3+D4=no
+sh_32k:351-638,is a citizen of,C,no,D3+D4=no
+sh_32k:367-1449,is a citizen of,C,no,D3+D4=no
+sh_32k:389-1280,is a citizen of,C,no,D3+D4=no
+sh_32k:391-2171,is a citizen of,C,no,D3+D4=no
+sh_32k:414-946,is a citizen of,C,no,D3+D4=no
+sh_32k:436-1979,is a citizen of,C,no,D3+D4=no
+sh_32k:439-2196,is a citizen of,C,no,D3+D4=no
+sh_32k:455-1733,is a citizen of,C,no,D3+D4=no
+sh_32k:457-1740,is a citizen of,C,no,D3+D4=no
+sh_32k:471-1918,is a citizen of,C,no,D3+D4=no
+sh_32k:474-1324,is a citizen of,C,no,D3+D4=no
+sh_32k:481-1890,is a citizen of,C,no,D3+D4=no
+sh_32k:482-2300,is a citizen of,C,no,D3+D4=no
+sh_32k:49-1527,is a citizen of,C,no,D3+D4=no
+sh_32k:50-420,is a citizen of,C,no,D3+D4=no
+sh_32k:518-1123,is a citizen of,C,no,D3+D4=no
+sh_32k:523-659,is a citizen of,C,no,D3+D4=no
+sh_32k:552-746,is a citizen of,C,no,D3+D4=no
+sh_32k:562-865,is a citizen of,C,no,D3+D4=no
+sh_32k:587-1617,is a citizen of,C,no,D3+D4=no
+sh_32k:608-1829,is a citizen of,C,no,D3+D4=no
+sh_32k:620-1691,is a citizen of,C,no,D3+D4=no
+sh_32k:635-1129,is a citizen of,C,no,D3+D4=no
+sh_32k:655-2101,is a citizen of,C,no,D3+D4=no
+sh_32k:662-1881,is a citizen of,C,no,D3+D4=no
+sh_32k:668-1023,is a citizen of,C,no,D3+D4=no
+sh_32k:698-2147,is a citizen of,C,no,D3+D4=no
+sh_32k:699-1156,is a citizen of,C,no,D3+D4=no
+sh_32k:734-1238,is a citizen of,C,no,D3+D4=no
+sh_32k:738-877,is a citizen of,C,no,D3+D4=no
+sh_32k:757-1587,is a citizen of,C,no,D3+D4=no
+sh_32k:759-1552,is a citizen of,C,no,D3+D4=no
+sh_32k:794-2088,is a citizen of,C,no,D3+D4=no
+sh_32k:814-2205,is a citizen of,C,no,D3+D4=no
+sh_32k:815-1575,is a citizen of,C,no,D3+D4=no
+sh_32k:820-1403,is a citizen of,C,no,D3+D4=no
+sh_32k:88-1289,is a citizen of,C,no,D3+D4=no
+sh_32k:881-2172,is a citizen of,C,no,D3+D4=no
+sh_32k:906-1343,is a citizen of,C,no,D3+D4=no
+sh_32k:94-368,is a citizen of,C,no,D3+D4=no
+sh_32k:942-1443,is a citizen of,C,no,D3+D4=no
+sh_32k:947-1199,is a citizen of,C,no,D3+D4=no
+sh_32k:957-1931,is a citizen of,C,no,D3+D4=no
+sh_32k:961-1177,is a citizen of,C,no,D3+D4=no
+sh_32k:97-1880,is a citizen of,C,no,D3+D4=no
+sh_32k:986-1566,is a citizen of,C,no,D3+D4=no
+sh_64k:1003-2191,is a citizen of,C,no,D3+D4=no
+sh_64k:1007-1128,is a citizen of,C,no,D3+D4=no
+sh_64k:1008-1384,is a citizen of,C,no,D3+D4=no
+sh_64k:101-2390,is a citizen of,C,no,D3+D4=no
+sh_64k:1019-2238,is a citizen of,C,no,D3+D4=no
+sh_64k:1032-4263,is a citizen of,C,no,D3+D4=no
+sh_64k:106-2058,is a citizen of,C,no,D3+D4=no
+sh_64k:1089-4417,is a citizen of,C,no,D3+D4=no
+sh_64k:1097-2166,is a citizen of,C,no,D3+D4=no
+sh_64k:1098-4341,is a citizen of,C,no,D3+D4=no
+sh_64k:1099-4046,is a citizen of,C,no,D3+D4=no
+sh_64k:11-951,is a citizen of,C,no,D3+D4=no
+sh_64k:1118-3969,is a citizen of,C,no,D3+D4=no
+sh_64k:1129-3143,is a citizen of,C,no,D3+D4=no
+sh_64k:1133-1635,is a citizen of,C,no,D3+D4=no
+sh_64k:1145-4223,is a citizen of,C,no,D3+D4=no
+sh_64k:1147-4127,is a citizen of,C,no,D3+D4=no
+sh_64k:115-2761,is a citizen of,C,no,D3+D4=no
+sh_64k:1150-3352,is a citizen of,C,no,D3+D4=no
+sh_64k:1158-2865,is a citizen of,C,no,D3+D4=no
+sh_64k:1161-3402,is a citizen of,C,no,D3+D4=no
+sh_64k:1164-4009,is a citizen of,C,no,D3+D4=no
+sh_64k:1173-4270,is a citizen of,C,no,D3+D4=no
+sh_64k:1205-4087,is a citizen of,C,no,D3+D4=no
+sh_64k:1214-1225,is a citizen of,C,no,D3+D4=no
+sh_64k:1217-3653,is a citizen of,C,no,D3+D4=no
+sh_64k:1224-4495,is a citizen of,C,no,D3+D4=no
+sh_64k:1249-4188,is a citizen of,C,no,D3+D4=no
+sh_64k:1265-1997,is a citizen of,C,no,D3+D4=no
+sh_64k:1276-3550,is a citizen of,C,no,D3+D4=no
+sh_64k:128-1971,is a citizen of,C,no,D3+D4=no
+sh_64k:1317-2613,is a citizen of,C,no,D3+D4=no
+sh_64k:132-1195,is a citizen of,C,no,D3+D4=no
+sh_64k:1321-2329,is a citizen of,C,no,D3+D4=no
+sh_64k:1337-3192,is a citizen of,C,no,D3+D4=no
+sh_64k:1346-1998,is a citizen of,C,no,D3+D4=no
+sh_64k:1351-3556,is a citizen of,C,no,D3+D4=no
+sh_64k:1359-3507,is a citizen of,C,no,D3+D4=no
+sh_64k:1363-3865,is a citizen of,C,no,D3+D4=no
+sh_64k:1371-4407,is a citizen of,C,no,D3+D4=no
+sh_64k:138-2591,is a citizen of,C,no,D3+D4=no
+sh_64k:1381-1715,is a citizen of,C,no,D3+D4=no
+sh_64k:1396-4294,is a citizen of,C,no,D3+D4=no
+sh_64k:1438-2531,is a citizen of,C,no,D3+D4=no
+sh_64k:1455-2573,is a citizen of,C,no,D3+D4=no
+sh_64k:1483-4573,is a citizen of,C,no,D3+D4=no
+sh_64k:1484-3265,is a citizen of,C,no,D3+D4=no
+sh_64k:1486-4062,is a citizen of,C,no,D3+D4=no
+sh_64k:1536-1604,is a citizen of,C,no,D3+D4=no
+sh_64k:1556-1735,is a citizen of,C,no,D3+D4=no
+sh_64k:156-883,is a citizen of,C,no,D3+D4=no
+sh_64k:1578-3048,is a citizen of,C,no,D3+D4=no
+sh_64k:1594-2969,is a citizen of,C,no,D3+D4=no
+sh_64k:1629-4410,is a citizen of,C,no,D3+D4=no
+sh_64k:1640-2807,is a citizen of,C,no,D3+D4=no
+sh_64k:1656-2751,is a citizen of,C,no,D3+D4=no
+sh_64k:166-4539,is a citizen of,C,no,D3+D4=no
+sh_64k:1691-3186,is a citizen of,C,no,D3+D4=no
+sh_64k:1697-2313,is a citizen of,C,no,D3+D4=no
+sh_64k:1698-4249,is a citizen of,C,no,D3+D4=no
+sh_64k:1716-2203,is a citizen of,C,no,D3+D4=no
+sh_64k:1717-3781,is a citizen of,C,no,D3+D4=no
+sh_64k:174-1580,is a citizen of,C,no,D3+D4=no
+sh_64k:1765-2083,is a citizen of,C,no,D3+D4=no
+sh_64k:1767-2147,is a citizen of,C,no,D3+D4=no
+sh_64k:1787-2115,is a citizen of,C,no,D3+D4=no
+sh_64k:1810-3387,is a citizen of,C,no,D3+D4=no
+sh_64k:1821-2811,is a citizen of,C,no,D3+D4=no
+sh_64k:1828-4225,is a citizen of,C,no,D3+D4=no
+sh_64k:1850-1992,is a citizen of,C,no,D3+D4=no
+sh_64k:1857-2743,is a citizen of,C,no,D3+D4=no
+sh_64k:1904-3908,is a citizen of,C,no,D3+D4=no
+sh_64k:1908-4436,is a citizen of,C,no,D3+D4=no
+sh_64k:1916-3677,is a citizen of,C,no,D3+D4=no
+sh_64k:1919-4045,is a citizen of,C,no,D3+D4=no
+sh_64k:1951-4340,is a citizen of,C,no,D3+D4=no
+sh_64k:2012-3838,is a citizen of,C,no,D3+D4=no
+sh_64k:2019-2285,is a citizen of,C,no,D3+D4=no
+sh_64k:202-4234,is a citizen of,C,no,D3+D4=no
+sh_64k:2060-4232,is a citizen of,C,no,D3+D4=no
+sh_64k:2061-2958,is a citizen of,C,no,D3+D4=no
+sh_64k:2120-2485,is a citizen of,C,no,D3+D4=no
+sh_64k:213-1473,is a citizen of,C,no,D3+D4=no
+sh_64k:2131-2448,is a citizen of,C,no,D3+D4=no
+sh_64k:2132-2144,is a citizen of,C,no,D3+D4=no
+sh_64k:2136-3142,is a citizen of,C,no,D3+D4=no
+sh_64k:2138-2389,is a citizen of,C,no,D3+D4=no
+sh_64k:2173-4424,is a citizen of,C,no,D3+D4=no
+sh_64k:2184-4253,is a citizen of,C,no,D3+D4=no
+sh_64k:2207-2628,is a citizen of,C,no,D3+D4=no
+sh_64k:2254-2461,is a citizen of,C,no,D3+D4=no
+sh_64k:2286-4559,is a citizen of,C,no,D3+D4=no
+sh_64k:2289-4558,is a citizen of,C,no,D3+D4=no
+sh_64k:2302-4413,is a citizen of,C,no,D3+D4=no
+sh_64k:2308-3128,is a citizen of,C,no,D3+D4=no
+sh_64k:232-337,is a citizen of,C,no,D3+D4=no
+sh_64k:2323-2766,is a citizen of,C,no,D3+D4=no
+sh_64k:2327-3166,is a citizen of,C,no,D3+D4=no
+sh_64k:2340-3855,is a citizen of,C,no,D3+D4=no
+sh_64k:2421-2686,is a citizen of,C,no,D3+D4=no
+sh_64k:2455-3890,is a citizen of,C,no,D3+D4=no
+sh_64k:2458-3871,is a citizen of,C,no,D3+D4=no
+sh_64k:25-2359,is a citizen of,C,no,D3+D4=no
+sh_64k:250-1014,is a citizen of,C,no,D3+D4=no
+sh_64k:252-677,is a citizen of,C,no,D3+D4=no
+sh_64k:254-1424,is a citizen of,C,no,D3+D4=no
+sh_64k:2566-3011,is a citizen of,C,no,D3+D4=no
+sh_64k:2569-3430,is a citizen of,C,no,D3+D4=no
+sh_64k:2571-4487,is a citizen of,C,no,D3+D4=no
+sh_64k:2600-4251,is a citizen of,C,no,D3+D4=no
+sh_64k:2611-3410,is a citizen of,C,no,D3+D4=no
+sh_64k:2617-2841,is a citizen of,C,no,D3+D4=no
+sh_64k:2624-4209,is a citizen of,C,no,D3+D4=no
+sh_64k:2674-4526,is a citizen of,C,no,D3+D4=no
+sh_64k:2690-3085,is a citizen of,C,no,D3+D4=no
+sh_64k:2691-3771,is a citizen of,C,no,D3+D4=no
+sh_64k:2692-3289,is a citizen of,C,no,D3+D4=no
+sh_64k:2714-3044,is a citizen of,C,no,D3+D4=no
+sh_64k:2715-3242,is a citizen of,C,no,D3+D4=no
+sh_64k:273-2415,is a citizen of,C,no,D3+D4=no
+sh_64k:276-2231,is a citizen of,C,no,D3+D4=no
+sh_64k:2792-3737,is a citizen of,C,no,D3+D4=no
+sh_64k:2796-2909,is a citizen of,C,no,D3+D4=no
+sh_64k:28-186,is a citizen of,C,no,D3+D4=no
+sh_64k:284-4113,is a citizen of,C,no,D3+D4=no
+sh_64k:2892-3237,is a citizen of,C,no,D3+D4=no
+sh_64k:2951-4566,is a citizen of,C,no,D3+D4=no
+sh_64k:2963-4326,is a citizen of,C,no,D3+D4=no
+sh_64k:2966-3000,is a citizen of,C,no,D3+D4=no
+sh_64k:2985-3508,is a citizen of,C,no,D3+D4=no
+sh_64k:3016-3800,is a citizen of,C,no,D3+D4=no
+sh_64k:3035-4218,is a citizen of,C,no,D3+D4=no
+sh_64k:3050-3399,is a citizen of,C,no,D3+D4=no
+sh_64k:3055-3972,is a citizen of,C,no,D3+D4=no
+sh_64k:3073-3702,is a citizen of,C,no,D3+D4=no
+sh_64k:3107-4357,is a citizen of,C,no,D3+D4=no
+sh_64k:3162-3902,is a citizen of,C,no,D3+D4=no
+sh_64k:319-4353,is a citizen of,C,no,D3+D4=no
+sh_64k:3217-4408,is a citizen of,C,no,D3+D4=no
+sh_64k:322-4490,is a citizen of,C,no,D3+D4=no
+sh_64k:3255-4557,is a citizen of,C,no,D3+D4=no
+sh_64k:328-3923,is a citizen of,C,no,D3+D4=no
+sh_64k:33-2038,is a citizen of,C,no,D3+D4=no
+sh_64k:3438-4131,is a citizen of,C,no,D3+D4=no
+sh_64k:3441-4361,is a citizen of,C,no,D3+D4=no
+sh_64k:3449-4517,is a citizen of,C,no,D3+D4=no
+sh_64k:348-1882,is a citizen of,C,no,D3+D4=no
+sh_64k:3746-4057,is a citizen of,C,no,D3+D4=no
+sh_64k:3757-4076,is a citizen of,C,no,D3+D4=no
+sh_64k:376-396,is a citizen of,C,no,D3+D4=no
+sh_64k:3768-4245,is a citizen of,C,no,D3+D4=no
+sh_64k:3777-4471,is a citizen of,C,no,D3+D4=no
+sh_64k:3822-4059,is a citizen of,C,no,D3+D4=no
+sh_64k:3849-4543,is a citizen of,C,no,D3+D4=no
+sh_64k:3938-3963,is a citizen of,C,no,D3+D4=no
+sh_64k:3958-3996,is a citizen of,C,no,D3+D4=no
+sh_64k:4002-4018,is a citizen of,C,no,D3+D4=no
+sh_64k:4005-4163,is a citizen of,C,no,D3+D4=no
+sh_64k:402-801,is a citizen of,C,no,D3+D4=no
+sh_64k:4081-4216,is a citizen of,C,no,D3+D4=no
+sh_64k:415-1986,is a citizen of,C,no,D3+D4=no
+sh_64k:4150-4377,is a citizen of,C,no,D3+D4=no
+sh_64k:4184-4503,is a citizen of,C,no,D3+D4=no
+sh_64k:424-3246,is a citizen of,C,no,D3+D4=no
+sh_64k:426-1505,is a citizen of,C,no,D3+D4=no
+sh_64k:4301-4346,is a citizen of,C,no,D3+D4=no
+sh_64k:439-800,is a citizen of,C,no,D3+D4=no
+sh_64k:448-3620,is a citizen of,C,no,D3+D4=no
+sh_64k:48-4381,is a citizen of,C,no,D3+D4=no
+sh_64k:485-3371,is a citizen of,C,no,D3+D4=no
+sh_64k:495-3057,is a citizen of,C,no,D3+D4=no
+sh_64k:508-1935,is a citizen of,C,no,D3+D4=no
+sh_64k:509-4465,is a citizen of,C,no,D3+D4=no
+sh_64k:518-1369,is a citizen of,C,no,D3+D4=no
+sh_64k:523-2154,is a citizen of,C,no,D3+D4=no
+sh_64k:524-2155,is a citizen of,C,no,D3+D4=no
+sh_64k:534-1368,is a citizen of,C,no,D3+D4=no
+sh_64k:538-706,is a citizen of,C,no,D3+D4=no
+sh_64k:539-2700,is a citizen of,C,no,D3+D4=no
+sh_64k:550-1933,is a citizen of,C,no,D3+D4=no
+sh_64k:562-738,is a citizen of,C,no,D3+D4=no
+sh_64k:583-3868,is a citizen of,C,no,D3+D4=no
+sh_64k:594-2989,is a citizen of,C,no,D3+D4=no
+sh_64k:60-4368,is a citizen of,C,no,D3+D4=no
+sh_64k:606-1111,is a citizen of,C,no,D3+D4=no
+sh_64k:623-2293,is a citizen of,C,no,D3+D4=no
+sh_64k:637-1949,is a citizen of,C,no,D3+D4=no
+sh_64k:662-1477,is a citizen of,C,no,D3+D4=no
+sh_64k:684-2538,is a citizen of,C,no,D3+D4=no
+sh_64k:690-4133,is a citizen of,C,no,D3+D4=no
+sh_64k:691-1188,is a citizen of,C,no,D3+D4=no
+sh_64k:708-2306,is a citizen of,C,no,D3+D4=no
+sh_64k:711-1120,is a citizen of,C,no,D3+D4=no
+sh_64k:718-912,is a citizen of,C,no,D3+D4=no
+sh_64k:719-3646,is a citizen of,C,no,D3+D4=no
+sh_64k:752-2161,is a citizen of,C,no,D3+D4=no
+sh_64k:757-4387,is a citizen of,C,no,D3+D4=no
+sh_64k:76-3645,is a citizen of,C,no,D3+D4=no
+sh_64k:760-1750,is a citizen of,C,no,D3+D4=no
+sh_64k:78-2941,is a citizen of,C,no,D3+D4=no
+sh_64k:79-1446,is a citizen of,C,no,D3+D4=no
+sh_64k:791-4157,is a citizen of,C,no,D3+D4=no
+sh_64k:793-1154,is a citizen of,C,no,D3+D4=no
+sh_64k:8-779,is a citizen of,C,no,D3+D4=no
+sh_64k:818-2211,is a citizen of,C,no,D3+D4=no
+sh_64k:827-2757,is a citizen of,C,no,D3+D4=no
+sh_64k:828-2423,is a citizen of,C,no,D3+D4=no
+sh_64k:849-1975,is a citizen of,C,no,D3+D4=no
+sh_64k:85-1136,is a citizen of,C,no,D3+D4=no
+sh_64k:879-2744,is a citizen of,C,no,D3+D4=no
+sh_64k:894-1960,is a citizen of,C,no,D3+D4=no
+sh_64k:90-1407,is a citizen of,C,no,D3+D4=no
+sh_64k:900-1562,is a citizen of,C,no,D3+D4=no
+sh_64k:903-990,is a citizen of,C,no,D3+D4=no
+sh_64k:906-1625,is a citizen of,C,no,D3+D4=no
+sh_64k:914-2926,is a citizen of,C,no,D3+D4=no
+sh_64k:932-1636,is a citizen of,C,no,D3+D4=no
+sh_64k:935-3215,is a citizen of,C,no,D3+D4=no
+sh_64k:952-1682,is a citizen of,C,no,D3+D4=no
+sh_64k:985-4006,is a citizen of,C,no,D3+D4=no
+sh_64k:989-4390,is a citizen of,C,no,D3+D4=no
+sh_64k:994-1646,is a citizen of,C,no,D3+D4=no
+sh_6k:129-427,is a citizen of,C,no,D3+D4=no
+sh_6k:165-250,is a citizen of,C,no,D3+D4=no
+sh_6k:176-217,is a citizen of,C,no,D3+D4=no
+sh_6k:192-203,is a citizen of,C,no,D3+D4=no
+sh_6k:204-343,is a citizen of,C,no,D3+D4=no
+sh_6k:210-239,is a citizen of,C,no,D3+D4=no
+sh_6k:24-386,is a citizen of,C,no,D3+D4=no
+sh_6k:244-299,is a citizen of,C,no,D3+D4=no
+sh_6k:29-123,is a citizen of,C,no,D3+D4=no
+sh_6k:294-322,is a citizen of,C,no,D3+D4=no
+sh_6k:338-367,is a citizen of,C,no,D3+D4=no
+sh_6k:39-225,is a citizen of,C,no,D3+D4=no
+sh_6k:42-329,is a citizen of,C,no,D3+D4=no
+sh_6k:55-441,is a citizen of,C,no,D3+D4=no
+sh_32k:1010-1030,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1061-2118,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1078-1904,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1081-1212,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:112-1583,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1148-2013,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1253-2061,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1302-1854,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1384-1977,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1420-2142,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1451-2237,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1466-1678,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1645-1746,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1662-2115,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1687-2175,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:174-941,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1745-1826,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1804-1960,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:201-1946,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:2075-2188,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:212-677,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:230-1125,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:237-977,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:248-1469,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:281-840,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:299-892,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:357-2096,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:359-1823,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:363-687,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:388-1379,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:434-1307,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:446-2102,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:494-1665,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:535-1781,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:549-1590,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:611-2305,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:675-1778,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:7-1603,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:731-2200,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:762-2044,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:78-1652,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:787-1009,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:80-197,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:816-1955,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:842-1140,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:962-1651,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:999-2113,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:100-360,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1041-3971,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1066-3129,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1090-3135,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1092-2723,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1124-2225,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1130-3512,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:116-913,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1172-2219,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1189-2151,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1223-2297,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1241-2182,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:125-2483,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:130-916,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1329-1481,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1348-2491,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:137-4336,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1376-3400,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1377-2008,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1420-2748,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1445-3473,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1460-3415,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1479-3411,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:148-385,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1496-2093,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1498-4187,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:152-617,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1522-1849,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1554-4014,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:158-1246,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1652-4285,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1669-4476,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1696-4443,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1710-1885,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1720-2496,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1731-3895,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1808-3001,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:184-2557,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1898-3854,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1901-3580,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1914-3338,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:1959-4374,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2000-2028,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2059-2738,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2123-4237,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:215-4047,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2160-3234,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2201-3393,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2325-4430,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:234-287,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:236-2937,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:238-3244,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2382-3734,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2394-4365,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2412-2513,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2418-3420,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2456-3083,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2497-2732,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2523-3437,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2584-4548,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:269-294,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2764-4134,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2856-3760,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:2920-3974,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3072-4507,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3075-4530,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3088-3466,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:309-4313,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3101-4509,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3105-4144,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3179-3847,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3222-4013,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3231-4192,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3288-4170,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:334-2994,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3388-3469,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3417-3877,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3418-3772,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:353-1996,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:357-3365,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3673-4422,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:3848-3898,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:390-2055,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:4084-4452,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:4191-4520,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:4298-4319,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:46-2707,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:465-1968,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:520-3334,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:542-2896,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:610-1531,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:636-915,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:638-2489,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:64-3182,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:680-4575,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:697-4485,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:701-4288,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:72-164,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:725-2272,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:730-2324,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:765-3468,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:772-1267,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:797-3117,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:813-939,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:871-3553,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:923-3161,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:975-3525,is affiliated with the religion of,C,no,D3+D4=no
+sh_64k:987-3459,is affiliated with the religion of,C,no,D3+D4=no
+sh_6k:153-339,is affiliated with the religion of,C,no,D3+D4=no
+sh_6k:248-374,is affiliated with the religion of,C,no,D3+D4=no
+sh_6k:266-412,is affiliated with the religion of,C,no,D3+D4=no
+sh_6k:282-361,is affiliated with the religion of,C,no,D3+D4=no
+sh_6k:68-410,is affiliated with the religion of,C,no,D3+D4=no
+sh_6k:70-260,is affiliated with the religion of,C,no,D3+D4=no
+sh_32k:1085-1386,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1099-2019,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1105-2131,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1115-1648,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1193-1795,is associated with the sport of,C,no,D3+D4=no
+sh_32k:120-483,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1205-2060,is associated with the sport of,C,no,D3+D4=no
+sh_32k:125-375,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1257-1722,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1265-1805,is associated with the sport of,C,no,D3+D4=no
+sh_32k:127-1876,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1320-1769,is associated with the sport of,C,no,D3+D4=no
+sh_32k:133-1192,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1336-1624,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1340-1999,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1418-2218,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1532-1825,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1565-2132,is associated with the sport of,C,no,D3+D4=no
+sh_32k:157-2151,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1676-2269,is associated with the sport of,C,no,D3+D4=no
+sh_32k:17-2043,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1704-2285,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1716-2212,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1762-2070,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1782-2202,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1852-2277,is associated with the sport of,C,no,D3+D4=no
+sh_32k:1889-2251,is associated with the sport of,C,no,D3+D4=no
+sh_32k:198-304,is associated with the sport of,C,no,D3+D4=no
+sh_32k:2030-2276,is associated with the sport of,C,no,D3+D4=no
+sh_32k:214-1086,is associated with the sport of,C,no,D3+D4=no
+sh_32k:225-799,is associated with the sport of,C,no,D3+D4=no
+sh_32k:229-1328,is associated with the sport of,C,no,D3+D4=no
+sh_32k:239-1150,is associated with the sport of,C,no,D3+D4=no
+sh_32k:24-2190,is associated with the sport of,C,no,D3+D4=no
+sh_32k:264-809,is associated with the sport of,C,no,D3+D4=no
+sh_32k:275-844,is associated with the sport of,C,no,D3+D4=no
+sh_32k:277-1435,is associated with the sport of,C,no,D3+D4=no
+sh_32k:315-1479,is associated with the sport of,C,no,D3+D4=no
+sh_32k:332-1083,is associated with the sport of,C,no,D3+D4=no
+sh_32k:353-1001,is associated with the sport of,C,no,D3+D4=no
+sh_32k:36-1941,is associated with the sport of,C,no,D3+D4=no
+sh_32k:365-419,is associated with the sport of,C,no,D3+D4=no
+sh_32k:39-566,is associated with the sport of,C,no,D3+D4=no
+sh_32k:395-1768,is associated with the sport of,C,no,D3+D4=no
+sh_32k:460-1697,is associated with the sport of,C,no,D3+D4=no
+sh_32k:461-789,is associated with the sport of,C,no,D3+D4=no
+sh_32k:463-2092,is associated with the sport of,C,no,D3+D4=no
+sh_32k:48-1684,is associated with the sport of,C,no,D3+D4=no
+sh_32k:493-1407,is associated with the sport of,C,no,D3+D4=no
+sh_32k:5-1541,is associated with the sport of,C,no,D3+D4=no
+sh_32k:517-2010,is associated with the sport of,C,no,D3+D4=no
+sh_32k:521-912,is associated with the sport of,C,no,D3+D4=no
+sh_32k:537-936,is associated with the sport of,C,no,D3+D4=no
+sh_32k:563-634,is associated with the sport of,C,no,D3+D4=no
+sh_32k:580-1426,is associated with the sport of,C,no,D3+D4=no
+sh_32k:6-1445,is associated with the sport of,C,no,D3+D4=no
+sh_32k:603-2116,is associated with the sport of,C,no,D3+D4=no
+sh_32k:616-1004,is associated with the sport of,C,no,D3+D4=no
+sh_32k:618-1801,is associated with the sport of,C,no,D3+D4=no
+sh_32k:623-1581,is associated with the sport of,C,no,D3+D4=no
+sh_32k:624-803,is associated with the sport of,C,no,D3+D4=no
+sh_32k:646-2254,is associated with the sport of,C,no,D3+D4=no
+sh_32k:658-1350,is associated with the sport of,C,no,D3+D4=no
+sh_32k:690-857,is associated with the sport of,C,no,D3+D4=no
+sh_32k:701-1382,is associated with the sport of,C,no,D3+D4=no
+sh_32k:766-1063,is associated with the sport of,C,no,D3+D4=no
+sh_32k:771-1316,is associated with the sport of,C,no,D3+D4=no
+sh_32k:797-2301,is associated with the sport of,C,no,D3+D4=no
+sh_32k:832-1352,is associated with the sport of,C,no,D3+D4=no
+sh_32k:905-1693,is associated with the sport of,C,no,D3+D4=no
+sh_32k:917-1385,is associated with the sport of,C,no,D3+D4=no
+sh_32k:959-2210,is associated with the sport of,C,no,D3+D4=no
+sh_32k:970-1236,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1004-1639,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1005-4314,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1021-4226,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1024-2205,is associated with the sport of,C,no,D3+D4=no
+sh_64k:103-978,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1062-2898,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1070-1820,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1080-4204,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1091-2648,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1109-3443,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1116-4287,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1134-4135,is associated with the sport of,C,no,D3+D4=no
+sh_64k:114-4332,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1176-2386,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1179-2337,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1192-2601,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1197-1467,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1209-1991,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1232-4065,is associated with the sport of,C,no,D3+D4=no
+sh_64k:124-937,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1399-3778,is associated with the sport of,C,no,D3+D4=no
+sh_64k:141-4071,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1421-2135,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1450-3740,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1489-3612,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1514-3174,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1516-3002,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1592-3271,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1611-3539,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1638-3379,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1683-2471,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1702-2484,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1709-4025,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1714-3941,is associated with the sport of,C,no,D3+D4=no
+sh_64k:177-2579,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1781-3275,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1838-3091,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1865-2671,is associated with the sport of,C,no,D3+D4=no
+sh_64k:189-737,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1922-2487,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1936-3624,is associated with the sport of,C,no,D3+D4=no
+sh_64k:197-4324,is associated with the sport of,C,no,D3+D4=no
+sh_64k:1985-2669,is associated with the sport of,C,no,D3+D4=no
+sh_64k:199-3762,is associated with the sport of,C,no,D3+D4=no
+sh_64k:204-3953,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2070-3886,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2077-3058,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2119-4423,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2133-2490,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2140-3731,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2210-3488,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2214-2277,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2229-4030,is associated with the sport of,C,no,D3+D4=no
+sh_64k:226-2011,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2301-4089,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2310-2858,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2349-2817,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2385-3600,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2481-3227,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2493-4535,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2510-3652,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2525-3643,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2536-4578,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2552-4082,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2556-2646,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2590-3294,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2616-3698,is associated with the sport of,C,no,D3+D4=no
+sh_64k:264-2938,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2641-3197,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2657-3155,is associated with the sport of,C,no,D3+D4=no
+sh_64k:266-4429,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2664-2923,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2670-3432,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2673-3249,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2701-3205,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2717-3144,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2778-4037,is associated with the sport of,C,no,D3+D4=no
+sh_64k:281-2622,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2832-3152,is associated with the sport of,C,no,D3+D4=no
+sh_64k:285-1034,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2852-3928,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2857-3930,is associated with the sport of,C,no,D3+D4=no
+sh_64k:291-1112,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2916-3436,is associated with the sport of,C,no,D3+D4=no
+sh_64k:2934-3094,is associated with the sport of,C,no,D3+D4=no
+sh_64k:303-2779,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3030-4533,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3110-3232,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3151-4129,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3276-3602,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3347-4454,is associated with the sport of,C,no,D3+D4=no
+sh_64k:345-1299,is associated with the sport of,C,no,D3+D4=no
+sh_64k:354-3712,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3543-3830,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3564-3716,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3635-4145,is associated with the sport of,C,no,D3+D4=no
+sh_64k:365-3651,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3665-3706,is associated with the sport of,C,no,D3+D4=no
+sh_64k:37-4568,is associated with the sport of,C,no,D3+D4=no
+sh_64k:377-844,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3807-4531,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3819-4371,is associated with the sport of,C,no,D3+D4=no
+sh_64k:3901-4362,is associated with the sport of,C,no,D3+D4=no
+sh_64k:391-998,is associated with the sport of,C,no,D3+D4=no
+sh_64k:4012-4360,is associated with the sport of,C,no,D3+D4=no
+sh_64k:4038-4166,is associated with the sport of,C,no,D3+D4=no
+sh_64k:420-3935,is associated with the sport of,C,no,D3+D4=no
+sh_64k:43-3674,is associated with the sport of,C,no,D3+D4=no
+sh_64k:4418-4536,is associated with the sport of,C,no,D3+D4=no
+sh_64k:456-3206,is associated with the sport of,C,no,D3+D4=no
+sh_64k:47-4042,is associated with the sport of,C,no,D3+D4=no
+sh_64k:484-732,is associated with the sport of,C,no,D3+D4=no
+sh_64k:492-1395,is associated with the sport of,C,no,D3+D4=no
+sh_64k:507-2259,is associated with the sport of,C,no,D3+D4=no
+sh_64k:510-1131,is associated with the sport of,C,no,D3+D4=no
+sh_64k:56-1274,is associated with the sport of,C,no,D3+D4=no
+sh_64k:626-2156,is associated with the sport of,C,no,D3+D4=no
+sh_64k:643-3480,is associated with the sport of,C,no,D3+D4=no
+sh_64k:67-3591,is associated with the sport of,C,no,D3+D4=no
+sh_64k:726-1375,is associated with the sport of,C,no,D3+D4=no
+sh_64k:743-1958,is associated with the sport of,C,no,D3+D4=no
+sh_64k:748-4095,is associated with the sport of,C,no,D3+D4=no
+sh_64k:77-1403,is associated with the sport of,C,no,D3+D4=no
+sh_64k:796-3732,is associated with the sport of,C,no,D3+D4=no
+sh_64k:837-1085,is associated with the sport of,C,no,D3+D4=no
+sh_64k:851-1680,is associated with the sport of,C,no,D3+D4=no
+sh_64k:895-3699,is associated with the sport of,C,no,D3+D4=no
+sh_64k:917-1212,is associated with the sport of,C,no,D3+D4=no
+sh_64k:92-1648,is associated with the sport of,C,no,D3+D4=no
+sh_64k:957-4053,is associated with the sport of,C,no,D3+D4=no
+sh_64k:958-2501,is associated with the sport of,C,no,D3+D4=no
+sh_64k:995-2470,is associated with the sport of,C,no,D3+D4=no
+sh_6k:104-133,is associated with the sport of,C,no,D3+D4=no
+sh_6k:137-303,is associated with the sport of,C,no,D3+D4=no
+sh_6k:174-328,is associated with the sport of,C,no,D3+D4=no
+sh_6k:18-279,is associated with the sport of,C,no,D3+D4=no
+sh_6k:19-446,is associated with the sport of,C,no,D3+D4=no
+sh_6k:194-346,is associated with the sport of,C,no,D3+D4=no
+sh_6k:215-340,is associated with the sport of,C,no,D3+D4=no
+sh_6k:223-310,is associated with the sport of,C,no,D3+D4=no
+sh_6k:235-418,is associated with the sport of,C,no,D3+D4=no
+sh_6k:291-315,is associated with the sport of,C,no,D3+D4=no
+sh_6k:296-376,is associated with the sport of,C,no,D3+D4=no
+sh_6k:31-50,is associated with the sport of,C,no,D3+D4=no
+sh_6k:323-362,is associated with the sport of,C,no,D3+D4=no
+sh_6k:325-416,is associated with the sport of,C,no,D3+D4=no
+sh_6k:35-417,is associated with the sport of,C,no,D3+D4=no
+sh_6k:46-252,is associated with the sport of,C,no,D3+D4=no
+sh_6k:69-219,is associated with the sport of,C,no,D3+D4=no
+sh_6k:78-321,is associated with the sport of,C,no,D3+D4=no
+sh_6k:81-405,is associated with the sport of,C,no,D3+D4=no
+sh_32k:106-464,is employed by,C,no,D3+D4=no
+sh_32k:1067-1204,is employed by,C,no,D3+D4=no
+sh_32k:2032-2037,is employed by,C,no,D3+D4=no
+sh_32k:207-1366,is employed by,C,no,D3+D4=no
+sh_32k:211-833,is employed by,C,no,D3+D4=no
+sh_32k:222-768,is employed by,C,no,D3+D4=no
+sh_32k:252-459,is employed by,C,no,D3+D4=no
+sh_32k:396-577,is employed by,C,no,D3+D4=no
+sh_32k:67-2110,is employed by,C,no,D3+D4=no
+sh_32k:795-1213,is employed by,C,no,D3+D4=no
+sh_32k:886-1983,is employed by,C,no,D3+D4=no
+sh_32k:945-2036,is employed by,C,no,D3+D4=no
+sh_64k:1057-1490,is employed by,C,no,D3+D4=no
+sh_64k:1251-3493,is employed by,C,no,D3+D4=no
+sh_64k:1334-1755,is employed by,C,no,D3+D4=no
+sh_64k:1653-3597,is employed by,C,no,D3+D4=no
+sh_64k:2049-3627,is employed by,C,no,D3+D4=no
+sh_64k:2113-2977,is employed by,C,no,D3+D4=no
+sh_64k:2190-4214,is employed by,C,no,D3+D4=no
+sh_64k:2279-3023,is employed by,C,no,D3+D4=no
+sh_64k:2342-3460,is employed by,C,no,D3+D4=no
+sh_64k:2524-3787,is employed by,C,no,D3+D4=no
+sh_64k:2623-3846,is employed by,C,no,D3+D4=no
+sh_64k:2633-3896,is employed by,C,no,D3+D4=no
+sh_64k:31-2955,is employed by,C,no,D3+D4=no
+sh_64k:3140-3910,is employed by,C,no,D3+D4=no
+sh_64k:3313-3547,is employed by,C,no,D3+D4=no
+sh_64k:346-3662,is employed by,C,no,D3+D4=no
+sh_64k:3599-4293,is employed by,C,no,D3+D4=no
+sh_64k:372-665,is employed by,C,no,D3+D4=no
+sh_64k:389-2172,is employed by,C,no,D3+D4=no
+sh_64k:4156-4474,is employed by,C,no,D3+D4=no
+sh_64k:75-2444,is employed by,C,no,D3+D4=no
+sh_64k:775-2046,is employed by,C,no,D3+D4=no
+sh_64k:788-3903,is employed by,C,no,D3+D4=no
+sh_64k:798-934,is employed by,C,no,D3+D4=no
+sh_64k:804-4027,is employed by,C,no,D3+D4=no
+sh_64k:810-3263,is employed by,C,no,D3+D4=no
+sh_64k:839-845,is employed by,C,no,D3+D4=no
+sh_64k:89-2694,is employed by,C,no,D3+D4=no
+sh_64k:968-3812,is employed by,C,no,D3+D4=no
+sh_6k:38-226,is employed by,C,no,D3+D4=no
+sh_6k:47-385,is employed by,C,no,D3+D4=no
+sh_32k:113-1005,is famous for,C,no,D3+D4=no
+sh_32k:1251-1994,is famous for,C,no,D3+D4=no
+sh_32k:1358-1572,is famous for,C,no,D3+D4=no
+sh_32k:1843-1908,is famous for,C,no,D3+D4=no
+sh_32k:236-2288,is famous for,C,no,D3+D4=no
+sh_32k:267-1641,is famous for,C,no,D3+D4=no
+sh_32k:302-1809,is famous for,C,no,D3+D4=no
+sh_32k:536-1179,is famous for,C,no,D3+D4=no
+sh_32k:765-2199,is famous for,C,no,D3+D4=no
+sh_32k:813-1223,is famous for,C,no,D3+D4=no
+sh_32k:985-1706,is famous for,C,no,D3+D4=no
+sh_64k:1126-1855,is famous for,C,no,D3+D4=no
+sh_64k:1151-1513,is famous for,C,no,D3+D4=no
+sh_64k:1208-4091,is famous for,C,no,D3+D4=no
+sh_64k:1296-4524,is famous for,C,no,D3+D4=no
+sh_64k:1316-4386,is famous for,C,no,D3+D4=no
+sh_64k:1367-4092,is famous for,C,no,D3+D4=no
+sh_64k:1370-4003,is famous for,C,no,D3+D4=no
+sh_64k:1389-4268,is famous for,C,no,D3+D4=no
+sh_64k:1394-2581,is famous for,C,no,D3+D4=no
+sh_64k:1406-2129,is famous for,C,no,D3+D4=no
+sh_64k:1533-1758,is famous for,C,no,D3+D4=no
+sh_64k:162-3373,is famous for,C,no,D3+D4=no
+sh_64k:1627-4077,is famous for,C,no,D3+D4=no
+sh_64k:173-1016,is famous for,C,no,D3+D4=no
+sh_64k:1934-4106,is famous for,C,no,D3+D4=no
+sh_64k:194-3761,is famous for,C,no,D3+D4=no
+sh_64k:1946-2467,is famous for,C,no,D3+D4=no
+sh_64k:1976-4051,is famous for,C,no,D3+D4=no
+sh_64k:2157-3809,is famous for,C,no,D3+D4=no
+sh_64k:2696-4317,is famous for,C,no,D3+D4=no
+sh_64k:3039-3124,is famous for,C,no,D3+D4=no
+sh_64k:3713-3993,is famous for,C,no,D3+D4=no
+sh_64k:398-3657,is famous for,C,no,D3+D4=no
+sh_64k:4079-4469,is famous for,C,no,D3+D4=no
+sh_64k:430-1907,is famous for,C,no,D3+D4=no
+sh_64k:598-1785,is famous for,C,no,D3+D4=no
+sh_64k:615-1432,is famous for,C,no,D3+D4=no
+sh_64k:768-1632,is famous for,C,no,D3+D4=no
+sh_64k:799-3900,is famous for,C,no,D3+D4=no
+sh_64k:802-1200,is famous for,C,no,D3+D4=no
+sh_64k:811-2610,is famous for,C,no,D3+D4=no
+sh_64k:819-1686,is famous for,C,no,D3+D4=no
+sh_64k:825-3108,is famous for,C,no,D3+D4=no
+sh_64k:944-1871,is famous for,C,no,D3+D4=no
+sh_6k:72-423,is famous for,C,no,D3+D4=no
+sh_6k:91-259,is famous for,C,no,D3+D4=no
+sh_32k:1015-1841,plays the position of,C,no,D3+D4=no
+sh_32k:1173-2052,plays the position of,C,no,D3+D4=no
+sh_32k:1196-2266,plays the position of,C,no,D3+D4=no
+sh_32k:1294-1323,plays the position of,C,no,D3+D4=no
+sh_32k:131-1717,plays the position of,C,no,D3+D4=no
+sh_32k:1409-2057,plays the position of,C,no,D3+D4=no
+sh_32k:1519-1858,plays the position of,C,no,D3+D4=no
+sh_32k:1536-1696,plays the position of,C,no,D3+D4=no
+sh_32k:1549-1578,plays the position of,C,no,D3+D4=no
+sh_32k:161-397,plays the position of,C,no,D3+D4=no
+sh_32k:1647-1797,plays the position of,C,no,D3+D4=no
+sh_32k:168-1842,plays the position of,C,no,D3+D4=no
+sh_32k:1749-1878,plays the position of,C,no,D3+D4=no
+sh_32k:1767-2138,plays the position of,C,no,D3+D4=no
+sh_32k:1867-2071,plays the position of,C,no,D3+D4=no
+sh_32k:1928-2201,plays the position of,C,no,D3+D4=no
+sh_32k:1940-2012,plays the position of,C,no,D3+D4=no
+sh_32k:2001-2009,plays the position of,C,no,D3+D4=no
+sh_32k:221-2153,plays the position of,C,no,D3+D4=no
+sh_32k:274-373,plays the position of,C,no,D3+D4=no
+sh_32k:290-2163,plays the position of,C,no,D3+D4=no
+sh_32k:342-1269,plays the position of,C,no,D3+D4=no
+sh_32k:349-1486,plays the position of,C,no,D3+D4=no
+sh_32k:412-1554,plays the position of,C,no,D3+D4=no
+sh_32k:43-826,plays the position of,C,no,D3+D4=no
+sh_32k:435-1808,plays the position of,C,no,D3+D4=no
+sh_32k:469-742,plays the position of,C,no,D3+D4=no
+sh_32k:586-2038,plays the position of,C,no,D3+D4=no
+sh_32k:630-1456,plays the position of,C,no,D3+D4=no
+sh_32k:637-1243,plays the position of,C,no,D3+D4=no
+sh_32k:639-1311,plays the position of,C,no,D3+D4=no
+sh_32k:645-1228,plays the position of,C,no,D3+D4=no
+sh_32k:782-1171,plays the position of,C,no,D3+D4=no
+sh_32k:786-927,plays the position of,C,no,D3+D4=no
+sh_32k:923-1417,plays the position of,C,no,D3+D4=no
+sh_32k:940-2264,plays the position of,C,no,D3+D4=no
+sh_32k:994-2134,plays the position of,C,no,D3+D4=no
+sh_64k:104-729,plays the position of,C,no,D3+D4=no
+sh_64k:1050-1819,plays the position of,C,no,D3+D4=no
+sh_64k:111-901,plays the position of,C,no,D3+D4=no
+sh_64k:1169-3589,plays the position of,C,no,D3+D4=no
+sh_64k:1182-3793,plays the position of,C,no,D3+D4=no
+sh_64k:1185-2431,plays the position of,C,no,D3+D4=no
+sh_64k:1261-3719,plays the position of,C,no,D3+D4=no
+sh_64k:1278-2913,plays the position of,C,no,D3+D4=no
+sh_64k:1341-1583,plays the position of,C,no,D3+D4=no
+sh_64k:1345-2516,plays the position of,C,no,D3+D4=no
+sh_64k:1386-2885,plays the position of,C,no,D3+D4=no
+sh_64k:1416-1621,plays the position of,C,no,D3+D4=no
+sh_64k:1459-1708,plays the position of,C,no,D3+D4=no
+sh_64k:1474-3349,plays the position of,C,no,D3+D4=no
+sh_64k:150-1157,plays the position of,C,no,D3+D4=no
+sh_64k:1539-3618,plays the position of,C,no,D3+D4=no
+sh_64k:154-3967,plays the position of,C,no,D3+D4=no
+sh_64k:1564-3147,plays the position of,C,no,D3+D4=no
+sh_64k:1603-2740,plays the position of,C,no,D3+D4=no
+sh_64k:1622-3939,plays the position of,C,no,D3+D4=no
+sh_64k:1633-2353,plays the position of,C,no,D3+D4=no
+sh_64k:1642-2137,plays the position of,C,no,D3+D4=no
+sh_64k:1659-4432,plays the position of,C,no,D3+D4=no
+sh_64k:168-1705,plays the position of,C,no,D3+D4=no
+sh_64k:1694-4164,plays the position of,C,no,D3+D4=no
+sh_64k:1729-4278,plays the position of,C,no,D3+D4=no
+sh_64k:1769-3607,plays the position of,C,no,D3+D4=no
+sh_64k:181-1523,plays the position of,C,no,D3+D4=no
+sh_64k:1848-4350,plays the position of,C,no,D3+D4=no
+sh_64k:1892-4355,plays the position of,C,no,D3+D4=no
+sh_64k:195-3359,plays the position of,C,no,D3+D4=no
+sh_64k:1962-3458,plays the position of,C,no,D3+D4=no
+sh_64k:198-704,plays the position of,C,no,D3+D4=no
+sh_64k:2036-3947,plays the position of,C,no,D3+D4=no
+sh_64k:2076-3985,plays the position of,C,no,D3+D4=no
+sh_64k:2081-2949,plays the position of,C,no,D3+D4=no
+sh_64k:210-1006,plays the position of,C,no,D3+D4=no
+sh_64k:2128-2957,plays the position of,C,no,D3+D4=no
+sh_64k:2236-2281,plays the position of,C,no,D3+D4=no
+sh_64k:2241-3259,plays the position of,C,no,D3+D4=no
+sh_64k:229-4376,plays the position of,C,no,D3+D4=no
+sh_64k:2318-3118,plays the position of,C,no,D3+D4=no
+sh_64k:2352-3962,plays the position of,C,no,D3+D4=no
+sh_64k:2362-2842,plays the position of,C,no,D3+D4=no
+sh_64k:2387-4022,plays the position of,C,no,D3+D4=no
+sh_64k:239-3240,plays the position of,C,no,D3+D4=no
+sh_64k:2413-3825,plays the position of,C,no,D3+D4=no
+sh_64k:2537-3705,plays the position of,C,no,D3+D4=no
+sh_64k:2649-3523,plays the position of,C,no,D3+D4=no
+sh_64k:2731-2940,plays the position of,C,no,D3+D4=no
+sh_64k:2747-4153,plays the position of,C,no,D3+D4=no
+sh_64k:2769-3452,plays the position of,C,no,D3+D4=no
+sh_64k:2793-3992,plays the position of,C,no,D3+D4=no
+sh_64k:2801-3268,plays the position of,C,no,D3+D4=no
+sh_64k:283-2330,plays the position of,C,no,D3+D4=no
+sh_64k:2888-3563,plays the position of,C,no,D3+D4=no
+sh_64k:2894-4208,plays the position of,C,no,D3+D4=no
+sh_64k:2947-4152,plays the position of,C,no,D3+D4=no
+sh_64k:3028-3503,plays the position of,C,no,D3+D4=no
+sh_64k:3187-4428,plays the position of,C,no,D3+D4=no
+sh_64k:3199-4202,plays the position of,C,no,D3+D4=no
+sh_64k:3236-3505,plays the position of,C,no,D3+D4=no
+sh_64k:3269-3461,plays the position of,C,no,D3+D4=no
+sh_64k:3277-3736,plays the position of,C,no,D3+D4=no
+sh_64k:3335-4147,plays the position of,C,no,D3+D4=no
+sh_64k:3358-4243,plays the position of,C,no,D3+D4=no
+sh_64k:3528-4026,plays the position of,C,no,D3+D4=no
+sh_64k:3619-4262,plays the position of,C,no,D3+D4=no
+sh_64k:3905-4122,plays the position of,C,no,D3+D4=no
+sh_64k:3940-4451,plays the position of,C,no,D3+D4=no
+sh_64k:4109-4229,plays the position of,C,no,D3+D4=no
+sh_64k:4155-4175,plays the position of,C,no,D3+D4=no
+sh_64k:4213-4334,plays the position of,C,no,D3+D4=no
+sh_64k:455-3714,plays the position of,C,no,D3+D4=no
+sh_64k:468-2246,plays the position of,C,no,D3+D4=no
+sh_64k:479-3864,plays the position of,C,no,D3+D4=no
+sh_64k:541-3200,plays the position of,C,no,D3+D4=no
+sh_64k:566-3351,plays the position of,C,no,D3+D4=no
+sh_64k:569-2814,plays the position of,C,no,D3+D4=no
+sh_64k:6-435,plays the position of,C,no,D3+D4=no
+sh_64k:628-1966,plays the position of,C,no,D3+D4=no
+sh_64k:664-3770,plays the position of,C,no,D3+D4=no
+sh_64k:679-2010,plays the position of,C,no,D3+D4=no
+sh_64k:694-1056,plays the position of,C,no,D3+D4=no
+sh_64k:745-2106,plays the position of,C,no,D3+D4=no
+sh_64k:753-1055,plays the position of,C,no,D3+D4=no
+sh_64k:80-2602,plays the position of,C,no,D3+D4=no
+sh_64k:807-3817,plays the position of,C,no,D3+D4=no
+sh_64k:836-1206,plays the position of,C,no,D3+D4=no
+sh_64k:860-1011,plays the position of,C,no,D3+D4=no
+sh_64k:876-1468,plays the position of,C,no,D3+D4=no
+sh_64k:936-3792,plays the position of,C,no,D3+D4=no
+sh_64k:974-2072,plays the position of,C,no,D3+D4=no
+sh_64k:992-4385,plays the position of,C,no,D3+D4=no
+sh_64k:999-2328,plays the position of,C,no,D3+D4=no
+sh_6k:14-169,plays the position of,C,no,D3+D4=no
+sh_6k:3-36,plays the position of,C,no,D3+D4=no
+sh_6k:330-334,plays the position of,C,no,D3+D4=no
+sh_6k:6-434,plays the position of,C,no,D3+D4=no
+sh_32k:1094-2079,speaks the language of,C,no,D3+D4=no
+sh_32k:1431-1438,speaks the language of,C,no,D3+D4=no
+sh_32k:1436-1753,speaks the language of,C,no,D3+D4=no
+sh_32k:152-185,speaks the language of,C,no,D3+D4=no
+sh_32k:1530-1863,speaks the language of,C,no,D3+D4=no
+sh_32k:1555-1616,speaks the language of,C,no,D3+D4=no
+sh_32k:213-1968,speaks the language of,C,no,D3+D4=no
+sh_32k:301-336,speaks the language of,C,no,D3+D4=no
+sh_32k:323-1738,speaks the language of,C,no,D3+D4=no
+sh_32k:38-1045,speaks the language of,C,no,D3+D4=no
+sh_32k:381-1671,speaks the language of,C,no,D3+D4=no
+sh_32k:541-822,speaks the language of,C,no,D3+D4=no
+sh_32k:60-1467,speaks the language of,C,no,D3+D4=no
+sh_32k:665-1304,speaks the language of,C,no,D3+D4=no
+sh_64k:1043-1824,speaks the language of,C,no,D3+D4=no
+sh_64k:1071-3266,speaks the language of,C,no,D3+D4=no
+sh_64k:1140-1692,speaks the language of,C,no,D3+D4=no
+sh_64k:1181-1630,speaks the language of,C,no,D3+D4=no
+sh_64k:1190-3120,speaks the language of,C,no,D3+D4=no
+sh_64k:1207-3583,speaks the language of,C,no,D3+D4=no
+sh_64k:1263-3086,speaks the language of,C,no,D3+D4=no
+sh_64k:1362-2908,speaks the language of,C,no,D3+D4=no
+sh_64k:1464-3032,speaks the language of,C,no,D3+D4=no
+sh_64k:1525-2107,speaks the language of,C,no,D3+D4=no
+sh_64k:1530-4064,speaks the language of,C,no,D3+D4=no
+sh_64k:1792-1905,speaks the language of,C,no,D3+D4=no
+sh_64k:1829-2910,speaks the language of,C,no,D3+D4=no
+sh_64k:1847-2834,speaks the language of,C,no,D3+D4=no
+sh_64k:2189-3251,speaks the language of,C,no,D3+D4=no
+sh_64k:2228-4291,speaks the language of,C,no,D3+D4=no
+sh_64k:24-2084,speaks the language of,C,no,D3+D4=no
+sh_64k:2594-3191,speaks the language of,C,no,D3+D4=no
+sh_64k:2973-3681,speaks the language of,C,no,D3+D4=no
+sh_64k:3122-4296,speaks the language of,C,no,D3+D4=no
+sh_64k:3148-3282,speaks the language of,C,no,D3+D4=no
+sh_64k:3194-3663,speaks the language of,C,no,D3+D4=no
+sh_64k:3253-4265,speaks the language of,C,no,D3+D4=no
+sh_64k:3295-3595,speaks the language of,C,no,D3+D4=no
+sh_64k:3880-4254,speaks the language of,C,no,D3+D4=no
+sh_64k:428-2741,speaks the language of,C,no,D3+D4=no
+sh_64k:438-1286,speaks the language of,C,no,D3+D4=no
+sh_64k:460-739,speaks the language of,C,no,D3+D4=no
+sh_64k:52-3378,speaks the language of,C,no,D3+D4=no
+sh_64k:66-4396,speaks the language of,C,no,D3+D4=no
+sh_64k:69-4345,speaks the language of,C,no,D3+D4=no
+sh_6k:122-157,speaks the language of,C,no,D3+D4=no
+sh_6k:195-197,speaks the language of,C,no,D3+D4=no
+sh_6k:214-336,speaks the language of,C,no,D3+D4=no
+sh_32k:1104-1474,was created by,C,no,D3+D4=no
+sh_32k:1183-1219,was created by,C,no,D3+D4=no
+sh_32k:1227-1945,was created by,C,no,D3+D4=no
+sh_32k:124-2039,was created by,C,no,D3+D4=no
+sh_32k:1279-1440,was created by,C,no,D3+D4=no
+sh_32k:163-329,was created by,C,no,D3+D4=no
+sh_32k:1644-2048,was created by,C,no,D3+D4=no
+sh_32k:1734-2082,was created by,C,no,D3+D4=no
+sh_32k:176-654,was created by,C,no,D3+D4=no
+sh_32k:2047-2195,was created by,C,no,D3+D4=no
+sh_32k:22-774,was created by,C,no,D3+D4=no
+sh_32k:242-2103,was created by,C,no,D3+D4=no
+sh_32k:256-416,was created by,C,no,D3+D4=no
+sh_32k:26-1689,was created by,C,no,D3+D4=no
+sh_32k:392-1484,was created by,C,no,D3+D4=no
+sh_32k:405-2004,was created by,C,no,D3+D4=no
+sh_32k:418-542,was created by,C,no,D3+D4=no
+sh_32k:433-996,was created by,C,no,D3+D4=no
+sh_32k:473-1263,was created by,C,no,D3+D4=no
+sh_32k:531-2259,was created by,C,no,D3+D4=no
+sh_32k:612-883,was created by,C,no,D3+D4=no
+sh_32k:625-1942,was created by,C,no,D3+D4=no
+sh_32k:627-1958,was created by,C,no,D3+D4=no
+sh_32k:647-2238,was created by,C,no,D3+D4=no
+sh_32k:70-1174,was created by,C,no,D3+D4=no
+sh_32k:859-1314,was created by,C,no,D3+D4=no
+sh_32k:89-1209,was created by,C,no,D3+D4=no
+sh_32k:894-1013,was created by,C,no,D3+D4=no
+sh_32k:916-949,was created by,C,no,D3+D4=no
+sh_32k:918-1975,was created by,C,no,D3+D4=no
+sh_32k:924-2140,was created by,C,no,D3+D4=no
+sh_32k:934-1457,was created by,C,no,D3+D4=no
+sh_32k:951-1888,was created by,C,no,D3+D4=no
+sh_64k:1078-1449,was created by,C,no,D3+D4=no
+sh_64k:1086-1456,was created by,C,no,D3+D4=no
+sh_64k:1094-3917,was created by,C,no,D3+D4=no
+sh_64k:1184-1328,was created by,C,no,D3+D4=no
+sh_64k:1194-1606,was created by,C,no,D3+D4=no
+sh_64k:1215-2685,was created by,C,no,D3+D4=no
+sh_64k:1285-4141,was created by,C,no,D3+D4=no
+sh_64k:1312-1723,was created by,C,no,D3+D4=no
+sh_64k:1480-2365,was created by,C,no,D3+D4=no
+sh_64k:1601-3750,was created by,C,no,D3+D4=no
+sh_64k:1657-3504,was created by,C,no,D3+D4=no
+sh_64k:1663-3629,was created by,C,no,D3+D4=no
+sh_64k:1671-2786,was created by,C,no,D3+D4=no
+sh_64k:1762-3874,was created by,C,no,D3+D4=no
+sh_64k:1831-2122,was created by,C,no,D3+D4=no
+sh_64k:1887-4348,was created by,C,no,D3+D4=no
+sh_64k:1899-3785,was created by,C,no,D3+D4=no
+sh_64k:1989-3181,was created by,C,no,D3+D4=no
+sh_64k:2-878,was created by,C,no,D3+D4=no
+sh_64k:2014-3139,was created by,C,no,D3+D4=no
+sh_64k:2067-2903,was created by,C,no,D3+D4=no
+sh_64k:2350-3870,was created by,C,no,D3+D4=no
+sh_64k:2384-2809,was created by,C,no,D3+D4=no
+sh_64k:241-4546,was created by,C,no,D3+D4=no
+sh_64k:2410-2785,was created by,C,no,D3+D4=no
+sh_64k:253-3533,was created by,C,no,D3+D4=no
+sh_64k:2543-4146,was created by,C,no,D3+D4=no
+sh_64k:255-1310,was created by,C,no,D3+D4=no
+sh_64k:2644-3019,was created by,C,no,D3+D4=no
+sh_64k:2660-2706,was created by,C,no,D3+D4=no
+sh_64k:2771-3348,was created by,C,no,D3+D4=no
+sh_64k:2901-3836,was created by,C,no,D3+D4=no
+sh_64k:3014-3579,was created by,C,no,D3+D4=no
+sh_64k:306-2371,was created by,C,no,D3+D4=no
+sh_64k:3064-3204,was created by,C,no,D3+D4=no
+sh_64k:3066-3096,was created by,C,no,D3+D4=no
+sh_64k:3342-4197,was created by,C,no,D3+D4=no
+sh_64k:3380-4198,was created by,C,no,D3+D4=no
+sh_64k:343-2585,was created by,C,no,D3+D4=no
+sh_64k:3435-4529,was created by,C,no,D3+D4=no
+sh_64k:362-2004,was created by,C,no,D3+D4=no
+sh_64k:3680-4205,was created by,C,no,D3+D4=no
+sh_64k:3751-4101,was created by,C,no,D3+D4=no
+sh_64k:3888-4303,was created by,C,no,D3+D4=no
+sh_64k:3952-4567,was created by,C,no,D3+D4=no
+sh_64k:446-1258,was created by,C,no,D3+D4=no
+sh_64k:498-1558,was created by,C,no,D3+D4=no
+sh_64k:5-3739,was created by,C,no,D3+D4=no
+sh_64k:505-4486,was created by,C,no,D3+D4=no
+sh_64k:517-2993,was created by,C,no,D3+D4=no
+sh_64k:584-648,was created by,C,no,D3+D4=no
+sh_64k:65-1266,was created by,C,no,D3+D4=no
+sh_64k:781-3283,was created by,C,no,D3+D4=no
+sh_64k:783-3592,was created by,C,no,D3+D4=no
+sh_64k:817-1431,was created by,C,no,D3+D4=no
+sh_64k:873-1277,was created by,C,no,D3+D4=no
+sh_64k:911-2812,was created by,C,no,D3+D4=no
+sh_64k:927-1472,was created by,C,no,D3+D4=no
+sh_6k:256-390,was created by,C,no,D3+D4=no
+sh_6k:66-326,was created by,C,no,D3+D4=no
+sh_32k:1119-1701,was developed by,C,no,D3+D4=no
+sh_32k:1143-1755,was developed by,C,no,D3+D4=no
+sh_32k:1175-1510,was developed by,C,no,D3+D4=no
+sh_32k:1176-1981,was developed by,C,no,D3+D4=no
+sh_32k:1522-1688,was developed by,C,no,D3+D4=no
+sh_32k:1640-1784,was developed by,C,no,D3+D4=no
+sh_32k:1959-2152,was developed by,C,no,D3+D4=no
+sh_32k:2087-2180,was developed by,C,no,D3+D4=no
+sh_32k:287-1654,was developed by,C,no,D3+D4=no
+sh_32k:293-1090,was developed by,C,no,D3+D4=no
+sh_32k:3-2293,was developed by,C,no,D3+D4=no
+sh_32k:408-1803,was developed by,C,no,D3+D4=no
+sh_32k:409-960,was developed by,C,no,D3+D4=no
+sh_32k:425-1075,was developed by,C,no,D3+D4=no
+sh_32k:510-1167,was developed by,C,no,D3+D4=no
+sh_32k:593-1899,was developed by,C,no,D3+D4=no
+sh_32k:660-863,was developed by,C,no,D3+D4=no
+sh_32k:715-1612,was developed by,C,no,D3+D4=no
+sh_32k:780-1571,was developed by,C,no,D3+D4=no
+sh_32k:792-804,was developed by,C,no,D3+D4=no
+sh_32k:850-2283,was developed by,C,no,D3+D4=no
+sh_32k:890-2267,was developed by,C,no,D3+D4=no
+sh_32k:935-1694,was developed by,C,no,D3+D4=no
+sh_32k:972-1819,was developed by,C,no,D3+D4=no
+sh_64k:1020-2212,was developed by,C,no,D3+D4=no
+sh_64k:1065-2164,was developed by,C,no,D3+D4=no
+sh_64k:107-1740,was developed by,C,no,D3+D4=no
+sh_64k:1082-3913,was developed by,C,no,D3+D4=no
+sh_64k:1146-4477,was developed by,C,no,D3+D4=no
+sh_64k:1180-2441,was developed by,C,no,D3+D4=no
+sh_64k:1201-3644,was developed by,C,no,D3+D4=no
+sh_64k:1229-3137,was developed by,C,no,D3+D4=no
+sh_64k:1302-2244,was developed by,C,no,D3+D4=no
+sh_64k:1304-2450,was developed by,C,no,D3+D4=no
+sh_64k:1366-4011,was developed by,C,no,D3+D4=no
+sh_64k:1427-2599,was developed by,C,no,D3+D4=no
+sh_64k:1600-4041,was developed by,C,no,D3+D4=no
+sh_64k:1628-2668,was developed by,C,no,D3+D4=no
+sh_64k:1699-2803,was developed by,C,no,D3+D4=no
+sh_64k:193-2636,was developed by,C,no,D3+D4=no
+sh_64k:1953-3439,was developed by,C,no,D3+D4=no
+sh_64k:2071-3496,was developed by,C,no,D3+D4=no
+sh_64k:2073-4189,was developed by,C,no,D3+D4=no
+sh_64k:209-870,was developed by,C,no,D3+D4=no
+sh_64k:2108-4470,was developed by,C,no,D3+D4=no
+sh_64k:2141-2806,was developed by,C,no,D3+D4=no
+sh_64k:2319-3478,was developed by,C,no,D3+D4=no
+sh_64k:2404-3357,was developed by,C,no,D3+D4=no
+sh_64k:2417-4086,was developed by,C,no,D3+D4=no
+sh_64k:2533-3261,was developed by,C,no,D3+D4=no
+sh_64k:2561-2682,was developed by,C,no,D3+D4=no
+sh_64k:258-1984,was developed by,C,no,D3+D4=no
+sh_64k:263-3434,was developed by,C,no,D3+D4=no
+sh_64k:2851-3307,was developed by,C,no,D3+D4=no
+sh_64k:2980-3250,was developed by,C,no,D3+D4=no
+sh_64k:3176-3389,was developed by,C,no,D3+D4=no
+sh_64k:3221-4140,was developed by,C,no,D3+D4=no
+sh_64k:378-1549,was developed by,C,no,D3+D4=no
+sh_64k:403-519,was developed by,C,no,D3+D4=no
+sh_64k:4182-4409,was developed by,C,no,D3+D4=no
+sh_64k:440-4523,was developed by,C,no,D3+D4=no
+sh_64k:502-4176,was developed by,C,no,D3+D4=no
+sh_64k:589-2729,was developed by,C,no,D3+D4=no
+sh_64k:590-1175,was developed by,C,no,D3+D4=no
+sh_64k:603-3696,was developed by,C,no,D3+D4=no
+sh_64k:710-823,was developed by,C,no,D3+D4=no
+sh_64k:767-1352,was developed by,C,no,D3+D4=no
+sh_64k:81-2972,was developed by,C,no,D3+D4=no
+sh_64k:858-3721,was developed by,C,no,D3+D4=no
+sh_64k:93-2473,was developed by,C,no,D3+D4=no
+sh_64k:950-1160,was developed by,C,no,D3+D4=no
+sh_64k:98-3188,was developed by,C,no,D3+D4=no
+sh_6k:238-277,was developed by,C,no,D3+D4=no
+sh_6k:274-384,was developed by,C,no,D3+D4=no
+sh_32k:1112-2302,was founded by,C,no,D3+D4=no
+sh_32k:1117-1840,was founded by,C,no,D3+D4=no
+sh_32k:1158-1859,was founded by,C,no,D3+D4=no
+sh_32k:12-1042,was founded by,C,no,D3+D4=no
+sh_32k:1203-2234,was founded by,C,no,D3+D4=no
+sh_32k:1282-1758,was founded by,C,no,D3+D4=no
+sh_32k:1400-1634,was founded by,C,no,D3+D4=no
+sh_32k:1422-2287,was founded by,C,no,D3+D4=no
+sh_32k:1428-2295,was founded by,C,no,D3+D4=no
+sh_32k:154-233,was founded by,C,no,D3+D4=no
+sh_32k:1690-2099,was founded by,C,no,D3+D4=no
+sh_32k:1851-2063,was founded by,C,no,D3+D4=no
+sh_32k:1861-2225,was founded by,C,no,D3+D4=no
+sh_32k:20-171,was founded by,C,no,D3+D4=no
+sh_32k:2003-2137,was founded by,C,no,D3+D4=no
+sh_32k:276-1462,was founded by,C,no,D3+D4=no
+sh_32k:319-1953,was founded by,C,no,D3+D4=no
+sh_32k:402-933,was founded by,C,no,D3+D4=no
+sh_32k:438-1875,was founded by,C,no,D3+D4=no
+sh_32k:442-2008,was founded by,C,no,D3+D4=no
+sh_32k:489-2194,was founded by,C,no,D3+D4=no
+sh_32k:492-1839,was founded by,C,no,D3+D4=no
+sh_32k:496-1974,was founded by,C,no,D3+D4=no
+sh_32k:52-364,was founded by,C,no,D3+D4=no
+sh_32k:602-1187,was founded by,C,no,D3+D4=no
+sh_32k:644-1515,was founded by,C,no,D3+D4=no
+sh_32k:686-1381,was founded by,C,no,D3+D4=no
+sh_32k:696-737,was founded by,C,no,D3+D4=no
+sh_32k:732-1181,was founded by,C,no,D3+D4=no
+sh_32k:754-1300,was founded by,C,no,D3+D4=no
+sh_32k:763-1770,was founded by,C,no,D3+D4=no
+sh_32k:769-2015,was founded by,C,no,D3+D4=no
+sh_32k:8-908,was founded by,C,no,D3+D4=no
+sh_32k:91-1683,was founded by,C,no,D3+D4=no
+sh_32k:920-2230,was founded by,C,no,D3+D4=no
+sh_32k:987-1412,was founded by,C,no,D3+D4=no
+sh_64k:0-3465,was founded by,C,no,D3+D4=no
+sh_64k:1028-2495,was founded by,C,no,D3+D4=no
+sh_64k:1068-2791,was founded by,C,no,D3+D4=no
+sh_64k:1101-4235,was founded by,C,no,D3+D4=no
+sh_64k:1177-1833,was founded by,C,no,D3+D4=no
+sh_64k:1268-3820,was founded by,C,no,D3+D4=no
+sh_64k:1314-2666,was founded by,C,no,D3+D4=no
+sh_64k:1320-1689,was founded by,C,no,D3+D4=no
+sh_64k:1336-2518,was founded by,C,no,D3+D4=no
+sh_64k:1350-3694,was founded by,C,no,D3+D4=no
+sh_64k:1358-1956,was founded by,C,no,D3+D4=no
+sh_64k:1412-1430,was founded by,C,no,D3+D4=no
+sh_64k:1429-4227,was founded by,C,no,D3+D4=no
+sh_64k:1457-1774,was founded by,C,no,D3+D4=no
+sh_64k:1493-3920,was founded by,C,no,D3+D4=no
+sh_64k:153-1519,was founded by,C,no,D3+D4=no
+sh_64k:1532-2577,was founded by,C,no,D3+D4=no
+sh_64k:1738-3256,was founded by,C,no,D3+D4=no
+sh_64k:1745-2876,was founded by,C,no,D3+D4=no
+sh_64k:1753-2354,was founded by,C,no,D3+D4=no
+sh_64k:1814-3572,was founded by,C,no,D3+D4=no
+sh_64k:1869-2568,was founded by,C,no,D3+D4=no
+sh_64k:1929-3659,was founded by,C,no,D3+D4=no
+sh_64k:1974-3879,was founded by,C,no,D3+D4=no
+sh_64k:1981-4221,was founded by,C,no,D3+D4=no
+sh_64k:2023-3424,was founded by,C,no,D3+D4=no
+sh_64k:2091-3574,was founded by,C,no,D3+D4=no
+sh_64k:2163-3366,was founded by,C,no,D3+D4=no
+sh_64k:2250-4388,was founded by,C,no,D3+D4=no
+sh_64k:2303-2931,was founded by,C,no,D3+D4=no
+sh_64k:242-2239,was founded by,C,no,D3+D4=no
+sh_64k:2451-2755,was founded by,C,no,D3+D4=no
+sh_64k:2515-3444,was founded by,C,no,D3+D4=no
+sh_64k:2526-2943,was founded by,C,no,D3+D4=no
+sh_64k:2535-3842,was founded by,C,no,D3+D4=no
+sh_64k:261-521,was founded by,C,no,D3+D4=no
+sh_64k:2705-3869,was founded by,C,no,D3+D4=no
+sh_64k:2733-4160,was founded by,C,no,D3+D4=no
+sh_64k:2750-3658,was founded by,C,no,D3+D4=no
+sh_64k:279-3641,was founded by,C,no,D3+D4=no
+sh_64k:2840-4284,was founded by,C,no,D3+D4=no
+sh_64k:2844-4116,was founded by,C,no,D3+D4=no
+sh_64k:2917-3278,was founded by,C,no,D3+D4=no
+sh_64k:2956-4538,was founded by,C,no,D3+D4=no
+sh_64k:2996-3303,was founded by,C,no,D3+D4=no
+sh_64k:3065-4190,was founded by,C,no,D3+D4=no
+sh_64k:310-4017,was founded by,C,no,D3+D4=no
+sh_64k:3312-3704,was founded by,C,no,D3+D4=no
+sh_64k:3315-3455,was founded by,C,no,D3+D4=no
+sh_64k:3336-4537,was founded by,C,no,D3+D4=no
+sh_64k:336-4540,was founded by,C,no,D3+D4=no
+sh_64k:3404-3601,was founded by,C,no,D3+D4=no
+sh_64k:3422-4300,was founded by,C,no,D3+D4=no
+sh_64k:3541-3640,was founded by,C,no,D3+D4=no
+sh_64k:363-2886,was founded by,C,no,D3+D4=no
+sh_64k:381-2220,was founded by,C,no,D3+D4=no
+sh_64k:3949-3988,was founded by,C,no,D3+D4=no
+sh_64k:4035-4372,was founded by,C,no,D3+D4=no
+sh_64k:445-4496,was founded by,C,no,D3+D4=no
+sh_64k:45-2196,was founded by,C,no,D3+D4=no
+sh_64k:572-2462,was founded by,C,no,D3+D4=no
+sh_64k:602-3164,was founded by,C,no,D3+D4=no
+sh_64k:71-175,was founded by,C,no,D3+D4=no
+sh_64k:731-3138,was founded by,C,no,D3+D4=no
+sh_64k:763-3755,was founded by,C,no,D3+D4=no
+sh_64k:831-1309,was founded by,C,no,D3+D4=no
+sh_64k:869-2614,was founded by,C,no,D3+D4=no
+sh_64k:88-3840,was founded by,C,no,D3+D4=no
+sh_64k:880-3530,was founded by,C,no,D3+D4=no
+sh_64k:882-2679,was founded by,C,no,D3+D4=no
+sh_64k:921-3395,was founded by,C,no,D3+D4=no
+sh_64k:993-4415,was founded by,C,no,D3+D4=no
+sh_6k:132-230,was founded by,C,no,D3+D4=no
+sh_6k:154-360,was founded by,C,no,D3+D4=no
+sh_6k:16-34,was founded by,C,no,D3+D4=no
+sh_6k:20-304,was founded by,C,no,D3+D4=no
+sh_6k:218-287,was founded by,C,no,D3+D4=no
+sh_6k:224-264,was founded by,C,no,D3+D4=no
+sh_6k:48-49,was founded by,C,no,D3+D4=no
+sh_6k:67-370,was founded by,C,no,D3+D4=no
+sh_32k:1022-1141,was performed by,C,no,D3+D4=no
+sh_32k:1041-1951,was performed by,C,no,D3+D4=no
+sh_32k:1142-2094,was performed by,C,no,D3+D4=no
+sh_32k:123-1996,was performed by,C,no,D3+D4=no
+sh_32k:135-1021,was performed by,C,no,D3+D4=no
+sh_32k:1365-1672,was performed by,C,no,D3+D4=no
+sh_32k:1377-2077,was performed by,C,no,D3+D4=no
+sh_32k:14-93,was performed by,C,no,D3+D4=no
+sh_32k:1444-1547,was performed by,C,no,D3+D4=no
+sh_32k:159-561,was performed by,C,no,D3+D4=no
+sh_32k:1592-1759,was performed by,C,no,D3+D4=no
+sh_32k:261-1077,was performed by,C,no,D3+D4=no
+sh_32k:29-2245,was performed by,C,no,D3+D4=no
+sh_32k:292-582,was performed by,C,no,D3+D4=no
+sh_32k:390-756,was performed by,C,no,D3+D4=no
+sh_32k:421-599,was performed by,C,no,D3+D4=no
+sh_32k:462-1669,was performed by,C,no,D3+D4=no
+sh_32k:477-572,was performed by,C,no,D3+D4=no
+sh_32k:490-1563,was performed by,C,no,D3+D4=no
+sh_32k:500-777,was performed by,C,no,D3+D4=no
+sh_32k:507-1625,was performed by,C,no,D3+D4=no
+sh_32k:53-220,was performed by,C,no,D3+D4=no
+sh_32k:532-1526,was performed by,C,no,D3+D4=no
+sh_32k:606-1615,was performed by,C,no,D3+D4=no
+sh_32k:730-1608,was performed by,C,no,D3+D4=no
+sh_32k:75-578,was performed by,C,no,D3+D4=no
+sh_32k:84-1103,was performed by,C,no,D3+D4=no
+sh_32k:846-847,was performed by,C,no,D3+D4=no
+sh_64k:1081-2592,was performed by,C,no,D3+D4=no
+sh_64k:1103-4199,was performed by,C,no,D3+D4=no
+sh_64k:1204-3621,was performed by,C,no,D3+D4=no
+sh_64k:1248-1607,was performed by,C,no,D3+D4=no
+sh_64k:1308-2033,was performed by,C,no,D3+D4=no
+sh_64k:1365-3490,was performed by,C,no,D3+D4=no
+sh_64k:14-3207,was performed by,C,no,D3+D4=no
+sh_64k:143-3416,was performed by,C,no,D3+D4=no
+sh_64k:146-1561,was performed by,C,no,D3+D4=no
+sh_64k:1482-2735,was performed by,C,no,D3+D4=no
+sh_64k:1548-2111,was performed by,C,no,D3+D4=no
+sh_64k:157-4179,was performed by,C,no,D3+D4=no
+sh_64k:1585-2603,was performed by,C,no,D3+D4=no
+sh_64k:1595-3626,was performed by,C,no,D3+D4=no
+sh_64k:1602-1684,was performed by,C,no,D3+D4=no
+sh_64k:1623-2722,was performed by,C,no,D3+D4=no
+sh_64k:1807-3076,was performed by,C,no,D3+D4=no
+sh_64k:1894-2399,was performed by,C,no,D3+D4=no
+sh_64k:1909-3367,was performed by,C,no,D3+D4=no
+sh_64k:207-872,was performed by,C,no,D3+D4=no
+sh_64k:2176-4556,was performed by,C,no,D3+D4=no
+sh_64k:22-1921,was performed by,C,no,D3+D4=no
+sh_64k:2268-3754,was performed by,C,no,D3+D4=no
+sh_64k:2605-2672,was performed by,C,no,D3+D4=no
+sh_64k:262-1042,was performed by,C,no,D3+D4=no
+sh_64k:2721-3241,was performed by,C,no,D3+D4=no
+sh_64k:282-2960,was performed by,C,no,D3+D4=no
+sh_64k:2875-3462,was performed by,C,no,D3+D4=no
+sh_64k:2897-3555,was performed by,C,no,D3+D4=no
+sh_64k:2978-3158,was performed by,C,no,D3+D4=no
+sh_64k:3022-3828,was performed by,C,no,D3+D4=no
+sh_64k:3067-3133,was performed by,C,no,D3+D4=no
+sh_64k:3157-3499,was performed by,C,no,D3+D4=no
+sh_64k:3168-3447,was performed by,C,no,D3+D4=no
+sh_64k:3171-4280,was performed by,C,no,D3+D4=no
+sh_64k:34-1978,was performed by,C,no,D3+D4=no
+sh_64k:341-2216,was performed by,C,no,D3+D4=no
+sh_64k:3426-4453,was performed by,C,no,D3+D4=no
+sh_64k:3463-4139,was performed by,C,no,D3+D4=no
+sh_64k:3517-3552,was performed by,C,no,D3+D4=no
+sh_64k:3582-3835,was performed by,C,no,D3+D4=no
+sh_64k:3779-3839,was performed by,C,no,D3+D4=no
+sh_64k:384-2821,was performed by,C,no,D3+D4=no
+sh_64k:4073-4200,was performed by,C,no,D3+D4=no
+sh_64k:4088-4241,was performed by,C,no,D3+D4=no
+sh_64k:433-4438,was performed by,C,no,D3+D4=no
+sh_64k:434-463,was performed by,C,no,D3+D4=no
+sh_64k:471-3999,was performed by,C,no,D3+D4=no
+sh_64k:506-3690,was performed by,C,no,D3+D4=no
+sh_64k:516-1104,was performed by,C,no,D3+D4=no
+sh_64k:553-2824,was performed by,C,no,D3+D4=no
+sh_64k:558-4138,was performed by,C,no,D3+D4=no
+sh_64k:634-1941,was performed by,C,no,D3+D4=no
+sh_64k:669-4124,was performed by,C,no,D3+D4=no
+sh_64k:686-2320,was performed by,C,no,D3+D4=no
+sh_64k:698-2179,was performed by,C,no,D3+D4=no
+sh_64k:841-884,was performed by,C,no,D3+D4=no
+sh_64k:898-1076,was performed by,C,no,D3+D4=no
+sh_64k:986-1879,was performed by,C,no,D3+D4=no
+sh_6k:25-285,was performed by,C,no,D3+D4=no
+sh_6k:251-364,was performed by,C,no,D3+D4=no
+sh_6k:288-318,was performed by,C,no,D3+D4=no
+sh_6k:413-425,was performed by,C,no,D3+D4=no
+sh_6k:52-181,was performed by,C,no,D3+D4=no
+sh_6k:65-337,was performed by,C,no,D3+D4=no
+sh_6k:71-229,was performed by,C,no,D3+D4=no
+sh_32k:1102-1677,was written in the language of,C,no,D3+D4=no
+sh_32k:1262-1893,was written in the language of,C,no,D3+D4=no
+sh_32k:1529-1584,was written in the language of,C,no,D3+D4=no
+sh_32k:285-1131,was written in the language of,C,no,D3+D4=no
+sh_32k:350-767,was written in the language of,C,no,D3+D4=no
+sh_32k:64-713,was written in the language of,C,no,D3+D4=no
+sh_32k:66-1038,was written in the language of,C,no,D3+D4=no
+sh_32k:743-1785,was written in the language of,C,no,D3+D4=no
+sh_32k:828-2198,was written in the language of,C,no,D3+D4=no
+sh_32k:837-1234,was written in the language of,C,no,D3+D4=no
+sh_64k:108-955,was written in the language of,C,no,D3+D4=no
+sh_64k:1288-3012,was written in the language of,C,no,D3+D4=no
+sh_64k:1619-3632,was written in the language of,C,no,D3+D4=no
+sh_64k:1654-3566,was written in the language of,C,no,D3+D4=no
+sh_64k:1711-2727,was written in the language of,C,no,D3+D4=no
+sh_64k:1853-2200,was written in the language of,C,no,D3+D4=no
+sh_64k:2198-2466,was written in the language of,C,no,D3+D4=no
+sh_64k:2252-2292,was written in the language of,C,no,D3+D4=no
+sh_64k:2304-4054,was written in the language of,C,no,D3+D4=no
+sh_64k:2331-3722,was written in the language of,C,no,D3+D4=no
+sh_64k:2422-4258,was written in the language of,C,no,D3+D4=no
+sh_64k:2615-2829,was written in the language of,C,no,D3+D4=no
+sh_64k:2665-2962,was written in the language of,C,no,D3+D4=no
+sh_64k:2716-3526,was written in the language of,C,no,D3+D4=no
+sh_64k:2833-4102,was written in the language of,C,no,D3+D4=no
+sh_64k:2976-4203,was written in the language of,C,no,D3+D4=no
+sh_64k:3735-4142,was written in the language of,C,no,D3+D4=no
+sh_64k:3758-3774,was written in the language of,C,no,D3+D4=no
+sh_64k:486-1695,was written in the language of,C,no,D3+D4=no
+sh_64k:548-2619,was written in the language of,C,no,D3+D4=no
+sh_64k:600-716,was written in the language of,C,no,D3+D4=no
+sh_64k:820-3385,was written in the language of,C,no,D3+D4=no
+sh_64k:929-2044,was written in the language of,C,no,D3+D4=no
+sh_6k:278-426,was written in the language of,C,no,D3+D4=no
+sh_32k:134-1517,worked in the city of,C,no,D3+D4=no
+sh_32k:1564-2059,worked in the city of,C,no,D3+D4=no
+sh_32k:1623-2056,worked in the city of,C,no,D3+D4=no
+sh_32k:2280-2297,worked in the city of,C,no,D3+D4=no
+sh_32k:305-830,worked in the city of,C,no,D3+D4=no
+sh_32k:372-1247,worked in the city of,C,no,D3+D4=no
+sh_32k:466-2098,worked in the city of,C,no,D3+D4=no
+sh_32k:650-1490,worked in the city of,C,no,D3+D4=no
+sh_32k:707-1929,worked in the city of,C,no,D3+D4=no
+sh_64k:1254-3727,worked in the city of,C,no,D3+D4=no
+sh_64k:1307-1906,worked in the city of,C,no,D3+D4=no
+sh_64k:1322-4375,worked in the city of,C,no,D3+D4=no
+sh_64k:1423-2906,worked in the city of,C,no,D3+D4=no
+sh_64k:1616-3682,worked in the city of,C,no,D3+D4=no
+sh_64k:1643-2388,worked in the city of,C,no,D3+D4=no
+sh_64k:1665-2088,worked in the city of,C,no,D3+D4=no
+sh_64k:2134-2408,worked in the city of,C,no,D3+D4=no
+sh_64k:2312-2545,worked in the city of,C,no,D3+D4=no
+sh_64k:259-2351,worked in the city of,C,no,D3+D4=no
+sh_64k:2818-3970,worked in the city of,C,no,D3+D4=no
+sh_64k:317-3290,worked in the city of,C,no,D3+D4=no
+sh_64k:3391-4039,worked in the city of,C,no,D3+D4=no
+sh_64k:340-3615,worked in the city of,C,no,D3+D4=no
+sh_64k:36-1759,worked in the city of,C,no,D3+D4=no
+sh_64k:382-4563,worked in the city of,C,no,D3+D4=no
+sh_64k:44-58,worked in the city of,C,no,D3+D4=no
+sh_64k:611-1913,worked in the city of,C,no,D3+D4=no
+sh_64k:808-1569,worked in the city of,C,no,D3+D4=no
+sh_64k:852-3498,worked in the city of,C,no,D3+D4=no
+sh_64k:945-2640,worked in the city of,C,no,D3+D4=no
+sh_32k:1024-1737,works in the field of,C,no,D3+D4=no
+sh_32k:1139-1811,works in the field of,C,no,D3+D4=no
+sh_32k:1211-1470,works in the field of,C,no,D3+D4=no
+sh_32k:1900-2023,works in the field of,C,no,D3+D4=no
+sh_32k:232-984,works in the field of,C,no,D3+D4=no
+sh_32k:279-1920,works in the field of,C,no,D3+D4=no
+sh_32k:312-2090,works in the field of,C,no,D3+D4=no
+sh_32k:509-1798,works in the field of,C,no,D3+D4=no
+sh_32k:596-1000,works in the field of,C,no,D3+D4=no
+sh_32k:719-1763,works in the field of,C,no,D3+D4=no
+sh_32k:772-1318,works in the field of,C,no,D3+D4=no
+sh_32k:878-1827,works in the field of,C,no,D3+D4=no
+sh_32k:978-1568,works in the field of,C,no,D3+D4=no
+sh_64k:1025-2248,works in the field of,C,no,D3+D4=no
+sh_64k:1211-2112,works in the field of,C,no,D3+D4=no
+sh_64k:1220-3743,works in the field of,C,no,D3+D4=no
+sh_64k:1250-2273,works in the field of,C,no,D3+D4=no
+sh_64k:1256-3685,works in the field of,C,no,D3+D4=no
+sh_64k:1661-1877,works in the field of,C,no,D3+D4=no
+sh_64k:1795-1809,works in the field of,C,no,D3+D4=no
+sh_64k:2370-2397,works in the field of,C,no,D3+D4=no
+sh_64k:2837-3623,works in the field of,C,no,D3+D4=no
+sh_64k:302-3749,works in the field of,C,no,D3+D4=no
+sh_64k:417-2734,works in the field of,C,no,D3+D4=no
+sh_64k:4295-4450,works in the field of,C,no,D3+D4=no
+sh_64k:55-2032,works in the field of,C,no,D3+D4=no
+sh_64k:632-1269,works in the field of,C,no,D3+D4=no
+sh_64k:792-3226,works in the field of,C,no,D3+D4=no
+sh_64k:897-2713,works in the field of,C,no,D3+D4=no
+sh_64k:948-3414,works in the field of,C,no,D3+D4=no
+sh_6k:134-368,works in the field of,C,no,D3+D4=no
+sh_6k:152-320,works in the field of,C,no,D3+D4=no
+sh_32k:369-1816,The name of the current head of the | government is / unparsed,P,yes,P->D2
+sh_32k:538-889,The name of the current head of the | government is / unparsed,P,yes,P->D2
+sh_64k:323-2848,The name of the current head of the | government is / unparsed,P,yes,P->D2
+sh_64k:596-2848,The name of the current head of the | government is / unparsed,P,yes,P->D2
+sh_64k:596-971,The name of the current head of the | government is / unparsed,P,yes,P->D2
+sh_64k:2976-4499,The original language of | is / was written in the language of,P,no,P->override|D3+D4=no
+sh_64k:3857-4203,The original language of | is / was written in the language of,P,no,P->override|D3+D4=no
+sh_64k:4203-4499,The original language of | is / was written in the language of,P,no,P->override|D3+D4=no
+sh_64k:645-3661,The original language of | is / was written in the language of,P,no,P->override|D3+D4=no

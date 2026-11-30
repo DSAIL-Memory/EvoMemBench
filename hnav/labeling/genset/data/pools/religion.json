@@ -1,0 +1,41 @@
+{
+ "kind": "religion",
+ "value_type": "category",
+ "description": "Religions at the top level only: no denomination, school or branch beside the religion it belongs to.",
+ "closed": false,
+ "values": [
+  "Christianity",
+  "Islam",
+  "Judaism",
+  "Hinduism",
+  "Buddhism",
+  "Sikhism",
+  "Jainism",
+  "Shinto",
+  "Taoism",
+  "Zoroastrianism",
+  "Confucianism",
+  "Tenrikyo",
+  "Caodaism",
+  "Yazidism",
+  "Rastafari",
+  "Wicca",
+  "Mandaeism",
+  "Samaritanism",
+  "Candomble",
+  "Santeria",
+  "Haitian Vodou",
+  "Tengrism",
+  "Cheondoism",
+  "Druidry"
+ ],
+ "excluded": {
+  "Catholicism": "denomination of Christianity",
+  "Protestantism": "denomination of Christianity",
+  "Eastern Orthodoxy": "denomination of Christianity",
+  "Sunni Islam": "branch of Islam",
+  "Shia Islam": "branch of Islam",
+  "Zen": "school of Buddhism",
+  "Daoism": "alias of Taoism"
+ }
+}

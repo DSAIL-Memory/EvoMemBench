@@ -1,0 +1,18 @@
+{
+ "kind": "colour",
+ "description": "toy",
+ "closed": false,
+ "values": [
+  "crimson",
+  "teal",
+  "ochre",
+  "indigo",
+  "violet",
+  "saffron",
+  "slate",
+  "ivory"
+ ],
+ "excluded": {
+  "red": "contains crimson as a shade"
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "_note": "Committed lists of the rewording filter (paper/PROTOCOL_TESTSET_DESIGN.md, section 4). Entries are matched as whole words or whole phrases, ignoring case, on the sentence with subject and value masked out. Month names include 'may', which also refuses the modal verb; that is intended (a hedge).",
+  "time_expressions": [
+    "since", "ago", "now", "nowadays", "currently", "presently", "at present",
+    "at the moment", "at this time", "at the time", "for the time being", "these days",
+    "today", "tonight", "yesterday", "tomorrow",
+    "recently", "lately", "newly", "formerly", "previously", "earlier", "later",
+    "used to", "no longer", "any longer", "anymore", "once", "still", "already", "yet",
+    "until", "till", "before", "after", "when", "then", "as of", "to date", "so far",
+    "always", "never", "ever",
+    "current", "former", "previous", "latest", "erstwhile", "one-time", "onetime",
+    "present-day", "modern-day",
+    "last year", "this year", "next year", "last month", "this month", "next month",
+    "last week", "this week", "next week", "last season", "this season", "next season",
+    "year", "years", "month", "months", "week", "weeks", "decade", "decades",
+    "century", "centuries",
+    "january", "february", "march", "april", "may", "june", "july", "august",
+    "september", "october", "november", "december",
+    "spring", "summer", "autumn", "fall", "winter",
+    "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"
+  ],
+  "pronouns": [
+    "he", "she", "they", "it", "his", "her", "their", "its", "him", "them",
+    "hers", "theirs", "himself", "herself", "itself", "themselves"
+  ]
+}

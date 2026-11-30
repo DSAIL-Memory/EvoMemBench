@@ -1,0 +1,23 @@
+{
+ "kind": "fruit",
+ "description": "toy",
+ "closed": false,
+ "values": [
+  "apple",
+  "peach",
+  "plum",
+  "cherry",
+  "mango",
+  "fig",
+  "quince",
+  "apricot",
+  "lemon",
+  "lime",
+  "melon",
+  "papaya"
+ ],
+ "excluded": {
+  "pineapple": "contains apple",
+  "stone fruit": "contains plum and cherry as kinds"
+ }
+}

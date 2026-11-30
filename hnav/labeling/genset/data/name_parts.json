@@ -1,0 +1,443 @@
+{
+ "_note": "Parts of the fictitious subject names (design section 2). A scheme is a pattern and one list per slot; '@x' points at a shared list. The stems are coined syllables, so that a composed name is unlikely to be a real entity; that still has to be checked on the 50 inspected records.",
+ "shared": {
+  "stem": [
+   "Vel",
+   "Thess",
+   "Quor",
+   "Brin",
+   "Hald",
+   "Morv",
+   "Zant",
+   "Kest",
+   "Drav",
+   "Fenn",
+   "Garv",
+   "Hesk",
+   "Ild",
+   "Jorv",
+   "Kald",
+   "Lorn",
+   "Mirr",
+   "Nesk",
+   "Orv",
+   "Pell",
+   "Quen",
+   "Rell",
+   "Sarn",
+   "Tolv",
+   "Ulv",
+   "Varn",
+   "Wend",
+   "Yarr",
+   "Zell",
+   "Ard",
+   "Bex",
+   "Cald",
+   "Dorn",
+   "Elv",
+   "Farn",
+   "Gild",
+   "Harv",
+   "Isk",
+   "Jass",
+   "Karn",
+   "Luth",
+   "Mald",
+   "Narv",
+   "Osk",
+   "Pryd",
+   "Quist",
+   "Rond",
+   "Selk",
+   "Tarn",
+   "Umbr",
+   "Vosk",
+   "Wyth",
+   "Yeld",
+   "Zorn",
+   "Aldr",
+   "Bryn",
+   "Corv",
+   "Dulv",
+   "Eld",
+   "Frith",
+   "Grev",
+   "Holv",
+   "Ivesk",
+   "Jund",
+   "Kelv",
+   "Lask",
+   "Merr",
+   "Nold",
+   "Orm",
+   "Pask",
+   "Rask",
+   "Skeld",
+   "Trev",
+   "Vand",
+   "Wolv",
+   "Yorv",
+   "Zeld",
+   "Breck",
+   "Calth",
+   "Dresk",
+   "Ferr",
+   "Glend",
+   "Hurv",
+   "Kreld"
+  ],
+  "place_end": [
+   "ara",
+   "enna",
+   "essa",
+   "ora",
+   "ane",
+   "ique",
+   "ello",
+   "aro"
+  ]
+ },
+ "schemes": {
+  "person": {
+   "pattern": "{first} {stem}{sur}",
+   "parts": {
+    "first": [
+     "Mira",
+     "Tobias",
+     "Elin",
+     "Soren",
+     "Anya",
+     "Lucas",
+     "Nadia",
+     "Felix",
+     "Ingrid",
+     "Mateo",
+     "Leila",
+     "Hugo",
+     "Selma",
+     "Oskar",
+     "Priya",
+     "Emil",
+     "Clara",
+     "Rafael",
+     "Yara",
+     "Anton",
+     "Freya",
+     "Dalia",
+     "Kasper",
+     "Noor",
+     "Viktor",
+     "Elsa",
+     "Jonas",
+     "Amara",
+     "Stefan",
+     "Lina",
+     "Marek",
+     "Sofia",
+     "Henrik",
+     "Zara",
+     "Pavel",
+     "Greta",
+     "Tomas",
+     "Irene",
+     "Lars",
+     "Maya",
+     "Andre",
+     "Vera",
+     "Niko",
+     "Tessa",
+     "Bruno",
+     "Hana",
+     "Cyrus",
+     "Idris",
+     "Carmen",
+     "Rolf",
+     "Mina",
+     "Dario",
+     "Edda",
+     "Kian",
+     "Livia",
+     "Arlo",
+     "Runa",
+     "Silas",
+     "Thea",
+     "Jorin"
+    ],
+    "stem": "@stem",
+    "sur": [
+     "en",
+     "er",
+     "ow",
+     "ell",
+     "ard",
+     "esh",
+     "ic",
+     "ith",
+     "und",
+     "strand",
+     "berg",
+     "dal",
+     "qvist",
+     "sen",
+     "ov",
+     "ander"
+    ]
+   }
+  },
+  "organisation": {
+   "pattern": "{stem}{end} {word}",
+   "parts": {
+    "stem": "@stem",
+    "end": "@place_end",
+    "word": [
+     "Group",
+     "Industries",
+     "Holdings",
+     "Systems",
+     "Logistics",
+     "Partners",
+     "Works",
+     "Labs",
+     "Foundry",
+     "Mills",
+     "Trading",
+     "Dynamics",
+     "Instruments",
+     "Ventures",
+     "Collective",
+     "Cooperative"
+    ]
+   }
+  },
+  "country": {
+   "pattern": "{stem}{end}",
+   "parts": {
+    "stem": "@stem",
+    "end": [
+     "avia",
+     "onia",
+     "istan",
+     "aria",
+     "ovia",
+     "andia",
+     "mark",
+     "land",
+     "gard",
+     "heim",
+     "ania",
+     "esia",
+     "uria",
+     "inia",
+     "alia",
+     "enia"
+    ]
+   }
+  },
+  "town": {
+   "pattern": "{stem}{end}",
+   "parts": {
+    "stem": "@stem",
+    "end": [
+     "ford",
+     "wick",
+     "ham",
+     "by",
+     "mouth",
+     "stead",
+     "holm",
+     "bridge",
+     "field",
+     "haven",
+     "ton",
+     "dale"
+    ]
+   }
+  },
+  "team": {
+   "pattern": "{stem}{end} {word}",
+   "parts": {
+    "stem": "@stem",
+    "end": [
+     "burgh",
+     "port",
+     "minster",
+     "cliffe",
+     "worth",
+     "gate"
+    ],
+    "word": [
+     "Rovers",
+     "Wanderers",
+     "Athletic",
+     "United",
+     "Rangers",
+     "Harriers",
+     "Comets",
+     "Falcons",
+     "Mariners",
+     "Pioneers",
+     "Titans",
+     "Wolves",
+     "Royals",
+     "Albion",
+     "Dynamos",
+     "Spartans"
+    ]
+   }
+  },
+  "book": {
+   "pattern": "The {noun} of {stem}{end}",
+   "parts": {
+    "noun": [
+     "Orchard",
+     "Lantern",
+     "Cartographer",
+     "Garden",
+     "Clockmaker",
+     "Harbour",
+     "Archive",
+     "Bell",
+     "Ferryman",
+     "Glassblower",
+     "Almanac",
+     "Embers",
+     "Lighthouse",
+     "Weaver",
+     "Atlas",
+     "Orphan",
+     "Silence",
+     "Inheritance",
+     "Mapmaker",
+     "Beekeeper",
+     "Astronomer",
+     "Violinist",
+     "Bridge",
+     "Locksmith"
+    ],
+    "stem": "@stem",
+    "end": "@place_end"
+   }
+  },
+  "song": {
+   "pattern": "{form} for {stem}{end}",
+   "parts": {
+    "form": [
+     "Lullaby",
+     "Ballad",
+     "Waltz",
+     "Anthem",
+     "Serenade",
+     "Hymn",
+     "Nocturne",
+     "Elegy",
+     "Rhapsody",
+     "Requiem",
+     "Overture",
+     "Chorale",
+     "Tango",
+     "Reverie",
+     "Prelude",
+     "Fanfare"
+    ],
+    "stem": "@stem",
+    "end": "@place_end"
+   }
+  },
+  "ship": {
+   "pattern": "{prefix} {stem}{end}",
+   "parts": {
+    "prefix": [
+     "MV",
+     "SS",
+     "RV",
+     "MS"
+    ],
+    "stem": "@stem",
+    "end": "@place_end"
+   }
+  },
+  "airline": {
+   "pattern": "{stem}{end} {word}",
+   "parts": {
+    "stem": "@stem",
+    "end": "@place_end",
+    "word": [
+     "Airways",
+     "Airlines",
+     "Aviation",
+     "Skyways",
+     "Jet",
+     "Wings"
+    ]
+   }
+  },
+  "building": {
+   "pattern": "{stem}{end} {word}",
+   "parts": {
+    "stem": "@stem",
+    "end": "@place_end",
+    "word": [
+     "Tower",
+     "Hall",
+     "Pavilion",
+     "Exchange",
+     "Observatory",
+     "Arcade",
+     "Library",
+     "Conservatory",
+     "Rotunda",
+     "Atrium",
+     "Citadel",
+     "Galleria"
+    ]
+   }
+  },
+  "magazine": {
+   "pattern": "The {stem}{end} {word}",
+   "parts": {
+    "stem": "@stem",
+    "end": "@place_end",
+    "word": [
+     "Review",
+     "Gazette",
+     "Digest",
+     "Journal",
+     "Courier",
+     "Chronicle",
+     "Dispatch",
+     "Observer",
+     "Ledger",
+     "Herald",
+     "Bulletin",
+     "Tribune"
+    ]
+   }
+  },
+  "product": {
+   "pattern": "{stem}{end} {word}",
+   "parts": {
+    "stem": "@stem",
+    "end": "@place_end",
+    "word": [
+     "Engine",
+     "Studio",
+     "Suite",
+     "Toolkit",
+     "Browser",
+     "Compiler",
+     "Navigator",
+     "Simulator",
+     "Framework",
+     "Messenger",
+     "Workbench",
+     "Console",
+     "Kernel",
+     "Player",
+     "Planner",
+     "Explorer"
+    ]
+   }
+  }
+ }
+}

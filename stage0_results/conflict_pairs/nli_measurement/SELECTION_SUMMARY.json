@@ -1,0 +1,426 @@
+{
+ "what": "the sentence pairs of the NLI measurement; counts only, no score exists yet",
+ "n_pairs": 2135,
+ "n_forward_passes": 4270,
+ "selection_sha256": "ca7c1d214c7510e63acd4656be1001bef578db6fb0c4645fe5f0992041d2134d",
+ "seed_negatives": 20261123,
+ "by_kind": {
+  "update_conflict": 1692,
+  "compatible_values": 26,
+  "human_only": 24,
+  "neg_diff_subject_same_relation": 150,
+  "neg_same_subject_diff_relation": 120,
+  "neg_both_differ": 123
+ },
+ "by_preliminary_group": {
+  "compatible_values": 26,
+  "human": 89,
+  "neg_both_differ": 123,
+  "neg_diff_subject_same_relation": 150,
+  "neg_same_subject_diff_relation": 120,
+  "update_yes": 1692
+ },
+ "update_conflicts": {
+  "all": {
+   "sentence_pairs": 1692,
+   "pair_ids": 2637
+  },
+  "strict": {
+   "yes": {
+    "sentence_pairs": 441,
+    "pair_ids": 746
+   },
+   "no": {
+    "sentence_pairs": 1251,
+    "pair_ids": 1891
+   }
+  },
+  "by_group": {
+   "A": {
+    "yes": {
+     "sentence_pairs": 145,
+     "pair_ids": 247
+    },
+    "no": {
+     "sentence_pairs": 29,
+     "pair_ids": 36
+    },
+    "all": {
+     "sentence_pairs": 174,
+     "pair_ids": 283
+    }
+   },
+   "B": {
+    "yes": {
+     "sentence_pairs": 293,
+     "pair_ids": 494
+    },
+    "no": {
+     "sentence_pairs": 0,
+     "pair_ids": 0
+    },
+    "all": {
+     "sentence_pairs": 293,
+     "pair_ids": 494
+    }
+   },
+   "C": {
+    "yes": {
+     "sentence_pairs": 0,
+     "pair_ids": 0
+    },
+    "no": {
+     "sentence_pairs": 1218,
+     "pair_ids": 1851
+    },
+    "all": {
+     "sentence_pairs": 1218,
+     "pair_ids": 1851
+    }
+   },
+   "P": {
+    "yes": {
+     "sentence_pairs": 3,
+     "pair_ids": 5
+    },
+    "no": {
+     "sentence_pairs": 4,
+     "pair_ids": 4
+    },
+    "all": {
+     "sentence_pairs": 7,
+     "pair_ids": 9
+    }
+   }
+  },
+  "by_relation": {
+   "'s child is": {
+    "sentence_pairs": 18,
+    "pair_ids": 30,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "The Governor of | is": {
+    "sentence_pairs": 1,
+    "pair_ids": 2,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The author of | is": {
+    "sentence_pairs": 99,
+    "pair_ids": 150,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "The capital of | is": {
+    "sentence_pairs": 38,
+    "pair_ids": 67,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The chairperson of | is": {
+    "sentence_pairs": 24,
+    "pair_ids": 39,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The chief executive officer of | is": {
+    "sentence_pairs": 23,
+    "pair_ids": 43,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The company that produced | is": {
+    "sentence_pairs": 22,
+    "pair_ids": 35,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "The director of | is": {
+    "sentence_pairs": 13,
+    "pair_ids": 26,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The head coach of | is": {
+    "sentence_pairs": 13,
+    "pair_ids": 18,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The headquarters of | is located in the city of": {
+    "sentence_pairs": 46,
+    "pair_ids": 70,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The name of the current head of state in | is": {
+    "sentence_pairs": 13,
+    "pair_ids": 26,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The name of the current head of the | government is": {
+    "sentence_pairs": 22,
+    "pair_ids": 36,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "The name of the current head of the | government is / unparsed": {
+    "sentence_pairs": 3,
+    "pair_ids": 5,
+    "group": "P",
+    "strict_conflict": "yes"
+   },
+   "The official language of | is": {
+    "sentence_pairs": 26,
+    "pair_ids": 47,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "The origianl broadcaster of | is": {
+    "sentence_pairs": 24,
+    "pair_ids": 29,
+    "group": "A",
+    "strict_conflict": "no"
+   },
+   "The original language of | is": {
+    "sentence_pairs": 5,
+    "pair_ids": 7,
+    "group": "A",
+    "strict_conflict": "no"
+   },
+   "The original language of | is / was written in the language of": {
+    "sentence_pairs": 4,
+    "pair_ids": 4,
+    "group": "P",
+    "strict_conflict": "no"
+   },
+   "The type of music that | plays is": {
+    "sentence_pairs": 34,
+    "pair_ids": 52,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "The univeristy where | was educated is": {
+    "sentence_pairs": 46,
+    "pair_ids": 74,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "died in the city of": {
+    "sentence_pairs": 29,
+    "pair_ids": 52,
+    "group": "A",
+    "strict_conflict": "yes"
+   },
+   "is a citizen of": {
+    "sentence_pairs": 228,
+    "pair_ids": 331,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "is affiliated with the religion of": {
+    "sentence_pairs": 110,
+    "pair_ids": 161,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "is associated with the sport of": {
+    "sentence_pairs": 135,
+    "pair_ids": 224,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "is employed by": {
+    "sentence_pairs": 30,
+    "pair_ids": 43,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "is famous for": {
+    "sentence_pairs": 35,
+    "pair_ids": 47,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "is located in the continent of": {
+    "sentence_pairs": 41,
+    "pair_ids": 71,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "is married to": {
+    "sentence_pairs": 56,
+    "pair_ids": 91,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "plays the position of": {
+    "sentence_pairs": 96,
+    "pair_ids": 136,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "speaks the language of": {
+    "sentence_pairs": 32,
+    "pair_ids": 48,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "unparsed": {
+    "sentence_pairs": 3,
+    "pair_ids": 5,
+    "group": "B",
+    "strict_conflict": "yes"
+   },
+   "was born in the city of": {
+    "sentence_pairs": 32,
+    "pair_ids": 48,
+    "group": "A",
+    "strict_conflict": "yes"
+   },
+   "was created by": {
+    "sentence_pairs": 59,
+    "pair_ids": 93,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "was created in the country of": {
+    "sentence_pairs": 69,
+    "pair_ids": 121,
+    "group": "A",
+    "strict_conflict": "yes"
+   },
+   "was developed by": {
+    "sentence_pairs": 49,
+    "pair_ids": 74,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "was founded by": {
+    "sentence_pairs": 73,
+    "pair_ids": 116,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "was founded in the city of": {
+    "sentence_pairs": 15,
+    "pair_ids": 26,
+    "group": "A",
+    "strict_conflict": "yes"
+   },
+   "was performed by": {
+    "sentence_pairs": 63,
+    "pair_ids": 94,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "was written in the language of": {
+    "sentence_pairs": 24,
+    "pair_ids": 34,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "worked in the city of": {
+    "sentence_pairs": 21,
+    "pair_ids": 30,
+    "group": "C",
+    "strict_conflict": "no"
+   },
+   "works in the field of": {
+    "sentence_pairs": 18,
+    "pair_ids": 32,
+    "group": "C",
+    "strict_conflict": "no"
+   }
+  }
+ },
+ "by_kind_and_relation_group": {
+  "update_conflict": {
+   "A": 174,
+   "B": 293,
+   "C": 1218,
+   "P": 7
+  },
+  "compatible_values": {
+   "A": 2,
+   "B": 1,
+   "C": 19,
+   "None": 1,
+   "P": 3
+  },
+  "human_only": {
+   "A": 4,
+   "B": 6,
+   "C": 12,
+   "None": 2
+  },
+  "neg_diff_subject_same_relation": {
+   "A": 41,
+   "B": 32,
+   "C": 77
+  },
+  "neg_same_subject_diff_relation": {
+   "None": 119,
+   "P": 1
+  },
+  "neg_both_differ": {
+   "None": 123
+  }
+ },
+ "by_kind_and_relation_valued": {
+  "update_conflict": {
+   "multi": 1251,
+   "single": 441
+  },
+  "compatible_values": {
+   "None": 1,
+   "multi": 21,
+   "single": 4
+  },
+  "human_only": {
+   "None": 2,
+   "multi": 14,
+   "single": 8
+  },
+  "neg_diff_subject_same_relation": {
+   "multi": 113,
+   "single": 37
+  },
+  "neg_same_subject_diff_relation": {
+   "None": 119,
+   "single": 1
+  },
+  "neg_both_differ": {
+   "None": 123
+  }
+ },
+ "human_labelled": {
+  "n": 89,
+  "by_kind": {
+   "update_conflict": 43,
+   "compatible_values": 22,
+   "human_only": 24,
+   "neg_diff_subject_same_relation": 0,
+   "neg_same_subject_diff_relation": 0,
+   "neg_both_differ": 0
+  },
+  "update_conflict_yes": 53,
+  "strict_conflict_yes": 17,
+  "strata": {
+   "strict_conflict yes": 17,
+   "update_conflict yes, strict_conflict no": 36,
+   "update_conflict no, same referent": 24,
+   "update_conflict no, different referent": 12
+  },
+  "labelled_twice": 11,
+  "labelled_twice_answers_differ": [
+   [
+    "P059",
+    "D002"
+   ]
+  ],
+  "rule": "a pair labelled on both sheets keeps the later answer"
+ }
+}

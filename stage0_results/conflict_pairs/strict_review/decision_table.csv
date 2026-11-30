@@ -1,0 +1,47 @@
+relation,group,pair_ids,sentence_pairs,model_first_guideline,own_answers_yes,own_answers_no,own_answer_ids,decision,reason
+D1: Group A (one by definition): strict conflict?,D,,,,,,,yes,"A single event or origin has one value, so two different values cannot both be true. (All decisions in this table: first author, 24 Nov 2026; the co-author's signature is pending.)"
+"D2: Group B (one holder or seat at a time): strict conflict, although a second holder is conceivable? One answer for the group.",D,,,,,,,yes,"In the ordinary case these relations hold one value at a time, and a reader takes two different values as contradictory. The exceptions (two capitals, joint office holders, a country on two continents) are stated as a limitation; the paper reports groups A, B and C in separate rows."
+D3: Group C (several values are normal): the relation alone is never a strict conflict. Confirm.,D,,,,,,,confirm,"Several values are normal for these relations, so the relation alone never makes a strict conflict."
+"D4: In group C, are two values that exclude each other a strict conflict (for example citizenship of two states that never existed in the same period)? If yes, these pairs need a per-pair pass; if no, every group C pair is `no`.",D,,,,,,,no,"Strict conflict asks whether the two sentences exclude each other, not whether one of them could be true on its own. A value that is impossible for the entity (a living person as a citizen of ancient Rome; Confucius working in New York City) makes that sentence false by itself and creates no conflict with the other sentence. Every group C pair is therefore no, and the share of strict conflicts is a lower bound. Replaces the decision of 23 November and the first author's earlier answer on D006."
+"D5: If D4 is yes: does it apply only when the two values never existed in the same period (answer `period`), or also to values that exclude each other for another reason, such as two religions or two sports positions (answer `any`)?",D,,,,,,,,not applicable: D4 is no
+D6: If D2 is no: does D4 then also apply to group B (two spouses who never lived at the same time)?,D,,,,,,,,not applicable: D2 is yes
+was created in the country of,A,121,69,yes,4,0,P023+ P025+ P040+ S003+,,
+died in the city of,A,52,29,yes,0,0,,,
+was born in the city of,A,48,32,yes,0,0,,,
+The origianl broadcaster of | is,A,29,24,yes,0,1,S011-,no,Override of D1: a programme can have a first broadcaster in each country. The first author answered no on S011.
+was founded in the city of,A,26,15,yes,0,0,,,
+The original language of | is,A,7,5,no,0,1,S002-,no,"Override of D1: a work can have more than one original language. It is one attribute with 'was written in the language of' (rubric v2, check 2), which is in group C; the first author (S002) and the model both answered no."
+is married to,B,91,56,yes,0,0,,,
+is located in the continent of,B,71,41,yes,0,0,,,
+The headquarters of | is located in the city of,B,70,46,yes,1,0,P014+,,
+The capital of | is,B,67,38,yes,1,0,D037+,,
+The chief executive officer of | is,B,43,23,yes,0,0,,,
+The chairperson of | is,B,39,24,yes,0,0,,,
+The name of the current head of the | government is,B,36,22,yes,0,0,,,
+The director of | is,B,26,13,yes,0,0,,,
+The name of the current head of state in | is,B,26,13,yes,0,0,,,
+The head coach of | is,B,18,13,yes,0,0,,,
+unparsed,B,5,3,yes,6,0,D004+ D013+ D035+ P048+ P056+ S009+,,
+The Governor of | is,B,2,1,yes,0,0,,,
+is a citizen of,C,331,228,no,1,4,D006+ P006- P044- P045- S000-,,
+is associated with the sport of,C,224,135,no,0,12,D026- D029- D030- D038- P001- P002- P008- P032- P036- P037- P042- S007-,,
+is affiliated with the religion of,C,161,110,no,0,1,P046-,,
+The author of | is,C,150,99,no,0,0,,,
+plays the position of,C,136,96,no,0,0,,,
+was founded by,C,116,73,no,0,0,,,
+was performed by,C,94,63,no,0,1,P028-,,
+was created by,C,93,59,no,0,1,P015-,,
+The univeristy where | was educated is,C,74,46,no,0,0,,,
+was developed by,C,74,49,no,0,1,S001-,,
+The type of music that | plays is,C,52,34,no,0,3,D005- P035- P039-,,
+speaks the language of,C,48,32,no,0,10,P007- P011- P013- P024- P030- P031- P033- P041- S004- S008-,,
+The official language of | is,C,47,26,no,0,0,,,
+is famous for,C,47,35,no,0,4,P003- P022- P038- S005-,,
+is employed by,C,43,30,no,0,1,P054-,,
+The company that produced | is,C,35,22,no,0,0,,,
+was written in the language of,C,34,24,no,0,0,,,
+works in the field of,C,32,18,no,0,4,D032- P016- S006- S010-,,
+'s child is,C,30,18,no,0,1,P034-,,
+worked in the city of,C,30,21,no,0,2,D024- P047-,,
+The name of the current head of the | government is / unparsed,P,5,3,yes,4,0,D017+ D036+ D039+ P053+,yes,"Follows 'The name of the current head of the | government is' (group B, D2)."
+The original language of | is / was written in the language of,P,4,4,"mixed (1 yes, 3 no)",4,1,D002+ D003+ D007+ D014+ P059-,no,"Follows the two relations it joins, which are both no. Replaces the first author's answers on D002, D003, D007 and D014, given under rubric v1."
