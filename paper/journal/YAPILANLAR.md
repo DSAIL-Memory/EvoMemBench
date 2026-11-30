@@ -290,6 +290,256 @@ Buraya yalnızca bitmiş ve kontrol edilmiş iş yazılır; planlanan ve süren 
 - **Model etiketleyici yeniden koşulmadı.** Fable 5.2 54.569 çiftin 54.529'unu etiketledi;
   kalan 40'ı yönergesinin örnekleri. Yönergesi `update_conflict` için ölçüt v2 ile aynı okumayı
   içeriyor; `strict_conflict` artık kuralla türetiliyor.
-- **Açık:** ortak yazarın ölçüt ve karar tablosu onayı; κ eşiği ve yazar olmayan üçüncü
-  etiketleyici (öneri, henüz karar yok); `strict_conflict` sayfasının ilk 12 satırının sahibi;
-  bugünkü 8+ yerel commit'in push'u.
+- **5. aşama için ikinci bir sayfa çekildi.** `stage0_results/conflict_pairs/validation_round2/`,
+  tohum 2026112402, 150 cümle çifti (50 core, 50 benzer negatif, 25 update-only, 25 karantina),
+  ilk sayfayla ortak çift yok, 4. aşamanın 40 çifti yok. Araçta bunun için `--exclude-key`,
+  `--no-disputed`, `--quota` eklendi (1 test; ilk sayfa aynı baytlarla yeniden üretiliyor). Bu
+  sayfa, sayfanın kendi süre kaydıyla doldurulacak doğrulama turu içindir.
+- **Yeni test setinin üreticisi yazıldı (iki alt ajan), gerçek kayıt üretilmedi.**
+  `hnav/labeling/genset/`: 30 ilişkilik kayıt, 23 değer listesi, kurgusal ad üretimi, depo planı,
+  yeniden yazım katmanı (istemler, filtre, yedek kalıplar, üç arka uç), montaj ve hash kaydı.
+  Dört test dosyasında 212 test. Tasarım: `paper/PROTOCOL_TESTSET_DESIGN.md` (birinci yazarın
+  kararları ve öneriler ayrı işaretli). Kayıtlı tohumlar `--registered-commit` olmadan
+  çalışmıyor. Açık: değer listelerinin yazar tarafından denetimi, yeniden yazan model, dokuz
+  parça sınırının benchmark parçalayıcısıyla denetimi (bu makinede kurulu değil).
+- **Barındırılan model koşucusu yazıldı (alt ajan), model çağrılmadı.**
+  `hnav/stage1/hosted_reference.py` (`export`, `run`, `smoke-check`, `score`), 27 test. Dışa
+  aktarım, üç depo ve iki kol için 600 istemin 600'ünü kayıtlı Qwen3-4B koşusunun `prompt_sha`
+  ve uzunluğuyla bire bir üretti (benchmark parçalayıcısı ile; yedek parçalayıcı kullanılmadı);
+  kayıtlı Qwen yanıtları puanlayıcıdan geçirildiğinde 600'de 600 kayıtlı sonuç çıktı. İstem
+  boyutu: 6K'da yaklaşık 27 bin, 32K'da 137 bin, 64K'da 155–170 bin karakter. Koşu depo dışında
+  boş bir klasörden, düz bir terminalden yapılır; ajan oturumundan ve `--allow-model-calls`
+  olmadan çalışmaz. Puan iki biçimde hesaplanır (yanıtın tamamı; ilk satırın ilk on sözcüğü);
+  hangisinin esas alınacağı açık. Gerçek çağrı yapılmadan doğrulanamayanlar: bayrakların
+  yalıtımı, 170 bin karakterlik istemin kabulü, düşünme düzeyinin çıktı tokenlerine yansıması.
+- **NLI ölçümü makaledeki doğrulayıcıyla tek komuta indirildi (alt ajan), koşulmadı.**
+  `hnav/labeling/nli_measurement.py`, 21 test; çıktı `stage0_results/conflict_pairs/
+  nli_measurement/` (GPU makinesi için komutlar README'de). 2.135 cümle çiftlik seçim ön
+  ölçümle aynı; güncelleme çatışmaları karar tablosunun gruplarına ve kuralla türetilen
+  `strict_conflict`'e göre ayrılıyor (A 174, B 293, C 1.218, P 7 cümle çifti). Yöntemin kendi
+  kod yolu ve 0,90 eşiği, iki yönlü; çift başına skorlar commit edilmiyor. Tablolarda eski insan
+  etiketleri "yazarların önceki etiketleri" olarak anılıyor (pilot: ortak yazar; ayrışma
+  incelemesi: birinci yazar).
+- **İlk doğrulama sayfası iki yazar tarafından ayrı ayrı etiketlendi ve puanlandı.** Her
+  etiketleyici yanıtlarına tek başına karar verdi; biri diğerinin yanıtlarını görmedi (yazarların
+  24 ve 25 Kasım beyanı). Yanıtlar sayfa dosyasına bir yazılım aracıyla girildi; araç hiçbir
+  yanıtı seçmedi. Dosyalar: `validation/validation_sheet.filled.A.answers_only.csv`,
+  `validation_sheet.filled.B.answers_only.csv`, `VALIDATION_SUMMARY_SHEET1.md`. Sonuç: `update_conflict` için uyum 150'de 149, κ 0,987;
+  `strict_conflict` için 150'de 149, κ 0,964; tek ayrışma V012. Modelin `update_conflict`
+  etiketiyle birinci yazar 150'de 150, ortak yazar 150'de 149. Tartışmalı 40 çiftin 40'ında
+  ikisi de modelden yana. Bütün kaynakların uyuştuğu 110 çiftte iki etiketleyicinin birlikte çeliştiği
+  çift yok (Wilson yüzde 95 üst sınırı 0,034). "Emin değilim" yanıtı yok. Protokoldeki eşikler
+  (κ en az 0,80; model için κ en az 0,80 ve uyum en az 0,90) geçildi.
+  Dosyalarda bu yüzden yalnız yanıtlar var; sayfanın süre sütunları okuma süresi kaydı
+  değildir ve yayımlanan dosyalarda yer almaz. Bu sayfanın okuma süresi kaydı yok.
+- **Gün sonu durumu (24 Kasım).** Bu bilgisayarda yerel commit'ler var, hiçbiri gönderilmedi.
+  Uzun koşu başlatılmadı; hiçbir model çağrılmadı; yeni test setinden tek kayıt üretilmedi.
+  Açık kalanlar ve sıradaki koşular `WEEKLY_PLAN.md` Bölüm 0'da; yeni oturumun nasıl devam
+  edeceği `DEVIR_NOTU.md` Bölüm 9'da.
+
+## 2026-11-25
+
+- **Protokoldeki üç değer kararlaştırıldı (birinci yazar) ve protokol dosyalarına yazıldı.**
+  `[PARAPHRASER]`: Claude Sonnet 5.5, düşünme düzeyi (effort) high; depolar paralel yeniden
+  yazılabilir (depo başına bir süreç). `[HOSTED]`: Claude Opus 5.5, effort medium, tek model;
+  Sonnet 5.5 ve Haiku 5.5 önerisi geri çekildi. `[ENCODER]` (ikinci kodlayıcı): bge-m3.
+  Dosyalar: `paper/PROTOCOL_TESTSET_DESIGN.md` (`[PARAPHRASER]` maddesi),
+  `paper/PROTOCOL_GENERALISATION_ADDITIONS.md` (§4 ekleri), `WEEKLY_PLAN.md`. Yapılmayan: yeniden yazım arka ucunda (`hnav/labeling/genset/paraphrase.py`,
+  claude-cli) effort seçeneği henüz yok; ilk deneme çağrısından önce eklenecek. Aboneliğin
+  kullanım sınırlarının koşuya yetip yetmediği bilinmiyor; on soruluk denemeden okunacak.
+- **Test seti ve yöntem için yön kararı kayda geçti (birinci yazar).** Yöntem, denetimin
+  başarısız olacağını gösterdiği yerlerde kayıttan önce iyileştirilecek; eşik sabit bir sayıda
+  tutulmayacak, setin kendi kosinüs dağılımından belirlenecek; test setinde değeri kişi olan
+  ilişkilerin payı azaltılacak. GPU makinesindeki iş sonraki GPU oturumunda (GPU günü) başlıyor; tarihi belirli değil: birinci yazar 25 Kasım'da saat 01:00 dolayında "yarın" dedi. Dosya:
+  `WEEKLY_PLAN.md` Bölüm 0. Kararın nasıl uygulanacağı öneri hâlinde, yanıt bekliyor (aynı
+  bölüm).
+- **İlk doğrulama sayfasının nasıl doldurulduğuna dair kayıt yeniden yazıldı.** Geçerli metin
+  `paper/PROTOCOL_ANNOTATION.md` §6 madde 12. Dosyalar: `paper/PROTOCOL_ANNOTATION.md`,
+  `stage0_results/conflict_pairs/validation/README.md`, `WEEKLY_PLAN.md`, bu kayıttaki 24 Kasım
+  girişi.
+- **Kayıt düzeyindeki sayfa ve üç tutarsızlık için çözüm önerileri protokol eklerine
+  yazıldı.** `paper/PROTOCOL_GENERALISATION_ADDITIONS.md`, "Proposed resolutions of
+  25 November". Sayfa için: sorgu, dizin, yerleşim, sıra, hangi soruların
+  sayılacağı. Protokol dosyaları arasındaki üç tutarsızlık için: hücre başına koşu sayısı;
+  "yerel 9B model" = kampanyadaki Qwen3.5-9B, yalnız özgün depolarda; eklenen iki baseline P3
+  havuzuna girer. Hepsi öneri; birinci yazarın onayını bekliyor.
+- **Test seti tasarımı, yöntemin koduna ve depodaki kampanya sonuçlarına karşı iki kez
+  denetlendi (yalnız okuma).** Model koşulmadı, kayıt üretilmedi. Bulgular:
+  `paper/PROTOCOL_GENERALISATION_ADDITIONS.md`, "Findings of the design audit of 25 November". Başlıcaları:
+  - H1 risk altında: benchmark'ta eskiyen değer neredeyse her zaman gerçek dünyadaki değer;
+    kurgusal özneler bu çekimi kaldırıyor ve depodaki hiçbir sayı, bu çekim olmadan yerel
+    doğruluğun yüzde 50'nin altında kaldığını göstermiyor.
+  - Aynı özelliği farklı sözlerle söyleyen çiftler depodaki veride ham kosinüs 0,83–0,93
+    aralığında: 0,94 çalışma noktasının altında, çoğu 0,90 ızgara tabanının da altında.
+  - Değeri kişi olan ilişkilerde kosinüs tek kalıpta bile düşük. Kosinüsü en az 0,94 olan
+    çatışma çiftlerinin payı: "founded by" yüzde 19, "married to" yüzde 34, "author" yüzde 45.
+    Benchmark'ın çatışma çiftlerinin yüzde 31'i kişi değerli (2.388'de 747); tasarımda 20
+    ilişkinin 10'u kişi değerli.
+  - Benzer kayıtlar NLI denetiminden geçip grupları birleştiriyor: 64K koşusundaki 8 zararlı
+    silmenin 8'i böyle.
+  - Protokolde üç boşluk: yeniden yazılmış metinde C3'ün uyduracağı etiket yok; P2'nin sayım
+    birimi yok; hiçbir ızgara noktası sıfır zarara ulaşmazsa ne yapılacağı yazılı değil.
+  - Güç: P1, 300 soruyla iyi güçte (5–8 puan saptanabilir); dilimler yalnız betimleyici; P3
+    zayıf güçte.
+- **Plan, kayıt ve devir notu 25 Kasım, saat 01:00 dolayındaki duruma getirildi.** `WEEKLY_PLAN.md` (Bölüm 0 ve 8
+  yeniden yazıldı; 1., 3., 4. ve 7. bölümlerde 25 Kasım'a göre düzeltme ve tarihli durum
+  notları), bu dosya, `DEVIR_NOTU.md`
+  Bölüm 10.
+- **Durum (25 Kasım, saat 01:00 dolayı).** Commit'ler yerel, hiçbiri gönderilmedi. Hiçbir model
+  çağrılmadı, uzun koşu başlatılmadı, yeni test setinden tek kayıt üretilmedi; protokol
+  kaydedilmedi. Yanıt bekleyen öneriler ve sıradaki koşular `WEEKLY_PLAN.md` Bölüm 0'da; yeni
+  oturumun nasıl devam edeceği `DEVIR_NOTU.md` Bölüm 10'da.
+
+## 2026-11-25, gecenin devamı (24–25 Kasım gecesi, 25 Kasım'ın ilk saatleri)
+
+Bu gecenin bütün sayıları sh_6k ve sh_32k kalibrasyon depolarında, kalıp cümlelerde, ham
+kosinüsle ve doğrulama adımı gereken yerde en kötü durum vekiliyle ("aynı ilişkideki her çift
+doğrulamadan geçer") elde edildi. Yön gösterirler; gerçek eleğin (beyazlatılmış kosinüs, yuva
+sondası, NLI) sonucu değildirler. Gerçek elek GPU makinesinde ölçülecek. Yeniden yazılmış
+metinde hiçbir şey ölçülmedi. Hiçbir cevaplayıcı, yeniden yazan, gömme ya da NLI modeli
+çağrılmadı; kayıtlı bir depodan tek kayıt üretilmedi; sh_64k hiçbir seçim için kullanılmadı.
+Yöntemin varsayılan davranışı değişmedi: her yeni davranış, varsayılanı depodaki çıktıları
+aynen üreten bir seçenek; depodaki artefakt aynı parmak iziyle (`335b4540…`) yükleniyor.
+
+- **Geliştirme aşaması kararı (birinci yazar, 25 Kasım'ın ilk saatleri).** Kayıttan önce geliştirme
+  aşamasına geçilir; gece paralel ajanlarla çalışılır; GPU işi sonraki GPU oturumunda (GPU günü). Hedef, yöntemin
+  yeni sette çalışması.
+- **Silme kuralları yazıldı ve kalibrasyon depolarında yeniden oynatıldı.**
+  `hnav/core/supersession.py` (`plan_deletions`; kurallar `component` (bugünkü),
+  `direct_edge`, `nearest_partner`, `nearest_margin`, `mutual_nearest`, `best_earlier`,
+  `one_to_one`, `nearest_component`), seçenek `ReadGate(deletion_rule=…)`, varsayılan
+  `component`; `hnav/stage1/detector_gap.py` kuralı çalışma noktasından okur. Yeniden oynatma:
+  `hnav/stage1/dev_rule_replay.py`; sonuçlar `stage0_results/dev_method/rule_replay/`. Silinen eskimiş kayıt / zararlı silme:
+
+  | Depo, ham kosinüs eşiği | `component` | `nearest_partner` | `mutual_nearest` | Tavan |
+  |---|---|---|---|---|
+  | sh_32k, 0,90 | 695 / 272 | 788 / 38 | 785 / 14 | 792 |
+  | sh_32k, 0,94 | 631 / 43 | 640 / 13 | 637 / 6 | 639 |
+  | sh_6k, 0,94 | 117 / 6 | 118 / 3 | 117 / 3 | 118 |
+
+  Hiçbir kural sıfır zarara ulaşmıyor. Kayıt başına karar veren kurallarda
+  (`nearest_partner`, `nearest_margin`, `mutual_nearest`) kalan her zararlı silme, anahtarının
+  tek kaydı olan ve sonraki bir benzer kayda bağlanan bir kayıt. `direct_edge` zararın çoğunu
+  bırakıyor (sh_32k, 0,90: 151).
+- **Depoya göreli benzerlik yazıldı ve ölçüldü.** `hnav/core/local_scaling.py` (CSLS, yerel
+  marj, satır z-skoru, karşılıklı sıra, eşik kuralları), `hnav/stage1/select_threshold_rule.py`
+  (0,80–0,96 ızgarası; sıfır zarar, sonra en yüksek geri çağırma; işaretli yedek),
+  `hnav/stage1/dev_scaling_analysis.py`; sonuçlar `stage0_results/dev_method/scaling/`. Ham kosinüs → CSLS:
+  - benzer kayıtlara karşı AUROC: 0,9856 → 0,9970 (sh_6k), 0,9905 → 0,9992 (sh_32k);
+  - sıfır yanlış kabulde geri çağırma: yüzde 7,5 → 70,6 (sh_6k), yüzde 0,7 → 20,1 (sh_32k);
+  - sh_32k'da kişi değerli çiftlerde geri çağırma (kayıt başına 0,5 çiftlik etiketsiz eşikte):
+    yüzde 78,4 → 98,2 ("was founded by" 72 → 100, "is married to" 75 → 100);
+  - neredeyse aynı özneleri olan ilişkilerde düşüş: "head of state" yüzde 100 → 80, "was
+    developed by" yüzde 100 → 87,5;
+  - bugünkü `component` kuralıyla gevşek eşiklerde zarar artıyor (0,88 noktasında 390'a karşı
+    906).
+- **İkisi birlikte ve kalan zarar ölçüldü.** `hnav/core/pair_isolation.py`,
+  `hnav/stage1/dev_combined_replay.py`; sonuçlar `stage0_results/dev_method/combined/`. İki depo birlikte (995 eskimiş kayıt), silinen eskimiş / zararlı:
+  - 0,90 noktası: CSLS + `component` 885 / 396; CSLS + `mutual_nearest` 986 / 73; ham +
+    `mutual_nearest` 937 / 21;
+  - eşit geri çağırmada (yüzde 96,7) ölçekleme güvenlik katmıyor: 34'e karşı 35 zararlı;
+  - sıkı uçta geri çağırma katıyor: 0,94 noktasında 803 / 9'a karşı 754 / 9; kişi değerli 227
+    kaydın 145'i 0 zararlıyla, hamda 95'i 1 zararlıyla;
+  - hiçbir yalıtım koruması, geri çağırmanın yarısını kaybetmeden sıfır zarara ulaşmıyor
+    (zararsız en iyi ayar: 995'te 498); yüzde 90 ve üstü geri çağırmada en küçük zarar 13;
+  - ham 0,90 noktasında kalan 21 zararlı silmenin 20'sinde iki kayıt, adları birbirine
+    benzeyen iki özne için aynı değeri söylüyor;
+  - seçim kuralının yedeği 24 (benzerlik, kural) bileşiminin 24'ünde devreye giriyor.
+- **Sözler değiştiğinde kimlik için adaylar yazıldı; yalnız benzetimde denendi.**
+  `hnav/geometry_filter/identity_candidates.py` (kalıp yönünün çıkarılması, değer tümleyeni
+  kosinüsü, yerel merkezleme, enerji sondası, `measure_store`),
+  `hnav/geometry_filter/synthetic_bed.py`; sonuçlar `stage0_results/dev_method/synthetic_bed/`. Bunlar benzetim sayılarıdır; gerçek gömmeler hakkında kanıt
+  değildir. Farklı kalıplı sürümlerde sıfır yanlış kabulde geri çağırma, görülmüş / görülmemiş
+  ilişkiler: bugünkü elek 0,03 / 0,12; kalıbı çıkarılmış kosinüs 0,52 / 0,47; yerel merkezleme
+  0,83 / 0,90; yerel merkezleme ve değer çıkarma 0,93 / 0,98; CSLS 0,05 / 0,03. Benzer kaydın
+  öznesi anahtarın öznesine yakın olduğunda ya da değer kısmı özne kısmından ağır bastığında
+  benzetimde bütün adaylar başarısız.
+- **Kalıp ayrıştırıcısı olmadan yeniden uydurma yazıldı; sayı ölçülmedi.**
+  `hnav/geometry_filter/construction_labels.py`, `hnav/geometry_filter/refit_from_labels.py`
+  (komut satırı), `geo_artifact.py`'nin davranışı koruyan bölünmesi.
+  "Mevcut yordam"ın dokuz yorumu (I1–I9) modülün belge dizgisinde, protokolün yazması için
+  listeli. Yalnız oyuncak depolarda denendi.
+- **İlişki tablosu ve değer havuzları güncellendi.** Kişi değerli ilişkiler 20'de 6. Görülmüş:
+  "author", "founded by", "married to" benchmark sıklığıyla kaldı; "CEO" ve "head coach"
+  yerine "plays the position of" ve "was developed by". Görülmemiş: ikisi tohumlu çekilişle
+  çıkarıldı, yerine "The highest mountain of" ve "The official flower of". Puanlayıcının
+  normalleştirmesinden sonra alt dizgi kuralı testle zorlanıyor. Dosyalar:
+  `hnav/labeling/genset/data/`, `stage0_results/dev_method/relations/`,
+  `paper/PROTOCOL_TESTSET_DESIGN.md` §1. Ölçülen: 2.388 core çiftin 747'si
+  kişi değerli (yüzde 31,3); 2.670 güncelleme çatışmasının 1.892'si çok değerli ilişkide
+  (yüzde 70,9). Yapılmayan: hiçbir havuz girdisi bir kaynağa karşı denetlenmedi.
+- **Üreticiye geliştirme bölmesi eklendi; `dev1` ve `dev2` planları çıkarıldı.**
+  `hnav/labeling/genset/`, `stage0_results/genset_dev/` (`README.md`,
+  `chunk_budget.json`, `dev1/`, `dev2/`). Geliştirme bölmesi `dev1`–`dev9`,
+  tohumlar 2026112501–2026112509, küçük ve tam boy; özneler ayrılmış bir ad bölümünden;
+  yalnız kalibrasyon ilişkileri ve havuzların kalibrasyon yarıları. Benzer kayıtların yarısı
+  anahtarının kalıbını alıyor; kalıp koşulu kişi değerli ve çok değerli ilişkilerin içinde
+  dengeli; kalıp ikizleri; yeniden yazan istemci için `--effort`; sözcük sınırı 30 → 22;
+  değerler puanlayıcının normalleştirmesinden sonra karşılaştırılıyor. Planlar: `dev1` 326
+  kayıt, 100 soru, 60 ikiz çifti; `dev2` 1.250 kayıt, 400 soru, 200 ikiz çifti. Yalnız plan
+  var; hiçbir kayıt yeniden yazılmadı. Benchmark parçalayıcısıyla ölçülen: 1.250 kayıtlık depo
+  kayıt başına 23 sözcüğe kadar dokuz parçaya sığıyor (30 sözcükte on iki parça); parçalayıcı
+  her parça sınırında bir kaydın sıra numarasını cümlesinden ayırıyor (5 sınırın 5'inde),
+  dolayısıyla dokuz parçalı bir depoda yaklaşık 8 kayıt sayfaya numarasız ulaşır (bu son sayı
+  çıkarım).
+- **Üretilen bir depoyu benchmark hattından geçiren yol yazıldı; gerçek koşu yok.**
+  `hnav/labeling/genset/export_benchmark_item.py`, `hnav/stage1/store_labels.py`,
+  `pipelines/_shared/custom_store.py`, `pipelines/dev_store/run.py` ve `analyse.py`,
+  `pipelines/DEV_STORE_RUNBOOK.md`. Depodaki çağrı başına
+  sürelerden tahmin (ölçüm değil): 800 çağrı Qwen3-4B'de yaklaşık 85, Phi-4-mini'de yaklaşık
+  44 dakika.
+- **Katı puan yazıldı ve kampanya yeniden puanlandı.** `hnav/stage1/strict_score.py`,
+  `hosted_reference.py score` içine eklendi; `stage0_results/strict_score/`. 50 koşu (3 VOID klasörü listelendi, puanlanmadı): standart puan her hücrede
+  aynen yeniden üretildi; katı puan 11 yanıtı reddediyor (10'u iç içe değerli tek bir soruda
+  "rugby union", 1'i iki değeri birden söylüyor); 150 karşılaştırmanın hiçbirinde işaret ya da
+  anlamlılık değişmiyor. Yeniden puanlanan sh_64k yanıtları raporlamadır, seçim değil.
+- **Makale taslağında bir düzeltme.** `paper/hnav_geo_draft.tex` satır 128: sh_6k yerel
+  doğrulukları yanlış modellerin karşısına yazılmıştı; tablo doğruydu.
+  Bildirildi, değiştirilmedi: benzersiz katmanda "en çok bir soru" (satır 61, 319, 399) yalnız
+  net farkta geçerli, uyumsuz çiftler 3/3'e çıkıyor; `MULTIMODEL_SUMMARY.md` her `hnav_geo`
+  sh_64k hücresini VOID gösteriyor (8 zararlı silme), taslak 8'i yalnız Sınırlılıklar'da anıyor.
+- **Hata kurgusal öznelerde görülmezse ne yapılacağı çalışıldı (yalnız okuma) ve öneri olarak
+  yazıldı.** `paper/PROTOCOL_GENERALISATION_ADDITIONS.md`, "If the error does not appear on
+  fictitious subjects". Öneriler: H1 yüzde 50 çıtası yerine oracle'a göre
+  açıklık olarak yazılır; yalnız sh_262k'da geçen anahtarlardan, üç koşullu (eski değer gerçek,
+  yeni değer gerçek, kurgusal) ek bir gerçek özne katmanı; ilk geliştirme ölçümü için karar
+  kuralı. Tablolanan kanıt (kalibrasyon depoları): yeni olgu sona taşındığında Qwen3-4B 74
+  yanıtın 54'ünde ve 65 yanıtın 32'sinde yine eski değeri veriyor. Çıkarım (ölçüm değil):
+  kurgusal öznelerde yerel doğruluğun en az bir modelde yüzde 50'nin üstüne çıkması, çıkmamasından
+  daha olası.
+- **Protokol dosyaları güncellendi (hepsi öneri).** `PROTOCOL_GENERALISATION_ADDITIONS.md`:
+  denetim bulguları, kişi değerli ilişkiler, katı puan, yukarıdaki çalışma.
+  `PROTOCOL_TESTSET_DESIGN.md`: ilişki tabloları ve §9 (üreticinin değiştirdikleri).
+- **GPU günü için ölçüm betiği ve günün sırası yazıldı; sayı ölçülmedi.**
+  `hnav/stage1/dev_measure.py`: tek komut; gömer, kurulum etiketlerinden çift sınıfına göre
+  skor dağılımları, NLI geçme oranları, her benzerlik ve kural için silme yeniden oynatması,
+  depodaki eleğin sh_6k ve sh_32k'daki koşusu, tut-ya-da-bırak tablosu; sh_64k'yı, sh_262k'yı
+  ve kayıtlı depoları reddeder; deneme çıktıları veri diye okunamaz. Günün sırası:
+  `pipelines/DEV_DAY_RUNBOOK.md`. Deneme yolu baştan sona
+  yaklaşık 11 saniyede çalıştı. Yapılmayan: kimlik adayları yalnız skor olarak giriyor,
+  yeniden oynatma ekseni değil; depoya göreli benzerlikle yeniden uydurma için komut yok;
+  `pipelines/dev_store/run.py` için silme planı dosyası yok; günün 8. adımındaki sayfa
+  düzeyinde `detector_gap.py` komutu yazıldı, hiç koşulmadı.
+- **Bütün test takımı, parçalayıcının paketleriyle koşuldu.**
+  `heavy pytest -- uv run --no-project --with pytest --with numpy --with scikit-learn --with nltk --with tiktoken python -m pytest -p no:cacheprovider hnav/tests/ -q`:
+  ölçüm betiğinin kendi testleri (25 test) eklenmeden önce 1.356 geçti, 3 atlandı.
+- **Plan, kayıt ve devir notu 25 Kasım, saat 02:30 dolayındaki duruma (gece oturumunun sonu) getirildi.** `WEEKLY_PLAN.md` (Bölüm 0 ve 8
+  yeniden yazıldı; 3., 4. ve 7. bölümlerde tarihli durum notları), bu dosya, `DEVIR_NOTU.md`
+  Bölüm 11, `CLAUDE.md` (yeni yerlere işaretler).
+- **Gece sonu durumu.** Commit'ler yerel, hiçbiri gönderilmedi. Protokol kaydedilmedi; kayıt
+  tarihi belirlenmedi, geliştirme aşamasını izleyecek. GPU gününün sırası, bir adayın hangi
+  ölçütle tutulacağı ve birinci yazarı bekleyenler `WEEKLY_PLAN.md` Bölüm 0'da; yeni oturumun
+  nasıl devam edeceği `DEVIR_NOTU.md` Bölüm 11'de.
+
+## 2026-11-30
+
+- **24 Kasım öğleden sonrasından 25 Kasım'ın ilk saatlerine kadarki işler depoya gönderildi.**
+  24 Kasım 15:51'e kadarki commit'ler olduğu gibi; sonrası, son durumdan alana göre ayrılmış
+  birkaç commit olarak (commit tarihi 30 Kasım; işlerin tarihleri bu dosyadaki kayıtlardadır).
+  Ara commit'lerin kimlikleri yayımlanmadığı için bu dosyanın 25 Kasım bölümlerinden
+  çıkarıldı. İlk doğrulama sayfasının dosyaları yalnız yanıtları taşıyacak biçimde düzenlendi
+  (`validation_sheet.filled.A.answers_only.csv`, `…B.answers_only.csv`); özet aynı komutla
+  yeniden üretildi, sayılar aynı (`update_conflict` κ 0,987, `strict_conflict` κ 0,964).
+  Gönderimden önce bütün test takımı koşuldu.
+- **Devir notuna Bölüm 12 eklendi:** oturumun özeti, depoyla gelmeyenler, başka bilgisayarda
+  nasıl devam edileceği.

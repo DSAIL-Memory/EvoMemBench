@@ -11,72 +11,209 @@ repository, **GPU** = a run on the GPU machine.
 Trust labels are those of the readiness report: **[J]** journal rule, **[S n/8]** seen in n of 8
 sampled papers, **[I]** inference.
 
-## 0. Where the work stands (24 November, afternoon) and what is missing
+## 0. Where the work stands (25 November, about 02:30, end of the night session) and what comes next
 
-Updated on 24 November on the second computer; the sections below this one are still the text
-of 23 November, and where they disagree with this section, this section holds. The day's log is
-in `YAPILANLAR.md`.
+Written at the end of the night of 24–25 November 2026 on the second computer. The sections below
+this one are still the text of 23 November, with dated status notes where 25 November (about 01:00, and
+about 02:30 at the end of the night session) changed them; where they disagree with this section, this section holds. The log is in
+`YAPILANLAR.md` (sections of 24 November, 25 November and the night); how to resume is in
+`DEVIR_NOTU.md`, Section 11.
 
-**Decided on 24 November by the first author; the co-author still has to confirm**
+Three kinds of statement are kept apart in this section: **decided** (by the first author),
+**proposed** (by the Claude session, awaiting the first author's answer) and **open**.
 
-- **The `strict_conflict` rule.** The decision table is filled: relations that hold one value
-  by definition or in the ordinary case are strict conflicts, relations with several normal
-  values are not, and a sentence that could not be true on its own makes no strict conflict
-  (D4 = no, replacing the decision of 23 November). Applied by code: 746 of 2,637 pair ids,
-  28.3 per cent; no model pass.
-- **Rubric v2** is fixed, with a third answer "unsure" for two named cases; the text the
-  annotators see is in `paper/RUBRIC_V2_ANNOTATOR_EN.txt` and `..._TR.txt`.
-- **The stage 5 main sheet is built** (150 sentence pairs,
-  `stage0_results/conflict_pairs/validation/validation_label.html`); the 50 test-set pairs get
-  their own sheet later. It was drawn before registration, at the first author's request.
-- **Corrected:** the seed sheet was filled by the co-author, the disagreement review by the
-  first author (`PROTOCOL_ANNOTATION.md` v0.2, §6.7).
+**Decided by the first author in the early hours of 25 November**
 
-**Waiting for the authors, in the order to take them up**
+- The development stage before registration goes ahead (it was a proposal in this section
+  until then). GPU work is on the GPU day (the next GPU session). Its date is not fixed: the first author said "tomorrow" at about 01:00 on 25 November.
+- The aim is that the method works on the new set. That is an aim: nothing has been measured
+  on reworded text.
+- Still standing from earlier on 25 November: `[PARAPHRASER]` Claude Sonnet 5.5 at effort
+  high, `[HOSTED]` Claude Opus 5.5 at effort medium, `[ENCODER]` bge-m3; the threshold is to
+  come from the set's own cosine distribution; the share of person-valued relations is reduced.
 
-1. **Label the main sheet,** each alone, in separate browsers; keep the filled files out of the
-   repository until both are done.
-2. **The co-author confirms rubric v2 and signs the decision table.** Two proposals are not yet
-   agreed: a kappa threshold for the paper's wording, and a third annotator who is not an
-   author.
-3. **Approve and register the two protocols on 26 November,** before any test record is
-   generated.
-   - `paper/PROTOCOL_ANNOTATION.md` (draft v0.2): read and approve.
-   - `paper/PROTOCOL_GENERALISATION.md` (draft v0.1) with the additions written out in
-     `paper/PROTOCOL_GENERALISATION_ADDITIONS.md`: merge them and fix five values: `[MODEL]`,
-     `[ENCODER]`, `[HARDWARE]`, `[HOSTED]`, `[MARGIN]`. A suggestion stands beside each.
-4. **Choose the hosted reference model** (`[HOSTED]` above): Sonnet 5.5 with Haiku 5.5 as a
-   second point (proposed), or Haiku 5.5 alone. Check that the subscription's terms allow an
-   automated run of about 1,800 calls per model.
-5. **Send the email to the editorial office.**
-6. **Main-text budget tags, the method's name, the push decision.**
+**How to read the night's numbers**
 
-**Ready, waiting only for the steps above**
+Every number of the night is on the calibration stores sh_6k and sh_32k, on template
+sentences, with raw cosine, and where a verification step is needed with the stand-in "every
+same-relation pair passes" (the worst case measured for the NLI check). They show direction.
+They are not results of the real screen (whitened cosine, probe, NLI), which is measured on
+the GPU machine, and they say nothing about reworded pairs. The numbers of the identity
+candidates come from a simulation and are no evidence about real embeddings. The numbers
+themselves are in `YAPILANLAR.md` and in the summary files named below, not here.
 
-- **The generalisation protocol is far from ready to register.** A read-through on 24 November
-  found that it does not yet fix: the ten seen and ten unseen relations of the test set, how
-  fictitious entities are made, the paraphrase model and its filter, what the 200–500 records
-  beyond the defined 1,000 are, the layout of the calibration split, the record-level page
-  (query text, layout, order), and how the hosted model's missing 10-token cap is handled.
-  `[HARDWARE]` has no suggestion and `[ENCODER]` names two candidates. These come before the
-  five bracketed values.
-- **The test-set sheet of stage 5** is built with `audit_validation.py build-test-set` once the
-  test set exists.
+No answering, rewording, embedding or NLI model was called in the night. No record of a
+registered store exists. sh_64k was not used for any choice. The method's default behaviour
+is unchanged: every new behaviour is an option whose default reproduces the committed outputs.
 
-**Not started: everything of Weeks 1–7.** No test set, no calibration split, no hosted-model
-runner, no baselines, no comparator, no cost measurement.
+**What exists now, by area**
 
-**Done and usable as it is**
+- **Labels** (the four items below are unchanged from the text of 25 November).
+  - **`strict_conflict` is decided and applied** by rule (first author; the co-author's
+    confirmation is pending): 746 of 2,637 pair ids (28.3 per cent), 441 of 1,692 sentence
+    pairs. Files: `strict_review/decision_table.csv`, `strict_by_rule_labels.csv`,
+    `STRICT_BY_RULE_SUMMARY.md`.
+  - **Rubric v2 is fixed** (first author; the co-author to confirm), with a third answer
+    "unsure". The annotators' text: `paper/RUBRIC_V2_ANNOTATOR_EN.txt`, `..._TR.txt`.
+  - **First validation sheet scored** (150 sentence pairs, labelled by the two authors
+    separately): `update_conflict` kappa 0.987 (149 of 150), `strict_conflict` kappa 0.964;
+    the model's `update_conflict` agrees on 150 and on 149; no pair of the 110 on which all
+    sources agree is contradicted by both (upper limit 3.4 per cent). The thresholds fixed in
+    the protocol are met. Files: `stage0_results/conflict_pairs/validation/`. A second sheet of
+    150 fresh pairs is drawn and unused (`validation_round2/`).
+  - **The record of how the first validation sheet was filled was reworded**
+    (`PROTOCOL_ANNOTATION.md` §6 item 12, which is the text to cite;
+    `stage0_results/conflict_pairs/validation/README.md`). The earlier open item, a statement by
+    the authors about that sheet, no longer exists.
+- **Protocol text.** `PROTOCOL_GENERALISATION_ADDITIONS.md` now holds, all as proposals: the
+  resolutions of 25 November (record-level page, three inconsistencies), the findings of the
+  design audit, the person-valued share, the strict score, and the contingency "If the error
+  does not appear on fictitious subjects". `PROTOCOL_TESTSET_DESIGN.md` has the new relation
+  tables (§1) and §9, what the generator changed. Nothing is registered.
+- **Method candidates** (code with tests; development measurements under
+  `stage0_results/dev_method/`):
+  - deletion rules, `hnav/core/supersession.py`, option `ReadGate(deletion_rule=…)`, default
+    `component` (today's rule); replay in `rule_replay/`. Under the stand-in, the per-record
+    rules (`nearest_partner`, `mutual_nearest`) leave far fewer harmful deletions than
+    `component` without losing superseded records; no rule reaches zero; `direct_edge` (the
+    "edge-level grouping fix" of the earlier plan) leaves most of the harm;
+  - store-relative similarity, `hnav/core/local_scaling.py`, threshold selection on a wide
+    grid with a flagged fallback, `hnav/stage1/select_threshold_rule.py`; analysis in
+    `scaling/`. Under the stand-in it raises recall, most on person-valued relations, lowers
+    it on relations with near-duplicate subjects, and with the `component` rule it makes harm
+    worse at loose thresholds;
+  - the two together and the residual, `hnav/core/pair_isolation.py`; `combined/`. Under the
+    stand-in, scaling with a per-record rule adds recall at the strict end and no safety at
+    equal recall; no isolation guard reaches zero harm without losing about half the recall;
+    the residual is a single-record key deleted by a same-value look-alike whose subject is a
+    near-synonym; the selection rule's fallback fires for every combination;
+  - identity when the wording changes, `hnav/geometry_filter/identity_candidates.py`;
+    simulation only (`synthetic_bed/`);
+  - refit without the template parser, `hnav/geometry_filter/construction_labels.py` and
+    `refit_from_labels.py`; nine interpretations of "the existing procedure" (I1–I9) are
+    listed in the module docstring for the protocol to state; no number measured.
+- **Test-set generator** (`hnav/labeling/genset/`). Relation table with 6 of 20
+  person-valued relations; development split `dev1`–`dev9` (seeds 2026112501–2026112509,
+  reserved name partition, calibration relations and pool halves only); half of the
+  look-alikes share their key's frame; frame twins; `--effort` for the rewording client (the
+  option that was missing on 25 November); word limit 22, from the measured chunk budget.
+  Plans of `dev1` (326 records, 100 questions) and `dev2` (1,250 records, 400 questions) and
+  the rewording commands are in `stage0_results/genset_dev/`. Plans only: no record has been
+  reworded, and the client's isolation flags and `--effort` are untried with a real call.
+- **A generated store through the benchmark pipeline.**
+  `hnav/labeling/genset/export_benchmark_item.py`, `hnav/stage1/store_labels.py`,
+  `pipelines/_shared/custom_store.py`, `pipelines/dev_store/`; runbook
+  `pipelines/DEV_STORE_RUNBOOK.md`. Nothing real run. Run time is an estimate from committed
+  per-call times (800 calls: about 85 minutes on Qwen3-4B, about 44 on Phi-4-mini).
+- **Measurement for the GPU day.** `hnav/stage1/dev_measure.py`: one command for score
+  distributions by pair class from the construction labels, NLI pass rates, the deletion
+  replay for every similarity and rule, the committed screen on sh_6k and sh_32k, and the
+  keep-or-drop table. It refuses sh_64k, sh_262k and registered stores; smoke outputs cannot
+  be read as data. Only its smoke path has run.
+- **Strict score.** `hnav/stage1/strict_score.py`, also in `hosted_reference.py score`. The
+  committed campaign re-scored (`stage0_results/strict_score/`): the standard score is
+  reproduced in every cell, 11 answers are rejected, no comparison changes sign or
+  significance (0 of 150). Whether it enters the protocol is a proposal (below).
+- **Ready since 24 November, not run:** the hosted-model runner
+  (`hnav/stage1/hosted_reference.py`; no model called); the NLI measurement with the paper's
+  verifier (`hnav/labeling/nli_measurement.py`, commands in
+  `stage0_results/conflict_pairs/nli_measurement/README.md`).
+- **Manuscript.** `paper/hnav_geo_draft.tex` line 128 corrected (sh_6k native accuracies
+  stood against the wrong models; the table was right). Reported and not changed: "at most
+  one question" on the unique stratum (lines 61, 319, 399) holds only net, discordant pairs
+  reach 3/3; `MULTIMODEL_SUMMARY.md` marks every `hnav_geo` sh_64k cell VOID (8 harmful
+  deletions) while the draft mentions the 8 only under Limitations.
+- **Tests.** The whole suite with the chunker's packages gave 1,356 passed, 3 skipped before
+  the measurement script's 25 tests were added (command in `DEVIR_NOTU.md`, Section 11).
 
-- Human seed (60 pairs) by the co-author and review of all disagreements (40 sentence pairs)
-  by the first author (corrected 24 November; the plan of 23 November gave both to the first
-  author).
-- Model labels for all other pairs on six fields; `update_conflict` differs from the released
-  label on 57 pair ids, and the first author sided with the model on 56.
-- Tools: blind labelling pages, scorers, batch builder and ingest, decision table, validation
-  sample and page, all with tests.
-- Drafts: annotation protocol, rubric v2, additions to the generalisation protocol, this plan.
-  The log is in `YAPILANLAR.md`.
+**Order of work for the GPU day (GPU machine)**
+
+The day, in order, with commands and the check after each step, is
+`pipelines/DEV_DAY_RUNBOOK.md`; it is not repeated here. In short:
+
+1. Pull and test.
+2. Reword `dev1` (the trial) and then `dev2` and the frame twins with Sonnet 5.5 at effort
+   high: the first author, from a plain terminal outside any agent session (commands in
+   `stage0_results/genset_dev/README.md`).
+3. Assemble the stores; export.
+4. Native and oracle runs of Qwen3-4B and Phi-4-mini on a development store, and their
+   table. **This is the first measurement and it decides the design** (rule below).
+5. `dev_measure.py` with real vectors, on the calibration stores and the development stores.
+6. Refit of the screen on the development stores.
+7. The committed screen on the pages of sh_6k and sh_32k with `deletion_rule`
+   `mutual_nearest` and `nearest_partner` (this command is written and has never been run).
+8. Decide which candidates stay.
+
+Not in that runbook and not dependent on registration: the NLI measurement with the paper's
+verifier, and the hosted model's ten-question pilot on the original stores (plain terminal,
+never an agent session), which also shows whether the usage limits allow the run.
+
+No record of the registered test set is generated and no test question is answered in this
+stage.
+
+**The criterion by which a method candidate is kept**
+
+Three numbers, all on development data. A candidate stays only if it
+
+1. makes no harmful deletion on the development stores and on sh_6k and sh_32k;
+2. does not lower recall on sh_6k and sh_32k below today's method;
+3. raises recall on reworded development pairs.
+
+`dev_measure.py` applies this to every combination (`DEV_MEASURE_SUMMARY.md`). A point chosen
+there is chosen on the data it is reported on, so none of these numbers can be quoted as a
+result; the operating point of a kept candidate is selected again on the registered
+calibration split. sh_64k is not read for any of it.
+
+**The decision rule for the first measurement**
+
+Whether the error appears at all on fictitious subjects (H1) is read from the native and
+oracle runs of step 4. The rule was written before the number exists and is a proposal:
+`PROTOCOL_GENERALISATION_ADDITIONS.md`, section "If the error does not appear on fictitious
+subjects", point 4 (Wilson interval on conflicted questions for both local models; the
+outcomes are: design kept, H1 restated as oracle headroom, or the real-subject stratum
+carries the confirmatory accuracy test). The session's inference from committed results,
+which is not a measurement, is that native accuracy above 50 per cent in at least one model
+is more likely than not.
+
+**Waiting for the first author**
+
+1. **Label side.** The co-author's confirmation of rubric v2 and of the decision table, as a
+   dated message relayed by the first author. Offered and undecided: both authors fill the
+   second validation sheet on the page.
+2. **Scoring** (proposed): main score = the cut answer under the benchmark's scorer; the
+   strict score beside it for every model.
+3. **`[MARGIN]`** 5 points (proposed); **`[MODEL]`** for the generative comparator, Qwen3-4B
+   (proposed); **`[HARDWARE]`**, the name and card of the GPU machine.
+4. **The proposed resolutions** for the record-level page and the three protocol
+   inconsistencies (`PROTOCOL_GENERALISATION_ADDITIONS.md`).
+5. **Relations.** The seen relations are now 4 single-valued and 6 multi-valued; the
+   blood-type pool is down to four values (exchange the relation?); no pool entry has been
+   checked against a source.
+6. **Chunk boundaries.** Whether assembly should move questioned keys' records away from
+   chunk boundaries (the benchmark's chunker cuts a record's serial from its sentence there).
+7. **H1 as headroom and the real-subject stratum:** after the first measurement of
+   the GPU day.
+8. **Registration date:** not set. It follows the development stage. Registration by a public
+   commit also needs the push decided.
+9. **Email to the editorial office;** main-text budget tags; the method's name (9 December).
+
+**After registration** (unchanged in content; no dates): the test store and the four
+calibration stores (planner with `--registered-commit`, rewording with Sonnet 5.5, assembly);
+inspection of 50 records by the first author and the quality-control note; the test-set
+validation sheet (`audit_validation.py build-test-set`); embedding of the new stores; the
+hosted model's reported run on the new set.
+
+**Not built**
+
+- The identity candidates as an axis of the deletion replay (they enter `dev_measure.py` as
+  scores only).
+- A command for a refit with a store-relative similarity.
+- A deletion-plan file for `pipelines/dev_store/run.py` from a kept combination.
+- A rule axis in the selection grid of `detector_gap.py` (`--select`).
+- The seeded swap that would move questioned keys' records away from chunk boundaries.
+- The loader and guards for the proposed real-subject stratum.
+- The script that draws the test-set validation sheet's 25 version pairs and 25 look-alikes.
+- The record-level index code; the baselines and the generative comparator (Weeks 3–4).
 
 ## 1. What the paper claims
 
@@ -102,9 +239,8 @@ Rules that keep the claims honest:
   it at registration.*
 - **The hosted model is described as what it is:** a commercial model whose parameter count is
   not published, reached through Claude Code, run at a stated reasoning effort while the small
-  models run with thinking disabled. Haiku 5.5 is the smallest tier of its family and is not
-  called a large model; Sonnet 5.5, if used, is "a large hosted model", not "a frontier model".
-  These facts go in the text and the limitations.
+  models run with thinking disabled. The model is Claude Opus 5.5 at reasoning effort medium
+  (decided 25 November; Section 0). These facts go in the text and the limitations.
 - **"Checked by two humans and two models" is written out in full:** every pair labelled by two
   language models and a parser; every sentence pair on which they disagree and a stratified
   sample of those on which they agree labelled independently by two annotators, who are the
@@ -161,9 +297,41 @@ about languages other than English.
 Two tracks run beside the experiments, as before: writing (about one day a week from Week 2) and
 annotation (Weeks 1–3).
 
+*Status on 25 November:* the protocol is not registered on 26 November (Section 0). If the
+development stage proposed on 25 November is accepted, registration moves by about a week (an
+estimate, not a date), and with it Week 1's exit and Week 2's start. Whether the later weeks
+absorb that week or a gate moves (the framing decision of 9 December is the first one
+affected) has not been worked out and is for the authors to decide; the table above is left
+as written until the first author has answered.
+
+*Status on 25 November, about 02:30 (end of the night session):* the development stage was decided by the first author in
+the early hours of 25 November and now stands between the start of Week 1 and registration. Registration has
+no date; it follows the development stage (Section 0). What moves with registration, by an
+amount not yet known: Week 1's registration item and everything that needs a registered
+record (the test store and calibration stores, their inspection, the test-set validation
+sheet), and from Week 2 onwards every run on the new test set (native checks, transfer, the
+hosted model's run on the new set, baselines and the comparator on the new set). What does
+not move with it: the NLI measurement with the paper's verifier, the hosted model's
+ten-question pilot and its run on the original stores, the record-level index, the pair-level
+reader table, the second validation sheet, the email to the editorial office and the writing
+track. The dates and gates of the table are left as written; whether a gate moves (the
+framing decision of 9 December is the first one affected) is for the authors to decide once
+the development stage has an end.
+
 ## 4. Week by week
 
 ### Week 0 (23–25 November): what can be done before registration
+
+*Status on 25 November:* the list below is the text of 23 November. The `strict_conflict`
+items were closed on 24 November by the decision table, and rubric v2 is fixed (the
+co-author's confirmation is pending); `[PARAPHRASER]`, `[HOSTED]` and `[ENCODER]` are decided;
+registration is not on 26 November. What is still open is in Section 0 and Section 8.
+
+*Status on 25 November, about 02:30 (end of the night session):* the protocol is not "ready to register": the additions
+file gained proposals in the night (strict score, person-valued share, the contingency for
+H1) that the first author has not yet answered, and the development stage comes first. The
+effort option of the rewording backend, missing on 25 November, is built. The email to the
+editorial office, the budget tags and the method's name are still open.
 
 - [x] **E** Fill the `strict_conflict` reference sheet (received 23 November, 103 sentence pairs).
 - [ ] **E** Two answers the sheet cannot be used without (`YAPILANLAR.md`, 23 November):
@@ -226,6 +394,27 @@ Deliverables: protocol ready to register; rubric v2; `strict_conflict` labels; j
 
 ### Week 1 (26 November – 2 December): registration and data
 
+*Status on 24 November:* the main validation sheet is drawn and scored (first sheet); the
+generator, the hosted-model runner and the NLI measurement are written and tested but not run;
+everything that produces a new record waits for registration (Section 0).
+
+*Status on 25 November:* registration is not on the first day of this week. If the development
+stage is accepted, this week holds that stage (development stores, measurements on the GPU
+machine, candidate fixes on development data and the 6K and 32K stores) and the items below
+that need the registered test set follow it; if it is not accepted, the list below stands,
+with registration as soon as the open protocol items are closed. Items that need no
+registration either way: the NLI measurement, the hosted model's ten-question pilot, the
+record-level index. The first validation sheet is done; the co-author's labelling item below
+is superseded by it.
+
+*Status on 25 November, about 02:30 (end of the night session):* the development stage is decided and begins this week on
+the GPU machine (order of the day: `pipelines/DEV_DAY_RUNBOOK.md`; Section 0). Registration,
+the first item below, has no date. The items below that produce or use a registered record
+(build the test set, build the calibration split, provenance, inspection of 50 examples, the
+50 test-set pairs of the validation sample) wait for it. The NLI measurement, the hosted
+model's ten-question pilot and the record-level index do not. The runner for the hosted model
+is written (24 November); its ten-question test has not been run.
+
 - [ ] **E, Ş** Register the protocol on the first day, before any record is generated: OSF, or
       a public commit whose hash is posted somewhere dated.
 - [ ] **C, E** Build the test set: about 400 questions, 300 conflicted and 100 unique;
@@ -266,6 +455,18 @@ quality-control note; record-level index; validation sheets; NLI table; working 
 
 ### Week 2 (3–9 December): phenomenon checks, transfer, large-model reference
 
+*Status on 25 November:* the start of this week depends on the date of registration
+(Section 3). If the development stage is accepted, its native-accuracy measurement on
+development stores comes before registration; the native check on the registered test set
+below stays.
+
+*Status on 25 November, about 02:30 (end of the night session):* the native and oracle runs on a development store are the
+first measurement of the GPU day; the rule by which they decide the design is a proposal in
+`PROTOCOL_GENERALISATION_ADDITIONS.md` ("If the error does not appear on fictitious
+subjects"). Everything in this week that runs on the new test set moves with registration,
+which has no date; the hosted model's run on the three original stores does not depend on
+it. The framing decision of 9 December is not re-dated here.
+
 Days 1–2, native only
 - [ ] **GPU** Native page on the new test set with two answering models: conflicted and unique
       accuracy, and the share of wrong answers that contain a superseded value.
@@ -286,14 +487,14 @@ Days 3–6, transfer
 - [ ] **C, E** Run the hosted reference model on the three original stores and the new test
       set, with the unfiltered page and with the filtered page. The deletion plan does not
       depend on the answering model, so the filtered page is the one already built. About 1,400
-      calls per model: 600 on the original stores, 800 on the new set. Which model: proposed
-      on 23 November, **Claude Sonnet 5.5 as the large model and Claude Haiku 5.5 as a second,
-      cheaper reference**, Haiku being the counterpart of the small hosted models whose
-      published scores the manuscript cites; the author asked first for Haiku 5.5 and has not
-      yet confirmed the proposal. If usage limits bind, the second model runs on the three
-      original stores only.
+      calls: 600 on the original stores, 800 on the new set. Which model: **decided
+      25 November, Claude Opus 5.5 at reasoning effort medium, one model** (the proposal of
+      23 November, Sonnet 5.5 with Haiku 5.5, is withdrawn). Open: whether the usage limits
+      allow the run; read from the ten-question pilot.
 - [ ] **C** One run per cell; the 64K store is run three times, because the temperature cannot
-      be set through this route. Report mean and range there. About 1,800 calls per model in all.
+      be set through this route. Report mean and range there. About 1,800 calls in all.
+      Which score counts is proposed in Section 0 (cut score as main, a strict score beside
+      it) and not yet answered.
 - [ ] **C** Record for every call: model identifier, Claude Code version, flags, date, input and
       output tokens, latency. A subscription has no price per call, so cost per question is
       computed from the measured tokens and the public list price on the day of the run, and
@@ -331,9 +532,17 @@ harmful-deletion analysis; large-model reference table; a written framing decisi
       non-Qwen model on the 64K store and the new set; the two smaller stores for the reference
       model only.
 - [ ] **GPU** No-probe ablation for the other four answering models on the three original stores.
-- [ ] **C, GPU** Edge-level NLI grouping fix, labelled post hoc everywhere.
+- [ ] **C, GPU** Edge-level NLI grouping fix, labelled post hoc everywhere. *25 November:* if
+      the development stage is accepted, this fix is tried there, before registration, and is
+      then part of the frozen method and not a post hoc change; awaiting the first author's
+      answer. *25 November, about 02:30 (end of the night session):* the development stage is decided. Deletion rules were
+      built as options (`hnav/core/supersession.py`); in the replay on sh_6k and sh_32k under a
+      worst-case stand-in for verification, the direct-edge rule left most of the harm and
+      the per-record rules left the least (`stage0_results/dev_method/rule_replay/`). Which
+      rule, if any, enters the frozen method is decided from the measurements with the real
+      screen, not from that replay.
 - [ ] **GPU** Repeat every 64K cell three times; report mean and range.
-- [ ] **GPU, C** Second encoder at pair level (bge-m3 or multilingual-e5); no end-to-end run.
+- [ ] **GPU, C** Second encoder at pair level: bge-m3 (decided 25 November); no end-to-end run.
 - [ ] **New. C** Pair-level reader table for C2: for the cosine threshold, the full screen, NLI,
       the rule-based parser, GPT-5 mini and Fable 5.2, agreement with the human labels on
       the validation sample and cost per 1,000 pairs. The parser is shown as the schema-keyed
@@ -510,7 +719,7 @@ Never cut:
 
 ## 7. Risks to the claims
 
-- **The hosted model may be far ahead,** Sonnet 5.5 more likely than Haiku 5.5. Published
+- **The hosted model may be far ahead;** it is Claude Opus 5.5 (decided 25 November). Published
   single-hop scores for hosted models on this task range from 60 to 96 per cent in other
   pipelines. If the filtered small model is not within the margin, C3 is written as the share
   of the gap closed and its cost, and the 4B-against-9B result remains.
@@ -524,6 +733,12 @@ Never cut:
 - **The annotators are the authors.** A reviewer may ask for an independent annotator. The
   mitigation is in the design: rubric v2 only, blind to each other and to every machine label,
   files frozen before agreement is computed.
+- **New, 25 November. The failure may not appear on fictitious subjects (H1),** and the method
+  as frozen may miss differently worded and person-valued pairs. Findings of the design audit:
+  `PROTOCOL_GENERALISATION_ADDITIONS.md`. *25 November, about 02:30 (end of the night session):* the development stage is
+  decided; the contingency for H1 is proposed in the same file; candidate fixes exist as
+  options and have been measured only on template sentences with stand-ins (Section 0), so
+  this risk is not reduced by any measurement yet.
 - **`strict_conflict` needs world knowledge.** Agreement on it may be lower than on the other
   fields. Report it as measured.
 - **The NLI measurement so far used another model** (`microsoft/deberta-large-mnli`). Nothing
@@ -531,12 +746,47 @@ Never cut:
 
 ## 8. Decisions still open
 
-1. ~~`strict_conflict`~~ decided 24 November by the first author (Section 0); the co-author's
-   signature is open. Also open: the kappa threshold and a third, non-author annotator.
-2. The hosted reference model: Sonnet 5.5 with Haiku 5.5 as a second point, or Haiku 5.5 alone (E).
-3. The five-point margin for "comparable" (E, Ş; at registration).
-4. `[MODEL]`, `[ENCODER]`, `[HARDWARE]` in the protocol (E, Ş; at registration).
-5. The method's name (9 December).
-6. Push: the branch was pushed on 24 November (handoff); the commits of 24 November made on the
-   second computer are local until the author asks.
-7. Preprint on submission day (Week 7).
+State at 25 November, about 02:30, end of the night session. "Proposed" means proposed by the session and not yet
+answered.
+
+1. **Registration date:** not set; it follows the development stage (Section 0). With it, the
+   dates of the items that need the registered test set, and whether a gate moves (E, Ş).
+2. **Which method candidates are kept,** by the three-number criterion of Section 0, after
+   the measurements of the GPU day on the GPU machine (E).
+3. **H1:** proposed, stated as oracle headroom instead of a 50 per cent bar, with an added
+   real-subject stratum; the decision rule for the first development measurement is written
+   in `PROTOCOL_GENERALISATION_ADDITIONS.md`. To be answered after that measurement (E, Ş).
+4. **Scoring:** proposed, the cut answer under the benchmark's scorer as the main score and
+   the strict score for every model beside it (E).
+5. `[MODEL]`: proposed Qwen3-4B, new test store only. `[MARGIN]`: proposed 5 points.
+   `[HARDWARE]`: the GPU machine's name and card are needed from the first author (E, Ş; at
+   registration).
+6. **The record-level page, the three inconsistencies and the protocol gaps of the audit:**
+   proposals in `PROTOCOL_GENERALISATION_ADDITIONS.md`, awaiting the first author's yes. Added
+   in the night: the nine interpretations (I1–I9) of "the existing procedure" that the refit
+   without the template parser had to choose among
+   (`hnav/geometry_filter/refit_from_labels.py`, docstring), for the protocol to state.
+7. **Relations and pools:** the seen relations are now 4 single-valued and 6 multi-valued
+   (the alternative is in `PROTOCOL_TESTSET_DESIGN.md` §1); the blood-type pool is down to
+   four values (exchange the relation?); the check of the value pools against a source; the
+   other items marked [P] in the test-set design (E).
+8. **Chunk boundaries:** whether assembly should move questioned keys' records away from
+   them (E).
+9. **Whether the subscription's usage limits allow the hosted run;** read from the
+   ten-question pilot.
+10. **Label side:** the co-author's confirmation of rubric v2 and of the decision table, as a
+    dated message relayed by the first author; whether both authors fill the second
+    validation sheet on the page (offered, not decided); a third, non-author annotator.
+11. **Manuscript points reported in the night and not changed:** the wording "at most one
+    question" on the unique stratum, and the sh_64k `hnav_geo` cells marked VOID in
+    `MULTIMODEL_SUMMARY.md` against the draft's text (Section 0) (E).
+12. The method's name (9 December).
+13. Push: the branch was pushed on 24 November (handoff) and again on 30 November, with the
+    work of 24 November (afternoon) and of the night of 24–25 November. Later commits are
+    local until the author asks. Registration by public commit needs a push.
+14. Preprint on submission day (Week 7).
+
+Closed: `strict_conflict` (24 November, first author; the co-author's confirmation is item
+10); `[PARAPHRASER]` Claude Sonnet 5.5 at effort high, `[HOSTED]` Claude Opus 5.5 at effort
+medium, `[ENCODER]` bge-m3 (25 November, first author); the development stage before
+registration: yes (25 November, early hours, first author).

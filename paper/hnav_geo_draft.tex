@@ -125,7 +125,7 @@ Stratifying the native baseline reveals the structure of the problem.
 
 \emph{Reference model, eight independent runs at sh\_6k.} Unique stratum: 26 of 26 correct in every run. Conflicted stratum: between 0 and 5 of 74 correct. Of the 575 errors on conflicted questions across the eight runs, 572 contained the stale value of the queried key, 3 an off-list value, 0 were empty.
 
-\emph{All five answering models, sh\_6k, native.} Conflicted accuracy 4, 13, 22, 16 and 14 of 74; unique accuracy 26, 26, 23, 24 and 26 of 26 (gemma-3-4b-it, gemma-4-E2B-it, Phi-4-mini-instruct, Qwen3-4B-Instruct-2507, Qwen3.5-9B; Section~\ref{sec:e2e}, Table~\ref{tab:sh6k}).
+\emph{All five answering models, sh\_6k, native.} Conflicted accuracy 22, 16, 14, 4 and 13 of 74; unique accuracy 23, 24, 26, 26 and 26 of 26 (gemma-3-4b-it, gemma-4-E2B-it, Phi-4-mini-instruct, Qwen3-4B-Instruct-2507, Qwen3.5-9B; Section~\ref{sec:e2e}, Table~\ref{tab:sh6k}).
 
 The model reads the context: it never returns an empty answer or an unrelated fact. It finds the right slot: the wrong answer is the other value of the same key. What it cannot do is apply the recency rule it has been given. This holds on every model tested. It follows that the remedy is to remove the stale version, and that the difficult step is deciding, for a pair of retrieved facts, whether they are versions of the same fact.
 

@@ -34,6 +34,26 @@ The paper is being prepared for *Natural Language Processing* (Cambridge), submi
 - `paper/journal/WEEKLY_PLAN.md` — the plan; Section 0 is the current state, Section 8 the open
   decisions. Keep Section 0 current.
 - `paper/journal/YAPILANLAR.md` — dated log of finished, checked work (Turkish).
+- `paper/PROTOCOL_TESTSET_DESIGN.md` — construction of the new fact-disjoint test set and
+  calibration split; its generator is `hnav/labeling/genset/` (no real record is generated
+  before the protocol is registered; the registered seeds are refused without
+  `--registered-commit`).
+- `hnav/stage1/hosted_reference.py` — runner for the hosted reference model; run only from a
+  plain terminal outside any agent session. `hnav/labeling/nli_measurement.py` — the NLI
+  measurement with the paper's verifier, for the GPU machine.
+- Development stage before registration (from the night of 24–25 November; development data
+  only, never sh_64k or sh_262k, never a registered seed):
+  - method candidates, all options whose default is the committed behaviour:
+    `hnav/core/supersession.py` (deletion rules), `hnav/core/local_scaling.py`,
+    `hnav/core/pair_isolation.py`, `hnav/geometry_filter/identity_candidates.py`,
+    `hnav/geometry_filter/refit_from_labels.py`; their development measurements are under
+    `stage0_results/dev_method/`;
+  - `hnav/stage1/dev_measure.py` — the one command for the measurements with real vectors on
+    the GPU machine;
+  - `pipelines/DEV_DAY_RUNBOOK.md` (the development day in order) and
+    `pipelines/DEV_STORE_RUNBOOK.md` (a generated store through the benchmark pipeline);
+  - development stores (plans, seeds 2026112501–2026112509, rewording commands) under
+    `stage0_results/genset_dev/`; they are not the registered stores.
 
 The author writes Turkish and wants replies in Turkish. The repository is public: commit
 locally after each task, push only when the author asks in that turn.
@@ -112,6 +132,11 @@ Everything below runs from the repo root (`EvoMemBench/`).
 ```bash
 # Full test suite — no torch, no GPU, no network required. ~550 tests.
 pytest hnav/tests/ -q
+# Note: on the laptop pytest is not installed; the working form there (with the chunker's
+# packages) is
+#   uv run --no-project --with pytest --with numpy --with scikit-learn --with nltk --with tiktoken \
+#       python -m pytest -p no:cacheprovider hnav/tests/ -q
+# (run it through the makine-koruma `heavy pytest -- …` wrapper).
 
 # One file / one test
 pytest hnav/tests/test_geometry.py -q
