@@ -1,0 +1,18 @@
+{
+ "kind": "blood type",
+ "value_type": "category",
+ "description": "ABO and Rh blood types that the scorer can tell apart: a closed set of four. The scorer removes the article 'a', so 'A positive' is scored as 'positive' and matches every positive type; 'AB positive' contains 'B positive'. The A and AB types are therefore left out.",
+ "closed": true,
+ "values": [
+  "B positive",
+  "B negative",
+  "O positive",
+  "O negative"
+ ],
+ "excluded": {
+  "A positive": "the scorer removes the article 'a'; what is left, 'positive', lies inside every other positive type",
+  "A negative": "the scorer removes the article 'a'; what is left, 'negative', lies inside every other negative type",
+  "AB positive": "contains B positive",
+  "AB negative": "contains B negative"
+ }
+}

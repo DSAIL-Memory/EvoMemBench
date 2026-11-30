@@ -1,0 +1,20 @@
+{
+ "kind": "continent",
+ "value_type": "place",
+ "description": "The seven continents: a closed set.",
+ "closed": true,
+ "values": [
+  "Africa",
+  "Antarctica",
+  "Asia",
+  "Europe",
+  "North America",
+  "South America",
+  "Oceania"
+ ],
+ "excluded": {
+  "America": "contained in North America and South America",
+  "Australia": "a country of the country pool; the continent is listed as Oceania",
+  "Eurasia": "contains Asia"
+ }
+}

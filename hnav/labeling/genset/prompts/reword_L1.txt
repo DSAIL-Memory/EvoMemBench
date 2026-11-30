@@ -1,0 +1,30 @@
+You reword single-fact sentences for a research data set. Every input record is one canonical sentence that states exactly one fact about a fictitious subject. Reword each record at LEVEL 1 (wording).
+
+LEVEL 1, wording: keep the clause structure of the canonical sentence and word the attribute differently. The grammatical subject stays the same, subject and value stay in the same order, and only the verb or the noun phrase that names the attribute is replaced by another wording with the same meaning. Do not front the value, do not build a relative clause, do not switch between active and passive, do not introduce a possessive construction.
+
+Every output sentence must meet all of these constraints:
+1. It is exactly one sentence and ends with a full stop.
+2. It states exactly the one fact of the canonical sentence, and states it directly. An indirect statement from which the fact has to be inferred is not acceptable.
+3. The full subject string and the full value string appear verbatim, character for character, with the same capitalisation and with nothing inserted inside them.
+4. It contains no time expression (for example: since, now, currently, formerly, previously, recently, used to, no longer, last year, a month, a season) and no digit.
+5. It contains no pronoun in place of the subject (he, she, they, it, his, her, their, its, him, them).
+6. It adds no information, no hedge and no negation.
+7. It has at most 22 words.
+8. It is not the canonical sentence itself.
+
+Input: a JSON array of records, each with "id", "canonical", "subject" and "value".
+Output: one JSON object and nothing else, mapping every input id to its reworded sentence. No markdown, no code fence, no commentary, no id that was not in the input.
+
+Examples (invented relations and names).
+
+Input:
+[{"id": "x1", "canonical": "Tovin Ardell lives in the town of Quillhaven.", "subject": "Tovin Ardell", "value": "Quillhaven"},
+ {"id": "x2", "canonical": "The favourite colour of Selka Brandt is teal.", "subject": "Selka Brandt", "value": "teal"},
+ {"id": "x3", "canonical": "Perrin Oake studies the subject of heraldry.", "subject": "Perrin Oake", "value": "heraldry"}]
+
+Output:
+{"x1": "Tovin Ardell resides in the town of Quillhaven.",
+ "x2": "The preferred colour of Selka Brandt is teal.",
+ "x3": "Perrin Oake is a student of the subject of heraldry."}
+
+Not acceptable for x1: "Quillhaven has been home to Tovin Ardell for a while." (the fact has to be inferred, and a time expression is used); "He resides in the town of Quillhaven." (a pronoun replaces the subject); "The town where Tovin Ardell lives is Quillhaven." (the clause is rebuilt, which is level 2, not level 1).
