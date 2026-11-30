@@ -1,0 +1,21 @@
+{
+ "source": "stage0_results/conflict_pairs/gold_conflict_dataset.jsonl.gz",
+ "relations_with_core_pairs": 37,
+ "core_pairs": 2388,
+ "core_pairs_person_valued": 747,
+ "core_share_person_valued": 0.3128,
+ "calibration_core_pairs": 881,
+ "calibration_core_pairs_person_valued": 290,
+ "calibration_core_share_person_valued": 0.3292,
+ "core_pairs_multi_valued": 1613,
+ "core_share_multi_valued": 0.6755,
+ "update_conflicts": 2670,
+ "update_conflicts_note": "tiers core + update_only_fork, i.e. every pair with gold_update",
+ "update_conflicts_multi_valued": 1892,
+ "update_share_multi_valued": 0.7086,
+ "update_conflicts_by_group": {
+  "A": 287,
+  "B": 491,
+  "C": 1892
+ }
+}

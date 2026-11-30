@@ -1,0 +1,14 @@
+{
+ "kind": "tool",
+ "description": "toy",
+ "closed": false,
+ "values": [
+  "hammer",
+  "chisel",
+  "trowel",
+  "spanner",
+  "awl",
+  "rasp"
+ ],
+ "excluded": {}
+}

@@ -1,0 +1,18 @@
+{
+ "kind": "gemstone",
+ "description": "toy",
+ "closed": false,
+ "values": [
+  "ruby",
+  "opal",
+  "topaz",
+  "garnet",
+  "jade",
+  "amber",
+  "onyx",
+  "beryl",
+  "agate",
+  "pearl"
+ ],
+ "excluded": {}
+}

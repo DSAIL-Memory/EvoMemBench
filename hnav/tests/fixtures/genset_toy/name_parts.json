@@ -1,0 +1,85 @@
+{
+ "_note": "toy name parts",
+ "shared": {
+  "stem": [
+   "Zim",
+   "Bor",
+   "Fex",
+   "Gum",
+   "Hob",
+   "Jix",
+   "Kev",
+   "Lom"
+  ],
+  "end": [
+   "bo",
+   "dle",
+   "ket",
+   "nip"
+  ]
+ },
+ "schemes": {
+  "gnome": {
+   "pattern": "{first} {stem}{end}",
+   "parts": {
+    "first": [
+     "Pip",
+     "Nell",
+     "Odo",
+     "Wim",
+     "Tilda",
+     "Rook",
+     "Bram",
+     "Suki"
+    ],
+    "stem": "@stem",
+    "end": "@end"
+   }
+  },
+  "robot": {
+   "pattern": "{word} {stem}{end}",
+   "parts": {
+    "word": [
+     "Unit",
+     "Model",
+     "Rig",
+     "Bot",
+     "Mech",
+     "Droid"
+    ],
+    "stem": "@stem",
+    "end": "@end"
+   }
+  },
+  "raft": {
+   "pattern": "{adj} {stem}{end}",
+   "parts": {
+    "adj": [
+     "Swift",
+     "Brave",
+     "Calm",
+     "Bold",
+     "Merry",
+     "Lone"
+    ],
+    "stem": "@stem",
+    "end": "@end"
+   }
+  },
+  "kite": {
+   "pattern": "{stem}{end} the {adj}",
+   "parts": {
+    "stem": "@stem",
+    "end": "@end",
+    "adj": [
+     "Red",
+     "Tall",
+     "Wide",
+     "Thin",
+     "Long",
+     "Fast"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "kind": "grade",
+ "description": "toy closed set with a substring pair",
+ "closed": true,
+ "values": [
+  "A plus",
+  "B plus",
+  "AB plus",
+  "C plus"
+ ],
+ "never_pair": [
+  [
+   "B plus",
+   "AB plus"
+  ]
+ ],
+ "excluded": {}
+}

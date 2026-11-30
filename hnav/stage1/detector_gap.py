@@ -369,7 +369,10 @@ def make_gate(cell, replay, ces=None) -> ReadGate:
         cos_pair=cell["cos_pair"], r_min=cell["r_min"],
         ambiguity_mode=cell["ambiguity_mode"],
         nli_contradiction=cell["nli_contradiction"]),
-        pair_filter=pair_filter)
+        pair_filter=pair_filter,
+        # v2 candidate (2026-11-25): absent from every committed cell, so the
+        # default reproduces the shipped component rule exactly.
+        deletion_rule=cell.get("deletion_rule", "component"))
 
 
 def decide_all(prepass, recs, cells, replay, ces=None):
@@ -1813,6 +1816,8 @@ def frozen_cell(geometry_space: str = "raw", pair_screen: str = "parser",
     if art.get("ces"):
         cell["ces_tau"] = art["ces"]["tau"]
         cell["ces_fingerprint"] = art["ces"]["fingerprint"]
+    if "deletion_rule" in thr:          # v2 candidate; absent from every
+        cell["deletion_rule"] = thr["deletion_rule"]   # committed artifact
     return cell
 
 

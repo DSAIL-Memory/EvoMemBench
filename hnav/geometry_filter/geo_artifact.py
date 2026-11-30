@@ -173,9 +173,68 @@ class GeoIdentityScreen:
         return _filter
 
 
+# ── fitting pieces (shared with refit_from_labels) ──────────────────────────
+# These three functions are the fitter's own arithmetic, moved out of ``main``
+# unchanged so that a refit on other fit data (``refit_from_labels``) runs the
+# same operations in the same order. ``main`` calls them; nothing else changed.
+def fit_slot_probe(D_pos: np.ndarray, D_neg: np.ndarray, C: float = 1.0,
+                   max_iter: int = 3000) -> tuple[np.ndarray, float]:
+    """(probe_w, probe_b): balanced logistic regression on ``|d_hat|`` of
+    positive edits against negative edits. Rows are unit difference vectors."""
+    from sklearn.linear_model import LogisticRegression
+
+    X = np.abs(np.vstack([D_pos, D_neg])).astype(np.float32)
+    y = np.r_[np.ones(len(D_pos)), np.zeros(len(D_neg))]
+    lr = LogisticRegression(max_iter=max_iter, C=C, class_weight="balanced")
+    lr.fit(X, y)
+    return lr.coef_[0].astype(np.float64), float(lr.intercept_[0])
+
+
+def pool_pair_features(art0: "GeoIdentityScreen", va: np.ndarray,
+                       vb: np.ndarray) -> tuple[float, float]:
+    """(whitened cosine, probe) of one pool pair under an un-anchored screen.
+    Unlike :meth:`GeoIdentityScreen.margins_pair`, a zero difference is not
+    rejected here: its probe is the intercept (the fitter's behaviour)."""
+    d = vb - va
+    dh = d / max(np.linalg.norm(d), _EPS)
+    probe = float(art0.probe_w @ np.abs(dh)) + art0.probe_b
+    cw = float(art0._whiten(va) @ art0._whiten(vb))
+    return cw, probe
+
+
+def anchors_and_scales(F: np.ndarray, yy: np.ndarray, nn: np.ndarray,
+                       n_quantiles: int = 200
+                       ) -> tuple[float, float, float, float, float]:
+    """(T_w, T_p, s_w, s_p, recall) from pool-pair features.
+
+    ``F`` is (n, 2) = (whitened cosine, probe); ``yy`` marks the true
+    supersession pairs; ``nn`` marks the NLI-passing pairs. Scales are the
+    feature standard deviations over ALL pool pairs. The anchor is the joint
+    zero-false-positive staircase over the NLI-passing pairs: for each T_w on
+    a quantile grid of the whitened cosine, T_p is just above the largest
+    probe of a false pair with cos_w >= T_w, and the pair (T_w, T_p) with the
+    highest recall is kept (the lowest T_w among ties). Recall is counted
+    over all true pairs of the pool, NLI-passing or not. Zero false positives
+    hold by construction; when no true pair lies above the false ones the
+    returned recall is 0.0 and the anchor is not usable (callers flag it)."""
+    s_w = float(F[:, 0].std(ddof=1))
+    s_p = float(F[:, 1].std(ddof=1))
+    # joint zero-FP staircase over NLI-passing pairs: sweep T_w, T_p = FP max
+    best = (-1.0, None)
+    for t_w in np.unique(np.quantile(F[:, 0], np.linspace(0, 1, n_quantiles))):
+        m = nn & (F[:, 0] >= t_w)
+        neg = F[m & ~yy, 1]
+        t_p = float(neg.max()) + 1e-12 if len(neg) else -np.inf
+        rec = float(((F[:, 1] > t_p) & m & yy).sum() / max(yy.sum(), 1))
+        if rec > best[0]:
+            best = (rec, (float(t_w), t_p))
+    T_w, T_p = best[1]
+    return T_w, T_p, s_w, s_p, best[0]
+
+
 # ── fitter ───────────────────────────────────────────────────────────────────
-def _pool_pairs(subset: str):
-    """Unique calibration pool pairs at raw cos >= POOL_COS_MIN with their
+def _pool_pairs(subset: str, pool_cos_min: float = POOL_COS_MIN):
+    """Unique calibration pool pairs at raw cos >= ``pool_cos_min`` with their
     (texts, cos, same_key, same_object, bidirectional NLI contradiction)."""
     import re
 
@@ -194,7 +253,7 @@ def _pool_pairs(subset: str):
     seen = {}
     for q in pre["questions"]:
         for p in q["pairs"]:
-            if p["cos"] >= POOL_COS_MIN:
+            if p["cos"] >= pool_cos_min:
                 seen.setdefault((p["a"], p["b"]), p)
     rows = []
     for p in seen.values():
@@ -210,7 +269,6 @@ def _pool_pairs(subset: str):
 
 def main() -> int:
     from hnav.core.geometry import ABTTWhitening
-    from sklearn.linear_model import LogisticRegression
 
     from . import data as gfdata
     from .methods import fit_training_edits
@@ -231,12 +289,7 @@ def main() -> int:
     hard = np.array([gfdata.is_hard_negative(r) for r in records])
     D_pos, _ = fit_training_edits(records, pv, V_raw, gold & cal)
     D_hn = pv.subset(hard & cal).diff(V_raw, normalize=True, oriented=False)
-    X = np.abs(np.vstack([D_pos, D_hn])).astype(np.float32)
-    y = np.r_[np.ones(len(D_pos)), np.zeros(len(D_hn))]
-    lr = LogisticRegression(max_iter=3000, C=1.0, class_weight="balanced")
-    lr.fit(X, y)
-    probe_w = lr.coef_[0].astype(np.float64)
-    probe_b = float(lr.intercept_[0])
+    probe_w, probe_b = fit_slot_probe(D_pos, D_hn)
 
     # 2. the frozen ABTT whitening, copied in with its fingerprint pinned
     blob = json.loads(ABTT_ARTIFACT.read_text(encoding="utf-8"))
@@ -254,28 +307,14 @@ def main() -> int:
         for ta, tb, _cos, same_key, same_obj, nli_bi in rows:
             va = gfdata._load_vec(ta); va = va / np.linalg.norm(va)
             vb = gfdata._load_vec(tb); vb = vb / np.linalg.norm(vb)
-            d = vb - va
-            dh = d / max(np.linalg.norm(d), _EPS)
-            probe = float(probe_w @ np.abs(dh)) + probe_b
-            cw = float(art0._whiten(va) @ art0._whiten(vb))
-            feats.append((cw, probe))
+            feats.append(pool_pair_features(art0, va, vb))
             labels.append(bool(same_key and not same_obj))
             nli_ok.append(nli_bi >= POOL_NLI_MIN)
     F = np.asarray(feats)
     yy = np.asarray(labels)
     nn = np.asarray(nli_ok)
-    s_w = float(F[:, 0].std(ddof=1))
-    s_p = float(F[:, 1].std(ddof=1))
-    # joint zero-FP staircase over NLI-passing pairs: sweep T_w, T_p = FP max
-    best = (-1.0, None)
-    for t_w in np.unique(np.quantile(F[:, 0], np.linspace(0, 1, 200))):
-        m = nn & (F[:, 0] >= t_w)
-        neg = F[m & ~yy, 1]
-        t_p = float(neg.max()) + 1e-12 if len(neg) else -np.inf
-        rec = float(((F[:, 1] > t_p) & m & yy).sum() / max(yy.sum(), 1))
-        if rec > best[0]:
-            best = (rec, (float(t_w), t_p))
-    T_w, T_p = best[1]
+    T_w, T_p, s_w, s_p, anchor_recall = anchors_and_scales(F, yy, nn)
+    best = (anchor_recall, (T_w, T_p))
     art = GeoIdentityScreen(probe_w, probe_b, wh.mean, wh.components,
                             T_w, T_p, s_w, s_p)
 

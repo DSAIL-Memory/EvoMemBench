@@ -341,3 +341,158 @@ def test_nli_scores_label_argmax():
     assert NLIScores(0.7, 0.2, 0.1).label == "entailment"
     assert NLIScores(0.1, 0.7, 0.2).label == "neutral"
     assert NLIScores(0.1, 0.2, 0.7).label == "contradiction"
+
+
+# ── deletion rule option (v2 candidate, 2026-11-25) ──────────────────────────
+class _PairSetNLI:
+    """Contradiction in both directions for the listed unordered text pairs,
+    neutral for every other pair."""
+
+    def __init__(self, pairs):
+        self.ok = {frozenset(p) for p in pairs}
+
+    def score_pairs(self, pairs):
+        return [NLIScores(*(StubNLI.CONTRA if frozenset(p) in self.ok
+                            else StubNLI.NEUTRAL)) for p in pairs]
+
+
+def _from_gram(gram) -> np.ndarray:
+    """Unit vectors whose pairwise cosines are exactly ``gram`` (Cholesky)."""
+    return np.linalg.cholesky(np.asarray(gram, dtype=np.float64))
+
+
+def _key_erasure_records():
+    """Key A = a1 (v1), a2 (v5); key B = b1 (v2), x (v9). The look-alike edge
+    a2-x has cosine 0.90, below both within-key cosines (0.97, 0.96)."""
+    gram = [[1.00, 0.97, 0.82, 0.85],
+            [0.97, 1.00, 0.85, 0.90],
+            [0.82, 0.85, 1.00, 0.96],
+            [0.85, 0.90, 0.96, 1.00]]
+    vecs = _from_gram(gram)
+    names = ["a1", "a2", "b1", "x"]
+    versions = [1, 5, 2, 9]
+    recs = [_rec(n, f"text {n}", v, version=s)
+            for n, v, s in zip(names, vecs, versions)]
+    nli = _PairSetNLI([("text a1", "text a2"), ("text b1", "text x"),
+                       ("text a2", "text x")])
+    thr = GateThresholds(ambiguity_mode="none", r_min=None, cos_pair=0.80)
+    return recs, nli, thr
+
+
+def test_default_deletion_rule_is_component_and_leaves_the_decision_unchanged():
+    from hnav.core.read_policy import suppress_ids
+    recs, nli, thr = _key_erasure_records()
+    plain = ReadGate(nli, thr).decide(recs)
+    named = ReadGate(nli, thr, deletion_rule="component").decide(recs)
+    assert json.dumps(plain.to_dict(), sort_keys=True) \
+        == json.dumps(named.to_dict(), sort_keys=True)
+    assert "deletion_rule" not in plain.reasons
+    assert plain.n_pairs_verified == 3
+    (g,) = plain.groups
+    assert g.member_ids == ["a1", "a2", "b1", "x"] and g.latest_id == "x"
+    # the failure this option exists for: key A loses BOTH records
+    assert suppress_ids(plain) == ["a1", "a2", "b1"]
+
+
+def test_nearest_partner_rule_keeps_the_current_record_of_the_joined_key():
+    from hnav.core.read_policy import demote_ids, suppress_ids
+    recs, nli, thr = _key_erasure_records()
+    expected = {"direct_edge": ["a1", "a2", "b1"],      # a2 has the later x
+                "nearest_partner": ["a1", "b1"],
+                "nearest_margin": ["a1", "b1"],
+                "mutual_nearest": ["a1", "b1"],
+                "best_earlier": ["a1", "b1"],
+                "one_to_one": ["a1", "b1"],
+                "nearest_component": ["a1", "b1"]}
+    for rule, want in expected.items():
+        dec = ReadGate(nli, thr, deletion_rule=rule).decide(recs)
+        (g,) = dec.groups
+        assert g.member_ids == ["a1", "a2", "b1", "x"] and g.latest_id == "x"
+        assert g.stale_ids == want, rule
+        assert suppress_ids(dec) == want, rule
+        assert demote_ids(dec) == ["x"]
+        assert dec.reasons["deletion_rule"] == rule
+        assert ("deletion_margin" in dec.reasons) == (rule == "nearest_margin")
+        assert dec.n_pairs_verified == 3            # verification is untouched
+
+
+def test_deletion_margin_reaches_the_rule():
+    """The margin only ever ADDS partners that must be later, so it can spare a
+    record and never delete one more; both directions are shown on cosines
+    fixed by construction (0.97, 0.96, 0.90, 0.85)."""
+    recs, nli, thr = _key_erasure_records()
+    by = {r.id: r for r in recs}
+    # make a2 the newest record: its partners are a1 (0.97) and x (0.90), both
+    # earlier now, so a2 is never deleted; x (v9 -> v4) has b1 (0.96, earlier)
+    # and a2 (0.90, later): nearest_partner keeps x, and so does any margin.
+    # b1 (v2): partner x only, later -> deleted. a1 (v1): partner a2 -> deleted.
+    key = {"a1": 1, "a2": 10, "b1": 2, "x": 4}
+    dec = ReadGate(nli, thr, deletion_rule="nearest_partner").decide(
+        recs, latest_key=lambda r: key[r.id])
+    assert dec.groups[0].latest_id == "a2"
+    assert dec.groups[0].stale_ids == ["a1", "b1"]
+    # x's later partner a2 is at 0.90, its best (b1, earlier) at 0.96: no margin
+    # can delete x, because the margin only ever ADDS partners that must be later
+    for margin in (0.0, 0.05, 0.5):
+        dec = ReadGate(nli, thr, deletion_rule="nearest_margin",
+                       deletion_margin=margin).decide(
+            recs, latest_key=lambda r: key[r.id])
+        assert dec.groups[0].stale_ids == ["a1", "b1"]
+        assert dec.reasons["deletion_margin"] == margin
+    # a1 (v1) with partners a2 (v10, 0.97) only; give a1 a second, EARLIER
+    # verified partner inside the margin and it is spared
+    nli2 = _PairSetNLI([("text a1", "text a2"), ("text b1", "text x"),
+                        ("text a2", "text x"), ("text a1", "text x")])
+    key2 = {"a1": 3, "a2": 10, "b1": 2, "x": 1}      # x earlier than a1 now
+    tight = ReadGate(nli2, thr, deletion_rule="nearest_margin",
+                     deletion_margin=0.05).decide(recs, latest_key=lambda r: key2[r.id])
+    wide = ReadGate(nli2, thr, deletion_rule="nearest_margin",
+                    deletion_margin=0.20).decide(recs, latest_key=lambda r: key2[r.id])
+    assert "a1" in tight.groups[0].stale_ids        # 0.97 - 0.05 > 0.85
+    assert "a1" not in wide.groups[0].stale_ids     # 0.97 - 0.20 < 0.85
+    assert by["a1"].version == 1                    # records untouched
+
+
+def test_unknown_deletion_rule_is_rejected_at_construction():
+    with pytest.raises(ValueError):
+        ReadGate(StubNLI(), deletion_rule="newest_wins")
+
+
+def test_gate_stale_ids_equal_the_pure_rule_on_random_pages():
+    """For every rule, what the gate marks stale equals ``plan_deletions`` fed
+    with the gate's OWN evidence trail (verified pair checks and their
+    cosines) — the option adds no logic of its own."""
+    from hnav.core.read_policy import suppress_ids
+    from hnav.core.supersession import RULES, plan_deletions
+
+    class _AllContra:
+        def score_pairs(self, pairs):
+            return [NLIScores(*StubNLI.CONTRA) for _ in pairs]
+
+    rng = np.random.default_rng(20261125)
+    thr = GateThresholds(ambiguity_mode="none", r_min=None, cos_pair=0.55)
+    n_diff = 0
+    for trial in range(40):
+        n = int(rng.integers(4, 12))
+        centres = rng.normal(size=(3, 5))
+        vecs = centres[rng.integers(0, 3, size=n)] + 0.45 * rng.normal(size=(n, 5))
+        versions = [None if rng.random() < 0.05 else int(v)
+                    for v in rng.integers(0, 50, size=n)]
+        recs = [_rec(f"r{i}", f"t{i}", vecs[i], version=versions[i])
+                for i in range(n)]
+        pos = {r.id: i for i, r in enumerate(recs)}
+        base = None
+        for rule in RULES:
+            dec = ReadGate(_AllContra(), thr, deletion_rule=rule).decide(recs)
+            edges = [(pos[pc.id_a], pos[pc.id_b], pc.cos)
+                     for pc in dec.pair_checks if pc.verified]
+            want = plan_deletions(versions, edges, rule)
+            got = {pos[s] for g in dec.groups for s in g.stale_ids}
+            assert got == want, (trial, rule)
+            assert {pos[s] for s in suppress_ids(dec)} == want
+            if rule == "component":
+                base = want
+            else:
+                assert want <= base
+                n_diff += want < base
+    assert n_diff > 20          # the rules really differ on these pages

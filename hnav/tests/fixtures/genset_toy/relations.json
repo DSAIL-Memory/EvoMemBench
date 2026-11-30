@@ -1,0 +1,101 @@
+{
+ "_note": "TOY registry for the generator's tests. Invented relations and tiny pools; nothing here is part of the registered design.",
+ "pool_split_seed": 41,
+ "name_seed": 43,
+ "pool_min": {
+  "seen": 8,
+  "other": 4
+ },
+ "composition": {
+  "conflicted_per_relation": 6,
+  "unique_per_relation": 2,
+  "others": 12,
+  "max_chunks": 9,
+  "chunk_size": 4096
+ },
+ "stores": {
+  "test": {
+   "split": "test",
+   "slot": 0,
+   "record_prefix": "t",
+   "key_prefix": "k"
+  },
+  "cal1": {
+   "split": "calibration",
+   "slot": 1,
+   "record_prefix": "c1-",
+   "key_prefix": "c1-k"
+  },
+  "cal2": {
+   "split": "calibration",
+   "slot": 2,
+   "record_prefix": "c2-",
+   "key_prefix": "c2-k"
+  }
+ },
+ "relations": [
+  {
+   "id": "ts1",
+   "group": "seen",
+   "canonical": "The favourite fruit of {s} is {o}.",
+   "subject_type": "gnome",
+   "pool": "fruit",
+   "kind": "single",
+   "question": "What is the favourite fruit of {s}?"
+  },
+  {
+   "id": "ts2",
+   "group": "seen",
+   "canonical": "{s} collects the gemstone {o}.",
+   "subject_type": "gnome",
+   "pool": "gemstone",
+   "kind": "multi",
+   "question": "Which gemstone does {s} collect?"
+  },
+  {
+   "id": "tu1",
+   "group": "unseen",
+   "canonical": "The paint colour of {s} is {o}.",
+   "subject_type": "robot",
+   "pool": "colour",
+   "kind": "single",
+   "question": "What is the paint colour of {s}?"
+  },
+  {
+   "id": "tu2",
+   "group": "unseen",
+   "canonical": "The power grade of {s} is {o}.",
+   "subject_type": "robot",
+   "pool": "grade",
+   "kind": "single",
+   "question": "What is the power grade of {s}?"
+  },
+  {
+   "id": "tu3",
+   "group": "unseen",
+   "canonical": "The sail colour of {s} is {o}.",
+   "subject_type": "raft",
+   "pool": "colour",
+   "kind": "single",
+   "question": "What is the sail colour of {s}?"
+  },
+  {
+   "id": "tc1",
+   "group": "calibration",
+   "canonical": "The lucky tool of {s} is the {o}.",
+   "subject_type": "gnome",
+   "pool": "tool",
+   "kind": "single",
+   "question": "What is the lucky tool of {s}?"
+  },
+  {
+   "id": "tc2",
+   "group": "calibration",
+   "canonical": "{s} smells of {o}.",
+   "subject_type": "kite",
+   "pool": "fruit",
+   "kind": "multi",
+   "question": "Which fruit does {s} smell of?"
+  }
+ ]
+}

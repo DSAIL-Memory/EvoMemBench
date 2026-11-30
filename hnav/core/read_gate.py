@@ -70,6 +70,7 @@ import numpy as np
 
 from .geometry import qr_residual
 from .retrieval_signals import POLICY_FORBIDDEN
+from .supersession import DEFAULT_MARGIN, RULES, plan_deletions
 from .types import MemoryRecord
 
 __all__ = [
@@ -508,14 +509,32 @@ class ReadGate:
     ``pair_filter`` is the optional identity screen described in the module
     docstring: a callable ``(rec_a, rec_b) -> bool`` applied to every pair
     that passes the cosine screen; ``False`` drops the edge before NLI.
+
+    ``deletion_rule`` (v2 candidate, 2026-11-25) names how ``stale_ids`` are
+    derived from the verified edges; the rules live in
+    :mod:`hnav.core.supersession`. The default ``"component"`` is the shipped
+    behaviour and takes the unchanged code path: every member of a component
+    except its latest is stale. Under any other rule the groups are still the
+    components of verified edges and ``latest_id`` is still the component's
+    latest, but ``stale_ids`` holds only the members that rule deletes (always
+    a subset of the default's), scored by the pair cosine the gate already
+    computed. ``deletion_margin`` is read by ``"nearest_margin"`` only. The
+    option is a constructor argument rather than a :class:`GateThresholds`
+    field because ``GateThresholds.to_dict()`` is written into every decision.
     """
 
     def __init__(self, nli: NLIClient, thresholds: GateThresholds | None = None,
                  pair_filter: Callable[[MemoryRecord, MemoryRecord], bool] | None = None,
+                 deletion_rule: str = "component",
+                 deletion_margin: float = DEFAULT_MARGIN,
                  ) -> None:
+        if deletion_rule not in RULES:
+            raise ValueError(f"deletion_rule={deletion_rule!r} not in {RULES}")
         self.nli = nli
         self.thresholds = thresholds or GateThresholds()
         self.pair_filter = pair_filter
+        self.deletion_rule = deletion_rule
+        self.deletion_margin = float(deletion_margin)
 
     # ── ambiguity precondition ───────────────────────────────────────────────
     def _ambiguity(self, signal_view) -> tuple[bool, dict]:
@@ -639,6 +658,20 @@ class ReadGate:
         key_fn = latest_key or (lambda r: r.version)
         for g in _components(n, verified_edges):
             dec.groups.append(self._finalize(g, recs, loo, key_fn))
+        if self.deletion_rule != "component":
+            # Per-record rule: same groups, same LATEST, fewer stale members.
+            # The default path above is untouched, so "component" stays
+            # byte-identical to the gate before this option existed.
+            drop = plan_deletions(
+                [key_fn(r) for r in recs],
+                [(i, j, float(sims[i, j])) for i, j in verified_edges],
+                self.deletion_rule, margin=self.deletion_margin)
+            drop_ids = {recs[i].id for i in drop}
+            for grp in dec.groups:
+                grp.stale_ids = [m for m in grp.stale_ids if m in drop_ids]
+            dec.reasons["deletion_rule"] = self.deletion_rule
+            if self.deletion_rule == "nearest_margin":
+                dec.reasons["deletion_margin"] = self.deletion_margin
         return dec
 
     @staticmethod
