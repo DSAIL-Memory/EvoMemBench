@@ -1,6 +1,6 @@
 # Devir notu — 24 Kasım 2026
 
-> **Güncel durum için önce Bölüm 12'yi, sonra Bölüm 11, Bölüm 10 ve Bölüm 9'u okuyun**
+> **Güncel durum için önce Bölüm 13'ü, sonra Bölüm 12, 11, 10 ve 9'u okuyun**
 > (30 Kasım'daki gönderim ve oturum özeti; 24–25 Kasım gecesinin sonu; 25 Kasım saat 01:00
 > dolayındaki güncelleme; 24 Kasım oturumunun sonu). Bölüm 1–8, 24 Kasım sabahındaki durumu
 > anlatır; ayrıştıkları yerde sırasıyla Bölüm 12, 11, 10, 9 ve `WEEKLY_PLAN.md` Bölüm 0 geçerlidir.
@@ -500,3 +500,33 @@ modelin uydurma öznelerdeki doğruluğu. Bekleyen kararlar: Bölüm 11'deki lis
 Bölüm 11 → `WEEKLY_PLAN.md` Bölüm 0 ve 8. Commit kimliği ve push kuralı Bölüm 9'daki gibi:
 `-c user.name="Ege" -c user.email="69218899+kutluege@users.noreply.github.com"`; push yalnız
 yazar o an isterse.
+
+## 13. 30 Kasım akşamı: dizüstünde yapılanlar, kalınan yer
+
+**Yapılanlar** (ayrıntı `YAPILANLAR.md`, 30 Kasım):
+
+- Salı (24 Kasım) sonrası GitHub'dan çekildi (`e034600`'a kadar).
+- `strict_conflict` karar tablosu hoca için İngilizce, örnekli bir belge olarak yazıldı
+  (claude.ai'de, depoda değil). Ortak yazarın onayı bekleniyor.
+- Yeniden yazım istemcisi Windows'ta çalışır hale getirildi; üreticinin girdileri her
+  bilgisayarda LF (`.gitattributes`).
+- GPU gününün 2. ve 3. adımı dizüstünde bitti: `dev1`, `dev2` ve iki ikiz dosyası Sonnet 5.5
+  (effort high) ile yeniden yazıldı ve birleştirildi; parça bütçesi doğrulandı.
+
+**Commit'ler yereldir, gönderilmedi** (`f9f2675` … son commit). GPU makinesinin bunlara
+ihtiyacı var: devam etmeden önce yazar push'a karar verir (push, yeniden yazılmış geliştirme
+depolarını herkese açık yapar; kayıtlı test seti ya da sonuç içermez) ya da
+`stage0_results/genset_dev/` elle taşınır.
+
+**Kalınan yer:** `pipelines/DEV_DAY_RUNBOOK.md`, 4. adımdan itibaren (GPU). Önce
+`YAPILANLAR.md`'deki iki not okunur: parça sınırında sıra numarası ayrılan kayıtlar (açık
+madde 6) ve bazı ilişkilerde az kalıp.
+
+**Yazarı bekleyenler (bu oturumda konuşuldu, karar verilmedi):**
+
+1. Karar tablosu belgesinin hocaya gönderilmesi ve onayı.
+2. `[MODEL]` = Qwen3-4B (üretici karşılaştırıcı) ve `[MARGIN]` = 5 puan: öneri, onay
+   bekliyor.
+3. Geliştirme aşamasına bitiş tarihi: öneri en geç 9 Aralık; yoksa yöntem olduğu hâliyle
+   kaydedilir.
+4. GPU makinesi: kendi GPU makinesi mi, BSC mi.
