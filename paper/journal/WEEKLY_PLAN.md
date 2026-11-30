@@ -126,6 +126,13 @@ is unchanged: every new behaviour is an option whose default reproduces the comm
 - **Tests.** The whole suite with the chunker's packages gave 1,356 passed, 3 skipped before
   the measurement script's 25 tests were added (command in `DEVIR_NOTU.md`, Section 11).
 
+*Status on 30 November (laptop):* steps 2 and 3 below are done. `dev1`, `dev2` and both twin
+files are reworded (Sonnet 5.5, effort high; two flagged fallback records) and assembled;
+the chunk budget is verified. Commits `80f3b31`, `b613649`, `11107f5`, local until pushed.
+Before step 4, read the two notes in `YAPILANLAR.md` (30 November): serials cut at chunk
+boundaries (1 in `dev1`, 4 in `dev2`; open item 6) and few distinct frames for some relations.
+The GPU machine needs these commits, so the next step is a push or a copy.
+
 **Order of work for the GPU day (GPU machine)**
 
 The day, in order, with commands and the check after each step, is

@@ -543,3 +543,26 @@ aynen üreten bir seçenek; depodaki artefakt aynı parmak iziyle (`335b4540…`
   Gönderimden önce bütün test takımı koşuldu.
 - **Devir notuna Bölüm 12 eklendi:** oturumun özeti, depoyla gelmeyenler, başka bilgisayarda
   nasıl devam edileceği.
+- **Hoca için `strict_conflict` karar tablosunun açıklaması yazıldı** (İngilizce, B2 düzeyi,
+  örnek cümlelerle; claude.ai'de bir belge, depoda değil). Ortak yazarın onayı bekleniyor.
+- **Yeniden yazım istemcisi Windows'ta çalışır hale getirildi** (`f9f2675`). `paraphrase.py`:
+  `fcntl` yoksa kilit `msvcrt` ile; çıktı UTF-8 okunur; POSIX davranışı değişmedi.
+  `.gitattributes`: üreticinin girdileri ve geliştirme depoları her bilgisayarda LF. Dizüstünde
+  `core.autocrlf=true` yüzünden bu dosyalar CRLF açılıyordu; düzeltmeden sonra dört planın
+  özeti README'dekiyle aynı. Windows'ta `test_genset_paraphrase.py` 96 geçti; sahte CLI'yi
+  POSIX betiği olarak kuran 4 test orada çalışamaz (değiştirilmedi).
+- **Geliştirme depoları yeniden yazıldı** (GPU gününün 2. adımı, dizüstünde; birinci yazar,
+  ajan oturumu dışında düz PowerShell'den; Sonnet 5.5, effort high, Claude Code 2.1.332).
+  `dev1` 326/326 (246 model, 80 kalıptan kopya), `dev1` ikizleri 120/120, `dev2` 1.250/1.250
+  (949 model, 300 kopya, 1 yedek kalıp), `dev2` ikizleri 400/400 (399 model, 1 yedek kalıp).
+  İki yedek kayıt, modelin üç denemede de "its" zamirini kullanması yüzünden; işaretli. Bir
+  partinin cevabı bozuk JSON geldi, yeniden denendi. Her çağrıda kayıtlı model
+  `claude-sonnet-5-5`; dört koşunun liste fiyatı tahmini yaklaşık 2,04 ABD doları (abonelik,
+  ödenen tutar değil). Commit'ler `80f3b31`, `b613649`.
+- **Depolar birleştirildi** (3. adım, model yok; `11107f5`). Parça bütçesi iki depoda da
+  doğrulandı (`dev1` 2, `dev2` 5 parça; en uzun kayıt 13 ve 14 kelime). GPU gününden önce
+  okunacak iki not: parça sınırında sıra numarası kaydından ayrılan kayıtlar `dev1`'de 1
+  (sorulan bir `new` kaydı), `dev2`'de 4 (3'ü sorulan); bazı ilişkilerde ayrı kalıp sayısı az
+  (`dev1` c02: 16 kayıtta 2; `dev2` c01: 67 kayıtta 4, en büyük kalıp 31 kayıt). Aynı maskeli
+  kalıbı paylaşan benzer çiftler: `dev1` 160'ta 91 (62'si tasarımla), `dev2` 600'de 308
+  (222'si tasarımla).
