@@ -1,0 +1,64 @@
+{
+ "counts": {
+  "flagged": 1,
+  "pairs": 200,
+  "per_relation": {
+   "c01": 10,
+   "c02": 10,
+   "c03": 10,
+   "c04": 10,
+   "c05": 10,
+   "c06": 10,
+   "c07": 10,
+   "c08": 10,
+   "c09": 10,
+   "c10": 10,
+   "s01": 10,
+   "s02": 10,
+   "s03": 10,
+   "s04": 10,
+   "s05": 10,
+   "s06": 10,
+   "s07": 10,
+   "s08": 10,
+   "s09": 10,
+   "s10": 10
+  },
+  "records": 400
+ },
+ "files": {
+  "twins.jsonl": "b831eeda75e1165534b323801e62cc2a1644ebf6f1b5c5e2590a7a6dd024b6cb",
+  "twins_texts.json": "a48365ca17510e4701336e3a63f18a11d562a25819513448122ee615a34ea23d"
+ },
+ "generator": {
+  "commit": "b6136497c1974e4cf96e942a242aa65182b30927",
+  "generator_dirty": false,
+  "python": "3.13.12"
+ },
+ "inputs": {
+  "reworded_sha256": "a3b33c8dd5a642a07485d95649770871568666978c3701386d9bcf0333151d06",
+  "rewording_log_sha256": "374227eac27aedc202c9d3af0a21efc2e2e3246783357404d866a7e1afdcebe6"
+ },
+ "kind": "frame_twins",
+ "registered_commit": null,
+ "registry_sha256": "ba43bbf8c1bcffacf72ac23fe6347981e5acb6dea89d173e3d3eaf12a24e54e9",
+ "rewording": {
+  "efforts": [
+   "None",
+   "high"
+  ],
+  "models": [
+   "None",
+   "claude-sonnet-5-5"
+  ],
+  "prompt_shas": [
+   "None",
+   "c92034f0b83d9f9616ae60fade1d53426e0de901634ee4962fdae49322bf7acc",
+   "e93512c2bc18a00a141e2efb2025f89966755c5c11cdacda0e7e61828f2ef8d8"
+  ]
+ },
+ "seed": 2026112502,
+ "size": "full",
+ "split": "dev",
+ "store": "dev2"
+}

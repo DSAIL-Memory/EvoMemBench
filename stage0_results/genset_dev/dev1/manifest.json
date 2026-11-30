@@ -1,0 +1,190 @@
+{
+ "chunk_check": {
+  "chunk_size": 4096,
+  "chunker": "benchmark",
+  "chunks": 2,
+  "fallback_chunker": false,
+  "longest_record_words": 13,
+  "max_chunks": 9,
+  "max_words": 22,
+  "serials_cut_from_their_record": [
+   {
+    "chunk": 0,
+    "key_id": "d1-k0158",
+    "questioned": true,
+    "record_id": "d1-0229",
+    "role": "new",
+    "serial": 286
+   }
+  ],
+  "status": "verified"
+ },
+ "counts": {
+  "flagged": 0,
+  "lookalike_pairs": 160,
+  "lookalike_pairs_frame_shared": 62,
+  "lookalike_pairs_same_masked_frame": 91,
+  "lookalikes_frame_shared": 40,
+  "questions": 100,
+  "questions_conflicted": 80,
+  "questions_unique": 20,
+  "records": 326,
+  "rewording_sources": {
+   "copied": 80,
+   "model": 246
+  },
+  "roles": {
+   "lookalike": 80,
+   "new": 80,
+   "old": 80,
+   "other": 66,
+   "unique": 20
+  },
+  "strict_conflict_pairs": 36,
+  "version_pairs": 80,
+  "version_pairs_same_masked_frame": 40
+ },
+ "files": {
+  "frame_labels.csv": "f6dd266cb15ad5cd422ce26c3a91fae1f06cdca21a114363da6a6540060f55f8",
+  "labels.csv": "ff2c1be7e517b502936cc627fefb0c18cc127259147895de64c5fb64bce96d9c",
+  "pair_frame_labels.csv": "f0f63c5694895695e57378c73e49ccbe1050ee3c12b5db145c14316f0c200850",
+  "pair_labels.csv": "09173a6e075bdbd865cf63b620b7ed9ad4a13f3f0383f704757212008562e83a",
+  "questions.jsonl": "fb33481652602a3caf9301dc8d1ccdb4c1363b248ecf43d200b4652931452b2f",
+  "store.txt": "281d8e9a281fa0ee99aa245a529a048eefbc00fe26f68d1d6db5eef9a401665b"
+ },
+ "frames": {
+  "distinct_masked_frames": 72,
+  "per_relation": {
+   "c01": {
+    "distinct_masked_frames": 3,
+    "largest_frame_records": 8,
+    "records": 16
+   },
+   "c02": {
+    "distinct_masked_frames": 2,
+    "largest_frame_records": 8,
+    "records": 16
+   },
+   "c03": {
+    "distinct_masked_frames": 4,
+    "largest_frame_records": 5,
+    "records": 16
+   },
+   "c04": {
+    "distinct_masked_frames": 4,
+    "largest_frame_records": 10,
+    "records": 17
+   },
+   "c05": {
+    "distinct_masked_frames": 5,
+    "largest_frame_records": 5,
+    "records": 15
+   },
+   "c06": {
+    "distinct_masked_frames": 5,
+    "largest_frame_records": 5,
+    "records": 16
+   },
+   "c07": {
+    "distinct_masked_frames": 2,
+    "largest_frame_records": 9,
+    "records": 16
+   },
+   "c08": {
+    "distinct_masked_frames": 4,
+    "largest_frame_records": 5,
+    "records": 15
+   },
+   "c09": {
+    "distinct_masked_frames": 3,
+    "largest_frame_records": 9,
+    "records": 18
+   },
+   "c10": {
+    "distinct_masked_frames": 2,
+    "largest_frame_records": 9,
+    "records": 17
+   },
+   "s01": {
+    "distinct_masked_frames": 3,
+    "largest_frame_records": 9,
+    "records": 19
+   },
+   "s02": {
+    "distinct_masked_frames": 7,
+    "largest_frame_records": 5,
+    "records": 16
+   },
+   "s03": {
+    "distinct_masked_frames": 3,
+    "largest_frame_records": 8,
+    "records": 17
+   },
+   "s04": {
+    "distinct_masked_frames": 3,
+    "largest_frame_records": 9,
+    "records": 17
+   },
+   "s05": {
+    "distinct_masked_frames": 3,
+    "largest_frame_records": 9,
+    "records": 17
+   },
+   "s06": {
+    "distinct_masked_frames": 3,
+    "largest_frame_records": 10,
+    "records": 19
+   },
+   "s07": {
+    "distinct_masked_frames": 3,
+    "largest_frame_records": 6,
+    "records": 13
+   },
+   "s08": {
+    "distinct_masked_frames": 7,
+    "largest_frame_records": 7,
+    "records": 17
+   },
+   "s09": {
+    "distinct_masked_frames": 4,
+    "largest_frame_records": 6,
+    "records": 13
+   },
+   "s10": {
+    "distinct_masked_frames": 2,
+    "largest_frame_records": 8,
+    "records": 16
+   }
+  }
+ },
+ "generator": {
+  "commit": "b6136497c1974e4cf96e942a242aa65182b30927",
+  "generator_dirty": false,
+  "python": "3.13.12"
+ },
+ "inputs": {
+  "reworded_sha256": "90960dbbd74f72d0da5ec2426b3c1635825afa5d19dd0f65082272d33216373e",
+  "rewording_log_sha256": "245d42d7398f8062b6756a9afd9c328865fbfdb0ae9aa901ec2cf103cc3593b0"
+ },
+ "lookalike_frame_share": "1/2",
+ "name_seed": 20261127,
+ "pool_split_seed": 20261126,
+ "registered_commit": null,
+ "registry_sha256": "ba43bbf8c1bcffacf72ac23fe6347981e5acb6dea89d173e3d3eaf12a24e54e9",
+ "rewording": {
+  "efforts": [
+   "high"
+  ],
+  "models": [
+   "claude-sonnet-5-5"
+  ],
+  "prompt_shas": [
+   "c92034f0b83d9f9616ae60fade1d53426e0de901634ee4962fdae49322bf7acc",
+   "e93512c2bc18a00a141e2efb2025f89966755c5c11cdacda0e7e61828f2ef8d8"
+  ]
+ },
+ "seed": 2026112501,
+ "size": "small",
+ "split": "dev",
+ "store": "dev1"
+}

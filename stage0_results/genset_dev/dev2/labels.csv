@@ -1,0 +1,1251 @@
+serial,record_id,role,key_id,relation_id,seen,subject,value,frame_condition,level,lookalike_of,shares,rewording_source,flagged
+0,d2-0831,old,d2-k0581,c07,yes,Leila Selkic,Cairo University,different,L2,,,model,no
+1,d2-0778,old,d2-k0544,c06,yes,Elin Laskdal,Korean,same,L1,,,model,no
+2,d2-0310,old,d2-k0217,s07,yes,Kestora Compiler,Fujitsu,different,L2,,,model,no
+3,d2-0775,old,d2-k0542,c06,yes,Greta Eldqvist,English,same,L2,,,model,no
+4,d2-1006,other,d2-k0706,c05,yes,Silas Brynqvist,Samaritanism,none,L1,,,model,no
+5,d2-1029,other,d2-k0729,c04,yes,Sarnenia,Oceania,none,L2,,,model,no
+6,d2-0510,old,d2-k0357,c01,yes,Amara Wolvard,Copenhagen,different,L1,,,model,no
+7,d2-0869,old,d2-k0608,c08,yes,Dalia Karndal,Samsung Electronics,same,L1,,,model,no
+8,d2-0159,lookalike,d2-k0111,s04,yes,Mina Rasker,Cuba,none,L2,d2-k0110,none,copied,no
+9,d2-0365,lookalike,d2-k0255,s08,yes,Mateo Laskberg,Neil Armstrong,none,L1,d2-k0254,none,model,no
+10,d2-1069,other,d2-k0769,c01,yes,Mina Selkesh,Miami,none,L1,,,model,no
+11,d2-0266,old,d2-k0186,s06,yes,Anton Morvstrand,first baseman,different,L1,,,model,no
+12,d2-0178,old,d2-k0124,s04,yes,Marek Breckstrand,Iran,same,L2,,,model,no
+13,d2-1152,other,d2-k0852,c10,yes,Ballad for Jorvaro,Buddy Holly,none,L1,,,model,no
+14,d2-0281,old,d2-k0196,s06,yes,Soren Tolvic,wing-back,same,L1,,,model,no
+15,d2-0893,old,d2-k0624,c08,yes,Livia Vandov,Ericsson,same,L1,,,model,no
+16,d2-0763,old,d2-k0534,c06,yes,Jorin Dornard,German,different,L1,,,model,no
+17,d2-0490,old,d2-k0342,s10,yes,Varnique Logistics,Estee Lauder,same,L1,,,model,no
+18,d2-1051,other,d2-k0751,s06,yes,Livia Laskstrand,defensive end,none,L1,,,model,no
+19,d2-0995,lookalike,d2-k0695,c10,yes,Prelude for Elvane,John Lennon,none,L2,d2-k0694,none,copied,no
+20,d2-0351,old,d2-k0246,s08,yes,Ingrid Tarnov,Nicole Kidman,same,L1,,,model,no
+21,d2-0027,lookalike,d2-k0018,s01,yes,Vera Varnsen,Miami,none,L1,d2-k0017,none,copied,no
+22,d2-0810,old,d2-k0567,c07,yes,Yara Skeldberg,McGill University,same,L2,,,model,no
+23,d2-0737,old,d2-k0515,c05,yes,Soren Ivesken,Cheondoism,different,L1,,,model,no
+24,d2-1123,other,d2-k0823,s08,yes,Irene Elvund,Meryl Streep,none,L2,,,model,no
+25,d2-0750,unique,d2-k0525,c05,yes,Anton Skeldic,Jainism,none,L1,,,model,no
+26,d2-0372,old,d2-k0260,s08,yes,Anton Paskic,Sally Ride,same,L1,,,model,no
+27,d2-1118,other,d2-k0818,s04,yes,Kian Trevow,Denmark,none,L2,,,model,no
+28,d2-0328,old,d2-k0229,s07,yes,Lornello Suite,Sega,different,L1,,,model,no
+29,d2-0239,lookalike,d2-k0166,s05,yes,Amara Oskith,golf,none,L1,d2-k0165,old,model,no
+30,d2-1073,other,d2-k0773,s05,yes,Mina Merren,taekwondo,none,L1,,,model,no
+31,d2-0960,old,d2-k0672,c10,yes,Serenade for Yeldello,Stevie Wonder,different,L2,,,model,no
+32,d2-1111,other,d2-k0811,c02,yes,Wendora Mills,Chicago,none,L1,,,model,no
+33,d2-0151,old,d2-k0106,s04,yes,Andre Zellov,Egypt,same,L1,,,model,no
+34,d2-1120,other,d2-k0820,c07,yes,Livia Rellund,Moscow State University,none,L1,,,model,no
+35,d2-0154,old,d2-k0108,s04,yes,Edda Jorven,Israel,same,L1,,,model,no
+36,d2-0675,old,d2-k0472,c04,yes,Yorvovia,Antarctica,different,L1,,,model,no
+37,d2-0993,old,d2-k0694,c10,yes,Reverie for Elvessa,Ryuichi Sakamoto,same,L2,,,model,no
+38,d2-1158,other,d2-k0858,s03,yes,Iskland,London,none,L1,,,model,no
+39,d2-0447,unique,d2-k0312,s09,yes,The Beekeeper of Aldrenna,Leo Tolstoy,none,L2,,,model,no
+40,d2-1240,other,d2-k0940,c03,yes,Waltz for Skeldane,Morocco,none,L1,,,model,no
+41,d2-0643,old,d2-k0449,c03,yes,Hymn for Laskane,Austria,same,L1,,,model,no
+42,d2-1003,other,d2-k0703,c08,yes,Selma Vander,Deloitte,none,L2,,,model,no
+43,d2-0071,lookalike,d2-k0049,s02,yes,Fennenna Partners,Stockholm,none,L2,d2-k0048,none,copied,no
+44,d2-0771,lookalike,d2-k0539,c06,yes,Runa Zorner,Amharic,none,L2,d2-k0538,old,model,no
+45,d2-0575,old,d2-k0402,c02,yes,Yeldessa Works,Hanoi,different,L1,,,model,no
+46,d2-0190,old,d2-k0132,s04,yes,Elin Maldsen,Norway,different,L2,,,model,no
+47,d2-1113,other,d2-k0813,c05,yes,Tobias Hurvic,Christianity,none,L2,,,model,no
+48,d2-1050,other,d2-k0750,c08,yes,Irene Wendesh,Lufthansa,none,L2,,,model,no
+49,d2-0330,lookalike,d2-k0230,s07,yes,Zantenna Console,Sega,none,L1,d2-k0229,old,copied,no
+50,d2-1239,other,d2-k0939,c03,yes,Anthem for Ildello,Croatia,none,L2,,,model,no
+51,d2-0800,unique,d2-k0560,c06,yes,Marek Varner,Russian,none,L2,,,model,no
+52,d2-0463,old,d2-k0324,s10,yes,Kaldaro Partners,Larry Ellison,same,L2,,,model,no
+53,d2-1009,other,d2-k0709,s04,yes,Livia Corvander,Austria,none,L1,,,model,no
+54,d2-0863,old,d2-k0604,c08,yes,Mateo Karnow,Sony,different,L1,,,model,no
+55,d2-0727,lookalike,d2-k0508,c05,yes,Zara Calther,Christianity,none,L1,d2-k0507,new,copied,no
+56,d2-0439,lookalike,d2-k0306,s09,yes,The Clockmaker of Aldrane,Jorge Luis Borges,none,L2,d2-k0305,none,model,no
+57,d2-0046,unique,d2-k0031,s01,yes,Maya Oskell,Barcelona,none,L2,,,model,no
+58,d2-0219,old,d2-k0153,s05,yes,Henrik Bexberg,equestrianism,same,L2,,,model,no
+59,d2-0133,lookalike,d2-k0092,s03,yes,Ferrland,Barcelona,none,L2,d2-k0091,none,model,no
+60,d2-0600,unique,d2-k0420,c02,yes,Morvessa Collective,Barcelona,none,L2,,,model,no
+61,d2-0122,old,d2-k0085,s03,yes,Brinania,Addis Ababa,same,L1,,,model,no
+62,d2-0769,old,d2-k0538,c06,yes,Anya Elvic,Amharic,same,L2,,,model,no
+63,d2-0357,old,d2-k0250,s08,yes,Jonas Bexow,Michelle Yeoh,different,L2,,,model,no
+64,d2-1198,other,d2-k0898,s06,yes,Dario Kaldic,right fielder,none,L1,,,model,no
+65,d2-0487,old,d2-k0340,s10,yes,Bexique Cooperative,Reid Hoffman,same,L2,,,model,no
+66,d2-0334,old,d2-k0233,s07,yes,Kestenna Simulator,Hewlett-Packard,different,L1,,,model,no
+67,d2-0316,old,d2-k0221,s07,yes,Zellane Player,Zynga,different,L2,,,model,no
+68,d2-0736,lookalike,d2-k0514,c05,yes,Anya Brinen,Christianity,none,L1,d2-k0513,old,copied,no
+69,d2-0065,lookalike,d2-k0045,s02,yes,Zellaro Cooperative,Karachi,none,L1,d2-k0044,none,model,no
+70,d2-0997,unique,d2-k0697,c10,yes,Overture for Haldane,Johnny Cash,none,L2,,,model,no
+71,d2-0530,lookalike,d2-k0370,c01,yes,Freya Orvstrand,Seville,none,L2,d2-k0369,old,copied,no
+72,d2-0511,new,d2-k0357,c01,yes,Amara Wolvard,Vienna,different,L2,,,model,no
+73,d2-1108,other,d2-k0808,c02,yes,Varnique Logistics,Copenhagen,none,L1,,,model,no
+74,d2-1190,other,d2-k0890,s08,yes,Sofia Rondsen,Keanu Reeves,none,L1,,,model,no
+75,d2-0318,lookalike,d2-k0222,s07,yes,Mirraro Browser,Google,none,L2,d2-k0221,none,copied,no
+76,d2-1139,other,d2-k0839,s02,yes,Ildello Instruments,Stockholm,none,L1,,,model,no
+77,d2-0580,lookalike,d2-k0405,c02,yes,Sarnenna Partners,Vienna,none,L1,d2-k0404,new,model,no
+78,d2-0212,lookalike,d2-k0148,s05,yes,Niko Bexell,karate,none,L2,d2-k0147,new,model,no
+79,d2-1211,other,d2-k0911,c07,yes,Cyrus Ildund,Cornell University,none,L2,,,model,no
+80,d2-0922,old,d2-k0645,c09,yes,Yorvara Logistics,Reid Hoffman,different,L2,,,model,no
+81,d2-0701,old,d2-k0491,c05,yes,Jorin Quenard,Judaism,same,L2,,,model,no
+82,d2-0787,old,d2-k0550,c06,yes,Soren Holvith,Czech,same,L2,,,model,no
+83,d2-0319,old,d2-k0223,s07,yes,Narvello Kernel,Logitech,different,L1,,,model,no
+84,d2-0343,old,d2-k0239,s07,yes,Eldenna Planner,Logitech,same,L1,,,model,no
+85,d2-0551,old,d2-k0386,c02,yes,Dravane Trading,Amsterdam,same,L2,,,model,no
+86,d2-0804,old,d2-k0563,c07,yes,Carmen Ormer,University of Oxford,same,L1,,,model,no
+87,d2-0078,old,d2-k0054,s02,yes,Ardaro Trading,Casablanca,same,L2,,,model,no
+88,d2-0577,lookalike,d2-k0403,c02,yes,Glendique Ventures,Toronto,none,L2,d2-k0402,none,copied,no
+89,d2-0933,lookalike,d2-k0652,c09,yes,Tolvara Holdings,Michael Bloomberg,none,L2,d2-k0651,new,model,no
+90,d2-0137,old,d2-k0095,s03,yes,Kreldinia,Beijing,same,L2,,,model,no
+91,d2-0647,unique,d2-k0452,c03,yes,Lullaby for Ferrenna,Belgium,none,L2,,,model,no
+92,d2-0453,lookalike,d2-k0317,s10,yes,Ferrenna Systems,Soichiro Honda,none,L2,d2-k0316,none,model,no
+93,d2-0260,old,d2-k0182,s06,yes,Lars Merrberg,quarterback,different,L2,,,model,no
+94,d2-0196,unique,d2-k0136,s04,yes,Hugo Wolven,Turkey,none,L2,,,model,no
+95,d2-0644,new,d2-k0449,c03,yes,Hymn for Laskane,Ghana,same,L1,,,copied,no
+96,d2-0110,old,d2-k0077,s03,yes,Skeldesia,Budapest,different,L2,,,model,no
+97,d2-1167,other,d2-k0867,s03,yes,Jassenia,Barcelona,none,L1,,,model,no
+98,d2-0851,old,d2-k0596,c08,yes,Anya Dravqvist,Renault,same,L2,,,model,no
+99,d2-0128,old,d2-k0089,s03,yes,Pellania,Vienna,same,L2,,,model,no
+100,d2-0528,old,d2-k0369,c01,yes,Lina Fennic,Seville,same,L2,,,model,no
+101,d2-0403,lookalike,d2-k0282,s09,yes,The Beekeeper of Holvaro,Salman Rushdie,none,L1,d2-k0281,none,copied,no
+102,d2-0718,lookalike,d2-k0502,c05,yes,Cyrus Zeldell,Samaritanism,none,L2,d2-k0501,none,copied,no
+103,d2-0772,old,d2-k0540,c06,yes,Tobias Noldqvist,Italian,different,L1,,,model,no
+104,d2-0359,lookalike,d2-k0251,s08,yes,Niko Laskqvist,Michelle Yeoh,none,L2,d2-k0250,old,copied,no
+105,d2-1125,other,d2-k0825,c06,yes,Ingrid Isksen,Greek,none,L2,,,model,no
+106,d2-1004,other,d2-k0704,s05,yes,Kian Eldsen,bobsleigh,none,L2,,,model,no
+107,d2-1041,other,d2-k0741,c04,yes,Iskonia,North America,none,L2,,,model,no
+108,d2-1096,other,d2-k0796,s04,yes,Rolf Ivesken,Senegal,none,L2,,,model,no
+109,d2-1000,unique,d2-k0700,c10,yes,Ballad for Farnique,Carlos Santana,none,L2,,,model,no
+110,d2-1082,other,d2-k0782,s05,yes,Anton Morvstrand,weightlifting,none,L2,,,model,no
+111,d2-0053,lookalike,d2-k0037,s02,yes,Elvara Cooperative,Glasgow,none,L1,d2-k0036,none,copied,no
+112,d2-0118,lookalike,d2-k0082,s03,yes,Rellgard,Amsterdam,none,L2,d2-k0081,new,model,no
+113,d2-1181,other,d2-k0881,s01,yes,Leila Hurvberg,Dublin,none,L1,,,model,no
+114,d2-0400,unique,d2-k0280,s08,yes,Emil Narvberg,Anthony Hopkins,none,L2,,,model,no
+115,d2-0849,unique,d2-k0594,c07,yes,Rafael Narvow,University of Toronto,none,L2,,,model,no
+116,d2-0766,old,d2-k0536,c06,yes,Kasper Eldell,Basque,different,L2,,,model,no
+117,d2-0013,old,d2-k0009,s01,yes,Selma Vander,Boston,same,L2,,,model,no
+118,d2-0598,unique,d2-k0418,c02,yes,Ulvenna Holdings,Karachi,none,L2,,,model,no
+119,d2-0163,old,d2-k0114,s04,yes,Noor Wenden,New Zealand,different,L1,,,model,no
+120,d2-1160,other,d2-k0860,s03,yes,Umbrgard,Nairobi,none,L2,,,model,no
+121,d2-0340,old,d2-k0237,s07,yes,Grevique Planner,Nvidia,same,L1,,,model,no
+122,d2-1101,other,d2-k0801,s02,yes,Corvora Cooperative,Oslo,none,L2,,,model,no
+123,d2-0425,old,d2-k0297,s09,yes,The Atlas of Heskique,Mark Twain,different,L2,,,model,no
+124,d2-1215,other,d2-k0915,c06,yes,Pavel Glender,Korean,none,L1,,,model,no
+125,d2-0660,old,d2-k0462,c04,yes,Narvavia,Antarctica,same,L1,,,model,no
+126,d2-1105,other,d2-k0805,c02,yes,Caltharo Industries,Budapest,none,L1,,,model,no
+127,d2-0272,old,d2-k0190,s06,yes,Rafael Wythqvist,goal defence,same,L1,,,model,no
+128,d2-0799,unique,d2-k0559,c06,yes,Lars Velqvist,English,none,L1,,,model,no
+129,d2-0216,old,d2-k0151,s05,yes,Idris Harvell,judo,different,L2,,,model,no
+130,d2-1231,other,d2-k0931,s10,yes,Kaldara Ventures,Larry Ellison,none,L1,,,model,no
+131,d2-0309,lookalike,d2-k0216,s07,yes,Rondello Framework,Epic Games,none,L2,d2-k0215,none,copied,no
+132,d2-0850,unique,d2-k0595,c07,yes,Carmen Gilddal,University of Cape Town,none,L1,,,model,no
+133,d2-1154,other,d2-k0854,c10,yes,Nocturne for Mirrara,Tina Turner,none,L2,,,model,no
+134,d2-0098,unique,d2-k0068,s02,yes,Karnique Foundry,Lima,none,L2,,,model,no
+135,d2-0422,old,d2-k0295,s09,yes,The Clockmaker of Orvaro,Yukio Mishima,different,L1,,,model,no
+136,d2-0346,unique,d2-k0241,s07,yes,Ulvaro Player,Texas Instruments,none,L2,,,model,no
+137,d2-0459,lookalike,d2-k0321,s10,yes,Karnora Ventures,Warren Buffett,none,L1,d2-k0320,none,model,no
+138,d2-0424,lookalike,d2-k0296,s09,yes,The Violinist of Zantaro,Leo Tolstoy,none,L1,d2-k0295,none,copied,no
+139,d2-0493,old,d2-k0344,s10,yes,Ildenna Ventures,Steve Jobs,same,L2,,,model,no
+140,d2-0557,old,d2-k0390,c02,yes,Merrique Collective,Stockholm,same,L1,,,model,no
+141,d2-1142,other,d2-k0842,c10,yes,Ballad for Elvello,Edith Piaf,none,L2,,,model,no
+142,d2-0317,new,d2-k0221,s07,yes,Zellane Player,Oracle,different,L1,,,model,no
+143,d2-0792,lookalike,d2-k0553,c06,yes,Nadia Corvdal,Spanish,none,L1,d2-k0552,none,copied,no
+144,d2-0344,new,d2-k0239,s07,yes,Eldenna Planner,Sun Microsystems,same,L1,,,copied,no
+145,d2-0469,old,d2-k0328,s10,yes,Zellara Group,Satya Nadella,different,L1,,,model,no
+146,d2-0410,old,d2-k0287,s09,yes,The Weaver of Grevique,Franz Kafka,same,L1,,,model,no
+147,d2-0998,unique,d2-k0698,c10,yes,Lullaby for Jassenna,Joni Mitchell,none,L1,,,model,no
+148,d2-0125,old,d2-k0087,s03,yes,Calthheim,Athens,same,L1,,,model,no
+149,d2-0139,lookalike,d2-k0096,s03,yes,Pellheim,Beijing,none,L2,d2-k0095,old,model,no
+150,d2-0169,old,d2-k0118,s04,yes,Leila Wendstrand,Turkey,same,L2,,,model,no
+151,d2-0415,lookalike,d2-k0290,s09,yes,The Bridge of Fennane,Octavio Paz,none,L1,d2-k0289,none,copied,no
+152,d2-0460,old,d2-k0322,s10,yes,Paskane Logistics,Brian Chesky,different,L1,,,model,no
+153,d2-0471,lookalike,d2-k0329,s10,yes,Zeldane Labs,Reed Hastings,none,L2,d2-k0328,new,copied,no
+154,d2-1011,other,d2-k0711,c01,yes,Viktor Heskith,Amsterdam,none,L2,,,model,no
+155,d2-0866,old,d2-k0606,c08,yes,Zara Aldrdal,Infosys,same,L1,,,model,no
+156,d2-0728,old,d2-k0509,c05,yes,Elin Thessstrand,Hinduism,different,L1,,,model,no
+157,d2-0848,unique,d2-k0593,c07,yes,Soren Ormic,University of Vienna,none,L1,,,model,no
+158,d2-0813,old,d2-k0569,c07,yes,Jorin Garvic,Brown University,same,L2,,,model,no
+159,d2-0113,old,d2-k0079,s03,yes,Umbrenia,Tokyo,different,L1,,,model,no
+160,d2-0874,lookalike,d2-k0611,c08,yes,Edda Iveskdal,Boeing,none,L1,d2-k0610,none,copied,no
+161,d2-0540,old,d2-k0377,c01,yes,Mina Elvic,Budapest,same,L2,,,model,no
+162,d2-0700,unique,d2-k0490,c04,yes,Jassenia,Europe,none,L1,,,model,no
+163,d2-0478,old,d2-k0334,s10,yes,Jorvora Trading,Ted Turner,different,L2,,,model,no
+164,d2-0494,new,d2-k0344,s10,yes,Ildenna Ventures,Susan Wojcicki,same,L2,,,copied,no
+165,d2-0806,lookalike,d2-k0564,c07,yes,Ingrid Bexov,Leiden University,none,L1,d2-k0563,new,copied,no
+166,d2-0531,old,d2-k0371,c01,yes,Nadia Heskqvist,Rome,different,L1,,,model,no
+167,d2-0687,old,d2-k0480,c04,yes,Iskland,Europe,different,L2,,,model,no
+168,d2-0300,unique,d2-k0210,s06,yes,Nadia Frithov,loosehead prop,none,L1,,,model,no
+169,d2-0986,lookalike,d2-k0689,c10,yes,Lullaby for Glendara,David Bowie,none,L2,d2-k0688,new,model,no
+170,d2-0397,unique,d2-k0277,s08,yes,Elin Bexic,Denzel Washington,none,L1,,,model,no
+171,d2-1075,other,d2-k0775,s08,yes,Jonas Karnard,Tom Hanks,none,L2,,,model,no
+172,d2-0304,old,d2-k0213,s07,yes,Iskaro Player,Apple,same,L2,,,model,no
+173,d2-0957,old,d2-k0670,c10,yes,Prelude for Corvello,Leonard Cohen,same,L1,,,model,no
+174,d2-0148,unique,d2-k0103,s03,yes,Dulvgard,Seattle,none,L1,,,model,no
+175,d2-0472,old,d2-k0330,s10,yes,Selkora Logistics,Estee Lauder,different,L2,,,model,no
+176,d2-0533,lookalike,d2-k0372,c01,yes,Idris Brinund,Casablanca,none,L2,d2-k0371,new,copied,no
+177,d2-0484,old,d2-k0338,s10,yes,Brynane Labs,Sheryl Sandberg,different,L1,,,model,no
+178,d2-1017,other,d2-k0717,c02,yes,Lutharo Collective,Bangkok,none,L2,,,model,no
+179,d2-0097,unique,d2-k0067,s02,yes,Caldara Works,Casablanca,none,L1,,,model,no
+180,d2-0375,old,d2-k0262,s08,yes,Carmen Brynund,Nelson Mandela,different,L2,,,model,no
+181,d2-0222,old,d2-k0155,s05,yes,Nadia Varnic,triathlon,different,L2,,,model,no
+182,d2-0103,lookalike,d2-k0072,s03,yes,Harvania,Rome,none,L2,d2-k0071,none,copied,no
+183,d2-0948,unique,d2-k0663,c09,yes,Rondello Collective,Ingvar Kamprad,none,L2,,,model,no
+184,d2-0925,old,d2-k0647,c09,yes,Maldane Group,Larry Ellison,same,L2,,,model,no
+185,d2-1081,other,d2-k0781,c05,yes,Greta Gildsen,Jainism,none,L2,,,model,no
+186,d2-0739,lookalike,d2-k0516,c05,yes,Andre Wolver,Druidry,none,L1,d2-k0515,none,model,no
+187,d2-0157,old,d2-k0110,s04,yes,Irene Ardqvist,Romania,different,L1,,,model,no
+188,d2-0192,lookalike,d2-k0133,s04,yes,Dario Skeldesh,Morocco,none,L2,d2-k0132,none,model,no
+189,d2-1194,other,d2-k0894,c01,yes,Cyrus Orvith,Seville,none,L1,,,model,no
+190,d2-0754,old,d2-k0528,c06,yes,Selma Merric,Romanian,same,L1,,,model,no
+191,d2-0381,old,d2-k0266,s08,yes,Mira Nolden,Shah Rukh Khan,same,L2,,,model,no
+192,d2-1014,other,d2-k0714,s08,yes,Felix Caldesh,Ellen DeGeneres,none,L1,,,model,no
+193,d2-0267,new,d2-k0186,s06,yes,Anton Morvstrand,loosehead prop,different,L2,,,model,no
+194,d2-0962,lookalike,d2-k0673,c10,yes,Reverie for Ardaro,Adele,none,L1,d2-k0672,none,copied,no
+195,d2-0034,old,d2-k0023,s01,yes,Mateo Merric,Toronto,same,L1,,,model,no
+196,d2-0019,old,d2-k0013,s01,yes,Lars Pellberg,Taipei,same,L2,,,model,no
+197,d2-0872,old,d2-k0610,c08,yes,Soren Dulvqvist,Reuters,same,L1,,,model,no
+198,d2-1162,other,d2-k0862,s03,yes,Dravenia,Glasgow,none,L2,,,model,no
+199,d2-0616,old,d2-k0431,c03,yes,Ballad for Jorvaro,Croatia,different,L2,,,model,no
+200,d2-1230,other,d2-k0930,s02,yes,Maldane Group,Dublin,none,L2,,,model,no
+201,d2-0584,old,d2-k0408,c02,yes,Breckora Works,Rome,different,L2,,,model,no
+202,d2-0633,lookalike,d2-k0442,c03,yes,Ballad for Tolvora,New Zealand,none,L1,d2-k0441,none,copied,no
+203,d2-0131,old,d2-k0091,s03,yes,Dravania,Havana,same,L1,,,model,no
+204,d2-1218,other,d2-k0918,s04,yes,Dalia Heskell,Italy,none,L1,,,model,no
+205,d2-0878,old,d2-k0614,c08,yes,Lucas Harvic,Michelin,different,L2,,,model,no
+206,d2-0297,unique,d2-k0207,s06,yes,Anya Brinstrand,goal defence,none,L2,,,model,no
+207,d2-0537,old,d2-k0375,c01,yes,Arlo Elvander,Karachi,different,L2,,,model,no
+208,d2-1248,other,d2-k0948,c03,yes,Anthem for Dulvenna,Vietnam,none,L2,,,model,no
+209,d2-0596,unique,d2-k0416,c02,yes,Brinello Works,Havana,none,L1,,,model,no
+210,d2-0251,old,d2-k0176,s06,yes,Soren Fenner,goal shooter,same,L2,,,model,no
+211,d2-0200,unique,d2-k0140,s04,yes,Jorin Morvard,Nigeria,none,L1,,,model,no
+212,d2-0734,old,d2-k0513,c05,yes,Edda Garvesh,Christianity,same,L1,,,model,no
+213,d2-0243,old,d2-k0169,s05,yes,Jonas Garvell,triathlon,same,L1,,,model,no
+214,d2-0827,lookalike,d2-k0578,c07,yes,Tessa Brynberg,Harvard University,none,L1,d2-k0577,none,copied,no
+215,d2-1184,other,d2-k0884,c08,yes,Sofia Morvov,Unilever,none,L1,,,model,no
+216,d2-0516,old,d2-k0361,c01,yes,Irene Elvund,Helsinki,same,L1,,,model,no
+217,d2-1132,other,d2-k0832,c09,yes,Neskara Dynamics,Soichiro Honda,none,L2,,,model,no
+218,d2-0197,unique,d2-k0137,s04,yes,Noor Rellander,Sweden,none,L2,,,model,no
+219,d2-0116,old,d2-k0081,s03,yes,Grevaria,Casablanca,different,L2,,,model,no
+220,d2-1143,other,d2-k0843,c10,yes,Prelude for Neskenna,Umm Kulthum,none,L2,,,model,no
+221,d2-0518,lookalike,d2-k0362,c01,yes,Tessa Kaldith,Addis Ababa,none,L2,d2-k0361,new,model,no
+222,d2-0936,lookalike,d2-k0654,c09,yes,Holvello Collective,Satya Nadella,none,L2,d2-k0653,none,copied,no
+223,d2-0529,new,d2-k0369,c01,yes,Lina Fennic,Melbourne,same,L2,,,copied,no
+224,d2-0833,lookalike,d2-k0582,c07,yes,Carmen Holvov,Cairo University,none,L2,d2-k0581,old,model,no
+225,d2-0336,lookalike,d2-k0234,s07,yes,Eldane Kernel,Hewlett-Packard,none,L1,d2-k0233,old,model,no
+226,d2-0784,old,d2-k0548,c06,yes,Mina Umbrer,Bengali,different,L2,,,model,no
+227,d2-0335,new,d2-k0233,s07,yes,Kestenna Simulator,Google,different,L2,,,model,no
+228,d2-0834,old,d2-k0583,c07,yes,Priya Jassith,University of Tokyo,different,L2,,,model,no
+229,d2-0722,old,d2-k0505,c05,yes,Freya Calthstrand,Shinto,different,L2,,,model,no
+230,d2-0525,old,d2-k0367,c01,yes,Oskar Vandard,Chicago,same,L2,,,model,no
+231,d2-1067,other,d2-k0767,s08,yes,Oskar Sarner,Yuri Gagarin,none,L1,,,model,no
+232,d2-0681,old,d2-k0476,c04,yes,Zellenia,South America,same,L2,,,model,no
+233,d2-0001,old,d2-k0001,s01,yes,Mina Tolvqvist,Rome,different,L2,,,model,no
+234,d2-1163,other,d2-k0863,s03,yes,Hurvland,Copenhagen,none,L2,,,model,no
+235,d2-0895,lookalike,d2-k0625,c08,yes,Kasper Oskell,Ericsson,none,L2,d2-k0624,old,model,no
+236,d2-0899,unique,d2-k0629,c08,yes,Dalia Heskell,Siemens,none,L1,,,model,no
+237,d2-1026,other,d2-k0726,c02,yes,Iveskaro Dynamics,Seville,none,L2,,,model,no
+238,d2-0465,lookalike,d2-k0325,s10,yes,Vandique Works,Jensen Huang,none,L2,d2-k0324,none,copied,no
+239,d2-1178,other,d2-k0878,s04,yes,Noor Trevesh,Iran,none,L2,,,model,no
+240,d2-0119,old,d2-k0083,s03,yes,Zeldenia,Oslo,same,L2,,,model,no
+241,d2-0663,old,d2-k0464,c04,yes,Laskaria,Asia,different,L1,,,model,no
+242,d2-1015,other,d2-k0715,s10,yes,Caldara Works,Larry Ellison,none,L2,,,model,no
+243,d2-0269,old,d2-k0188,s06,yes,Cyrus Wolvander,running back,different,L2,,,model,no
+244,d2-0158,new,d2-k0110,s04,yes,Irene Ardqvist,Mongolia,different,L2,,,model,no
+245,d2-1206,other,d2-k0906,s08,yes,Hugo Quorberg,Nelson Mandela,none,L1,,,model,no
+246,d2-0788,new,d2-k0550,c06,yes,Soren Holvith,French,same,L2,,,copied,no
+247,d2-0428,old,d2-k0299,s09,yes,The Almanac of Wendora,Jane Austen,different,L2,,,model,no
+248,d2-0382,new,d2-k0266,s08,yes,Mira Nolden,Tom Hanks,same,L2,,,copied,no
+249,d2-1135,other,d2-k0835,c09,yes,Dravane Trading,Sheryl Sandberg,none,L2,,,model,no
+250,d2-0221,lookalike,d2-k0154,s05,yes,Noor Selkith,cycling,none,L1,d2-k0153,new,model,no
+251,d2-0231,old,d2-k0161,s05,yes,Bruno Selksen,darts,different,L2,,,model,no
+252,d2-0889,lookalike,d2-k0621,c08,yes,Henrik Elvard,Lego,none,L2,d2-k0620,old,copied,no
+253,d2-0915,lookalike,d2-k0640,c09,yes,Lornaro Works,Susan Wojcicki,none,L2,d2-k0639,none,copied,no
+254,d2-0590,old,d2-k0412,c02,yes,Quenello Foundry,Miami,same,L2,,,model,no
+255,d2-0090,old,d2-k0062,s02,yes,Wendora Collective,Lagos,same,L2,,,model,no
+256,d2-0690,old,d2-k0482,c04,yes,Vandovia,Africa,same,L2,,,model,no
+257,d2-0553,lookalike,d2-k0387,c02,yes,Calthique Systems,Seville,none,L2,d2-k0386,none,model,no
+258,d2-0069,old,d2-k0048,s02,yes,Dornenna Group,Toronto,same,L2,,,model,no
+259,d2-0860,old,d2-k0602,c08,yes,Mira Ardund,Toyota,different,L1,,,model,no
+260,d2-0665,lookalike,d2-k0465,c04,yes,Bexuria,Europe,none,L2,d2-k0464,new,copied,no
+261,d2-0965,lookalike,d2-k0675,c10,yes,Reverie for Wythique,Beyonce,none,L1,d2-k0674,none,model,no
+262,d2-0735,new,d2-k0513,c05,yes,Edda Garvesh,Mandaeism,same,L1,,,copied,no
+263,d2-1032,other,d2-k0732,c04,yes,Elvland,Africa,none,L2,,,model,no
+264,d2-0773,new,d2-k0540,c06,yes,Tobias Noldqvist,Hindi,different,L2,,,model,no
+265,d2-0581,old,d2-k0406,c02,yes,Neskara Dynamics,Melbourne,different,L1,,,model,no
+266,d2-0489,lookalike,d2-k0341,s10,yes,Haldaro Trading,Elon Musk,none,L1,d2-k0340,new,model,no
+267,d2-0436,lookalike,d2-k0304,s09,yes,The Orphan of Elvique,Wole Soyinka,none,L2,d2-k0303,none,copied,no
+268,d2-0434,old,d2-k0303,s09,yes,The Weaver of Trevara,Isaac Asimov,different,L1,,,model,no
+269,d2-0172,old,d2-k0120,s04,yes,Irene Wendesh,Nigeria,same,L2,,,model,no
+270,d2-0881,old,d2-k0616,c08,yes,Carmen Jassander,Walmart,same,L2,,,model,no
+271,d2-0354,old,d2-k0248,s08,yes,Carmen Kestsen,Kofi Annan,same,L1,,,model,no
+272,d2-0627,lookalike,d2-k0438,c03,yes,Overture for Elvique,Ghana,none,L2,d2-k0437,none,model,no
+273,d2-0710,old,d2-k0497,c05,yes,Andre Ardic,Rastafari,same,L1,,,model,no
+274,d2-1076,other,d2-k0776,c01,yes,Soren Tolvic,Havana,none,L1,,,model,no
+275,d2-0407,old,d2-k0285,s09,yes,The Bridge of Yorvaro,Marcel Proust,same,L2,,,model,no
+276,d2-1021,other,d2-k0721,s10,yes,Ardaro Trading,Satya Nadella,none,L1,,,model,no
+277,d2-1077,other,d2-k0777,s01,yes,Mateo Narvard,Beijing,none,L1,,,model,no
+278,d2-0843,old,d2-k0589,c07,yes,Hugo Quorberg,Charles University,different,L1,,,model,no
+279,d2-0127,lookalike,d2-k0088,s03,yes,Vandania,Dublin,none,L1,d2-k0087,none,copied,no
+280,d2-0270,new,d2-k0188,s06,yes,Cyrus Wolvander,placekicker,different,L1,,,model,no
+281,d2-0111,new,d2-k0077,s03,yes,Skeldesia,Karachi,different,L1,,,model,no
+282,d2-0743,old,d2-k0519,c05,yes,Noor Trevesh,Buddhism,different,L2,,,model,no
+283,d2-1225,other,d2-k0925,s10,yes,Iskenna Group,Ted Turner,none,L1,,,model,no
+284,d2-1185,other,d2-k0885,c01,yes,Pavel Laskow,Bangkok,none,L1,,,model,no
+285,d2-1048,other,d2-k0748,c06,yes,Clara Holvith,French,none,L2,,,model,no
+286,d2-0015,lookalike,d2-k0010,s01,yes,Irene Dravberg,Glasgow,none,L1,d2-k0009,none,model,no
+287,d2-0742,lookalike,d2-k0518,c05,yes,Lina Thessard,Rastafari,none,L2,d2-k0517,old,copied,no
+288,d2-0610,old,d2-k0427,c03,yes,Fanfare for Ulvaro,Poland,different,L2,,,model,no
+289,d2-0440,old,d2-k0307,s09,yes,The Glassblower of Brinessa,Jane Austen,same,L2,,,model,no
+290,d2-1223,other,d2-k0923,c01,yes,Hana Yeldic,Copenhagen,none,L2,,,model,no
+291,d2-0072,old,d2-k0050,s02,yes,Raskora Labs,Munich,different,L1,,,model,no
+292,d2-1005,other,d2-k0705,s08,yes,Elin Kreldell,Desmond Tutu,none,L2,,,model,no
+293,d2-1020,other,d2-k0720,c02,yes,Karnara Collective,Casablanca,none,L1,,,model,no
+294,d2-0953,lookalike,d2-k0667,c10,yes,Reverie for Umbrane,Bob Marley,none,L1,d2-k0666,old,model,no
+295,d2-0355,new,d2-k0248,s08,yes,Carmen Kestsen,Malala Yousafzai,same,L1,,,copied,no
+296,d2-1250,other,d2-k0950,c03,yes,Elegy for Tolvessa,Romania,none,L2,,,model,no
+297,d2-1168,other,d2-k0868,s03,yes,Zellenia,Karachi,none,L1,,,model,no
+298,d2-0565,lookalike,d2-k0395,c02,yes,Tolvique Trading,Lima,none,L2,d2-k0394,old,copied,no
+299,d2-0242,lookalike,d2-k0168,s05,yes,Andre Noldith,cycling,none,L2,d2-k0167,none,model,no
+300,d2-0781,old,d2-k0546,c06,yes,Dalia Bexic,Swedish,same,L1,,,model,no
+301,d2-1208,other,d2-k0908,s04,yes,Elin Orver,Romania,none,L1,,,model,no
+302,d2-0290,old,d2-k0202,s06,yes,Priya Yeldund,goalkeeper,same,L1,,,model,no
+303,d2-0534,old,d2-k0373,c01,yes,Yara Hurvov,Barcelona,different,L2,,,model,no
+304,d2-0426,new,d2-k0297,s09,yes,The Atlas of Heskique,Pablo Neruda,different,L1,,,model,no
+305,d2-0774,lookalike,d2-k0541,c06,yes,Mira Kreldqvist,Arabic,none,L1,d2-k0540,none,model,no
+306,d2-0628,old,d2-k0439,c03,yes,Prelude for Neskenna,Egypt,same,L1,,,model,no
+307,d2-1195,other,d2-k0895,s01,yes,Soren Holvith,Oslo,none,L1,,,model,no
+308,d2-1086,other,d2-k0786,s01,yes,Carmen Kestsen,Casablanca,none,L2,,,model,no
+309,d2-1121,other,d2-k0821,s01,yes,Silas Quistic,Glasgow,none,L1,,,model,no
+310,d2-0404,old,d2-k0283,s09,yes,The Cartographer of Farnara,Anton Chekhov,different,L1,,,model,no
+311,d2-1243,other,d2-k0943,c03,yes,Lullaby for Selkaro,Poland,none,L1,,,model,no
+312,d2-1042,other,d2-k0742,c04,yes,Hurvistan,Oceania,none,L1,,,model,no
+313,d2-0084,old,d2-k0058,s02,yes,Lutharo Collective,Tokyo,same,L1,,,model,no
+314,d2-0342,lookalike,d2-k0238,s07,yes,Elvaro Planner,Autodesk,none,L1,d2-k0237,none,copied,no
+315,d2-0556,lookalike,d2-k0389,c02,yes,Prydessa Logistics,Glasgow,none,L1,d2-k0388,none,model,no
+316,d2-0950,unique,d2-k0665,c09,yes,Kestique Industries,Mary Barra,none,L1,,,model,no
+317,d2-0307,old,d2-k0215,s07,yes,Pellenna Simulator,Rockstar Games,same,L2,,,model,no
+318,d2-1188,other,d2-k0888,c07,yes,Tobias Noldqvist,Heidelberg University,none,L1,,,model,no
+319,d2-0409,lookalike,d2-k0286,s09,yes,The Lighthouse of Zellenna,Marcel Proust,none,L2,d2-k0285,old,copied,no
+320,d2-1147,other,d2-k0847,c10,yes,Overture for Velara,Ryuichi Sakamoto,none,L1,,,model,no
+321,d2-0479,new,d2-k0334,s10,yes,Jorvora Trading,Sheryl Sandberg,different,L1,,,model,no
+322,d2-0423,new,d2-k0295,s09,yes,The Clockmaker of Orvaro,Isabel Allende,different,L2,,,model,no
+323,d2-0443,old,d2-k0309,s09,yes,The Archive of Ildenna,Isabel Allende,different,L2,,,model,no
+324,d2-0910,old,d2-k0637,c09,yes,Ardenna Instruments,Ginni Rometty,same,L1,,,model,no
+325,d2-1124,other,d2-k0824,c08,yes,Oskar Vandard,Infosys,none,L2,,,model,no
+326,d2-1008,other,d2-k0708,c07,yes,Lina Selkund,University of Cambridge,none,L2,,,model,no
+327,d2-1189,other,d2-k0889,s04,yes,Marek Varner,Ethiopia,none,L1,,,model,no
+328,d2-0236,lookalike,d2-k0164,s05,yes,Anya Draven,judo,none,L2,d2-k0163,none,copied,no
+329,d2-0363,old,d2-k0254,s08,yes,Selma Quenard,Meryl Streep,same,L1,,,model,no
+330,d2-0348,unique,d2-k0243,s07,yes,Kestane Workbench,Apple,none,L2,,,model,no
+331,d2-0160,old,d2-k0112,s04,yes,Runa Trevow,Belgium,same,L1,,,model,no
+332,d2-0435,new,d2-k0303,s09,yes,The Weaver of Trevara,Franz Kafka,different,L2,,,model,no
+333,d2-0020,new,d2-k0013,s01,yes,Lars Pellberg,Bangkok,same,L2,,,copied,no
+334,d2-1210,other,d2-k0910,c06,yes,Yara Skeldberg,Finnish,none,L2,,,model,no
+335,d2-0583,lookalike,d2-k0407,c02,yes,Oskenna Foundry,London,none,L2,d2-k0406,none,model,no
+336,d2-0366,old,d2-k0256,s08,yes,Lucas Holvesh,Ellen DeGeneres,same,L2,,,model,no
+337,d2-0702,new,d2-k0491,c05,yes,Jorin Quenard,Islam,same,L2,,,copied,no
+338,d2-0606,lookalike,d2-k0424,c03,yes,Waltz for Calthora,Ethiopia,none,L2,d2-k0423,new,copied,no
+339,d2-0928,old,d2-k0649,c09,yes,Hurvenna Dynamics,Warren Buffett,same,L1,,,model,no
+340,d2-0286,lookalike,d2-k0199,s06,yes,Hugo Selkqvist,flanker,none,L1,d2-k0198,new,model,no
+341,d2-1099,other,d2-k0799,c02,yes,Gildaro Instruments,Dublin,none,L1,,,model,no
+342,d2-0481,old,d2-k0336,s10,yes,Ildane Ventures,Mukesh Ambani,same,L1,,,model,no
+343,d2-0299,unique,d2-k0209,s06,yes,Mina Merren,setter,none,L1,,,model,no
+344,d2-1241,other,d2-k0941,c03,yes,Serenade for Yeldello,Egypt,none,L1,,,model,no
+345,d2-0748,unique,d2-k0523,c05,yes,Tobias Yeldow,Judaism,none,L2,,,model,no
+346,d2-0010,old,d2-k0007,s01,yes,Livia Selkov,Chicago,same,L1,,,model,no
+347,d2-0854,old,d2-k0598,c08,yes,Zara Elvqvist,General Electric,same,L2,,,model,no
+348,d2-1177,other,d2-k0877,c06,yes,Jonas Varnell,Amharic,none,L1,,,model,no
+349,d2-0495,lookalike,d2-k0345,s10,yes,Zornessa Cooperative,Jack Dorsey,none,L2,d2-k0344,none,copied,no
+350,d2-0287,old,d2-k0200,s06,yes,Jorin Krelddal,scrum-half,different,L2,,,model,no
+351,d2-0109,lookalike,d2-k0076,s03,yes,Frithania,Glasgow,none,L2,d2-k0075,old,copied,no
+352,d2-0789,lookalike,d2-k0551,c06,yes,Marek Jorvov,French,none,L1,d2-k0550,new,model,no
+353,d2-0913,old,d2-k0639,c09,yes,Merrora Partners,Satya Nadella,different,L1,,,model,no
+354,d2-1043,other,d2-k0743,s05,yes,Pavel Zeldander,alpine skiing,none,L2,,,model,no
+355,d2-0087,old,d2-k0060,s02,yes,Eldenna Group,Chicago,same,L1,,,model,no
+356,d2-1102,other,d2-k0802,c02,yes,Zellara Group,Rome,none,L2,,,model,no
+357,d2-0615,lookalike,d2-k0430,c03,yes,Anthem for Fennara,Denmark,none,L2,d2-k0429,new,copied,no
+358,d2-0369,old,d2-k0258,s08,yes,Rolf Ivesken,Tom Hanks,same,L2,,,model,no
+359,d2-0916,old,d2-k0641,c09,yes,Holvello Instruments,Mukesh Ambani,same,L1,,,model,no
+360,d2-0978,old,d2-k0684,c10,yes,Nocturne for Dulvique,Patti Smith,same,L2,,,model,no
+361,d2-1200,other,d2-k0900,c01,yes,Ingrid Wythen,Vienna,none,L1,,,model,no
+362,d2-0586,lookalike,d2-k0409,c02,yes,Ulvaro Dynamics,Boston,none,L1,d2-k0408,new,copied,no
+363,d2-0228,old,d2-k0159,s05,yes,Kian Ferrith,handball,different,L2,,,model,no
+364,d2-0842,lookalike,d2-k0588,c07,yes,Silas Skelder,University of Toronto,none,L2,d2-k0587,none,copied,no
+365,d2-0312,lookalike,d2-k0218,s07,yes,Iskenna Framework,Toshiba,none,L1,d2-k0217,new,copied,no
+366,d2-1137,other,d2-k0837,s10,yes,Breckora Works,Jamie Dimon,none,L2,,,model,no
+367,d2-0107,old,d2-k0075,s03,yes,Ardovia,Glasgow,same,L2,,,model,no
+368,d2-0822,old,d2-k0575,c07,yes,Noor Garvic,University of Sydney,same,L1,,,model,no
+369,d2-0649,unique,d2-k0454,c03,yes,Reverie for Quenora,Denmark,none,L1,,,model,no
+370,d2-0828,old,d2-k0579,c07,yes,Tessa Wythund,Cornell University,same,L2,,,model,no
+371,d2-0674,lookalike,d2-k0471,c04,yes,Bexovia,North America,none,L2,d2-k0470,none,model,no
+372,d2-0156,lookalike,d2-k0109,s04,yes,Ingrid Haldov,Peru,none,L1,d2-k0108,new,copied,no
+373,d2-0947,unique,d2-k0662,c09,yes,Zornaro Instruments,Bob Iger,none,L2,,,model,no
+374,d2-1173,other,d2-k0873,c07,yes,Soren Ivesken,Seoul National University,none,L2,,,model,no
+375,d2-0143,old,d2-k0099,s03,yes,Prydandia,Munich,different,L1,,,model,no
+376,d2-0193,old,d2-k0134,s04,yes,Kasper Garvith,Poland,same,L2,,,model,no
+377,d2-0696,unique,d2-k0486,c04,yes,Umbrgard,Oceania,none,L1,,,model,no
+378,d2-0293,old,d2-k0204,s06,yes,Andre Vosker,first baseman,different,L1,,,model,no
+379,d2-0896,unique,d2-k0626,c08,yes,Pavel Glender,Bosch,none,L1,,,model,no
+380,d2-1233,other,d2-k0933,s02,yes,Yorvello Labs,Boston,none,L1,,,model,no
+381,d2-1126,other,d2-k0826,s06,yes,Yara Hurvov,shortstop,none,L2,,,model,no
+382,d2-0224,lookalike,d2-k0156,s05,yes,Soren Heskow,taekwondo,none,L2,d2-k0155,none,copied,no
+383,d2-0028,old,d2-k0019,s01,yes,Arlo Iskqvist,Lima,different,L1,,,model,no
+384,d2-0595,lookalike,d2-k0415,c02,yes,Yarraro Industries,Boston,none,L2,d2-k0414,new,model,no
+385,d2-0619,old,d2-k0433,c03,yes,Overture for Sarnora,Israel,same,L2,,,model,no
+386,d2-0706,lookalike,d2-k0494,c05,yes,Mateo Junden,Druidry,none,L2,d2-k0493,old,model,no
+387,d2-0306,lookalike,d2-k0214,s07,yes,Rondora Navigator,Red Hat,none,L2,d2-k0213,new,model,no
+388,d2-0204,old,d2-k0143,s05,yes,Amara Selkander,chess,same,L1,,,model,no
+389,d2-0378,old,d2-k0264,s08,yes,Sofia Tolver,Justin Trudeau,different,L1,,,model,no
+390,d2-1024,other,d2-k0724,s10,yes,Laskaro Foundry,Sam Walton,none,L2,,,model,no
+391,d2-1100,other,d2-k0800,c09,yes,Ildenna Ventures,Jeff Bezos,none,L2,,,model,no
+392,d2-0054,old,d2-k0038,s02,yes,Iveskaro Dynamics,Athens,different,L2,,,model,no
+393,d2-0244,new,d2-k0169,s05,yes,Jonas Garvell,equestrianism,same,L1,,,copied,no
+394,d2-0503,lookalike,d2-k0352,c01,yes,Nadia Prydstrand,Havana,none,L1,d2-k0351,none,copied,no
+395,d2-1182,other,d2-k0882,c07,yes,Edda Garvesh,Kyoto University,none,L2,,,model,no
+396,d2-0572,old,d2-k0400,c02,yes,Gildara Industries,Taipei,different,L1,,,model,no
+397,d2-0144,new,d2-k0099,s03,yes,Prydandia,Havana,different,L2,,,model,no
+398,d2-0203,lookalike,d2-k0142,s05,yes,Noor Narvith,darts,none,L2,d2-k0141,old,copied,no
+399,d2-0661,new,d2-k0462,c04,yes,Narvavia,Africa,same,L1,,,copied,no
+400,d2-0066,old,d2-k0046,s02,yes,Vandara Partners,Rome,same,L1,,,model,no
+401,d2-0648,unique,d2-k0453,c03,yes,Serenade for Kestessa,Jordan,none,L1,,,model,no
+402,d2-0081,old,d2-k0056,s02,yes,Ormique Dynamics,Nairobi,different,L2,,,model,no
+403,d2-1150,other,d2-k0850,c10,yes,Lullaby for Breckane,Bob Marley,none,L1,,,model,no
+404,d2-0055,new,d2-k0038,s02,yes,Iveskaro Dynamics,London,different,L1,,,model,no
+405,d2-0275,old,d2-k0192,s06,yes,Noor Umbrstrand,defenceman,same,L1,,,model,no
+406,d2-0659,lookalike,d2-k0461,c04,yes,Orvenia,North America,none,L2,d2-k0460,none,copied,no
+407,d2-0793,old,d2-k0554,c06,yes,Pavel Laskow,Urdu,same,L2,,,model,no
+408,d2-0917,new,d2-k0641,c09,yes,Holvello Instruments,Brian Chesky,same,L1,,,copied,no
+409,d2-0668,lookalike,d2-k0467,c04,yes,Neskesia,Europe,none,L2,d2-k0466,none,model,no
+410,d2-0442,lookalike,d2-k0308,s09,yes,The Embers of Trevara,Arundhati Roy,none,L1,d2-k0307,none,model,no
+411,d2-0033,lookalike,d2-k0022,s01,yes,Kian Rasksen,Stockholm,none,L1,d2-k0021,old,copied,no
+412,d2-1061,other,d2-k0761,c05,yes,Nadia Varnic,Shinto,none,L1,,,model,no
+413,d2-0082,new,d2-k0056,s02,yes,Ormique Dynamics,Taipei,different,L1,,,model,no
+414,d2-0237,old,d2-k0165,s05,yes,Maya Raskund,golf,same,L2,,,model,no
+415,d2-0744,new,d2-k0519,c05,yes,Noor Trevesh,Caodaism,different,L1,,,model,no
+416,d2-1112,other,d2-k0812,c09,yes,Brynane Labs,Warren Buffett,none,L2,,,model,no
+417,d2-0819,old,d2-k0573,c07,yes,Ingrid Wythen,Sorbonne University,different,L1,,,model,no
+418,d2-0825,old,d2-k0577,c07,yes,Henrik Dravberg,Yale University,same,L1,,,model,no
+419,d2-1085,other,d2-k0785,c07,yes,Sofia Tolver,Jagiellonian University,none,L1,,,model,no
+420,d2-1053,other,d2-k0753,c07,yes,Freya Ardard,Peking University,none,L1,,,model,no
+421,d2-1165,other,d2-k0865,s03,yes,Dornaria,Dublin,none,L1,,,model,no
+422,d2-1172,other,d2-k0872,s01,yes,Andre Ardic,Amsterdam,none,L1,,,model,no
+423,d2-1224,other,d2-k0924,s02,yes,Ardenna Instruments,Miami,none,L1,,,model,no
+424,d2-0384,old,d2-k0268,s08,yes,Selma Caldstrand,Keanu Reeves,same,L2,,,model,no
+425,d2-0132,new,d2-k0091,s03,yes,Dravania,Seville,same,L1,,,copied,no
+426,d2-0715,lookalike,d2-k0500,c05,yes,Tomas Umbrith,Buddhism,none,L1,d2-k0499,none,copied,no
+427,d2-0349,unique,d2-k0244,s07,yes,Neskara Toolkit,Epic Games,none,L1,,,model,no
+428,d2-0803,lookalike,d2-k0562,c07,yes,Edda Umbrsen,Heidelberg University,none,L1,d2-k0561,new,model,no
+429,d2-0126,new,d2-k0087,s03,yes,Calthheim,Miami,same,L1,,,copied,no
+430,d2-0613,old,d2-k0429,c03,yes,Overture for Kelvique,Italy,same,L2,,,model,no
+431,d2-0814,new,d2-k0569,c07,yes,Jorin Garvic,Columbia University,same,L2,,,copied,no
+432,d2-0171,lookalike,d2-k0119,s04,yes,Lina Laskqvist,Finland,none,L2,d2-k0118,none,copied,no
+433,d2-0994,new,d2-k0694,c10,yes,Reverie for Elvessa,Louis Armstrong,same,L2,,,copied,no
+434,d2-0227,lookalike,d2-k0158,s05,yes,Hana Brinqvist,weightlifting,none,L1,d2-k0157,old,copied,no
+435,d2-0914,new,d2-k0639,c09,yes,Merrora Partners,Soichiro Honda,different,L2,,,model,no
+436,d2-0451,old,d2-k0316,s10,yes,Glendenna Trading,Steve Jobs,same,L1,,,model,no
+437,d2-0194,new,d2-k0134,s04,yes,Kasper Garvith,Kenya,same,L2,,,copied,no
+438,d2-0153,lookalike,d2-k0107,s04,yes,Lina Luthqvist,Jordan,none,L2,d2-k0106,none,model,no
+439,d2-0441,new,d2-k0307,s09,yes,The Glassblower of Brinessa,Gabriel Garcia Marquez,same,L2,,,copied,no
+440,d2-0205,new,d2-k0143,s05,yes,Amara Selkander,bobsleigh,same,L1,,,copied,no
+441,d2-0760,old,d2-k0532,c06,yes,Runa Garvsen,Persian,different,L2,,,model,no
+442,d2-0609,lookalike,d2-k0426,c03,yes,Prelude for Morvique,Peru,none,L2,d2-k0425,old,model,no
+443,d2-0373,new,d2-k0260,s08,yes,Anton Paskic,Priyanka Chopra,same,L1,,,copied,no
+444,d2-1116,other,d2-k0816,c06,yes,Mina Elvic,Dutch,none,L1,,,model,no
+445,d2-0857,old,d2-k0600,c08,yes,Pavel Voskith,Barclays,different,L1,,,model,no
+446,d2-0794,new,d2-k0554,c06,yes,Pavel Laskow,Polish,same,L2,,,copied,no
+447,d2-0263,old,d2-k0184,s06,yes,Mateo Narvard,sweeper,different,L1,,,model,no
+448,d2-0181,old,d2-k0126,s04,yes,Felix Oskith,Austria,different,L2,,,model,no
+449,d2-0980,lookalike,d2-k0685,c10,yes,Nocturne for Prydane,Gilberto Gil,none,L2,d2-k0684,none,copied,no
+450,d2-0546,unique,d2-k0381,c01,yes,Selma Iskic,Lima,none,L2,,,model,no
+451,d2-0940,old,d2-k0657,c09,yes,Yorvello Labs,Jack Dorsey,different,L2,,,model,no
+452,d2-0709,lookalike,d2-k0496,c05,yes,Dalia Iveskstrand,Taoism,none,L2,d2-k0495,none,copied,no
+453,d2-0515,lookalike,d2-k0360,c01,yes,Tobias Dreskow,Athens,none,L1,d2-k0359,old,copied,no
+454,d2-0680,lookalike,d2-k0475,c04,yes,Vandmark,Asia,none,L2,d2-k0474,old,model,no
+455,d2-0919,old,d2-k0643,c09,yes,Iskenna Group,Mark Zuckerberg,different,L1,,,model,no
+456,d2-0622,old,d2-k0435,c03,yes,Nocturne for Mirrara,Norway,different,L1,,,model,no
+457,d2-0124,lookalike,d2-k0086,s03,yes,Iskinia,Nairobi,none,L1,d2-k0085,new,model,no
+458,d2-0578,old,d2-k0404,c02,yes,Heskello Trading,Copenhagen,same,L1,,,model,no
+459,d2-0043,old,d2-k0029,s01,yes,Idris Yeldsen,Addis Ababa,different,L1,,,model,no
+460,d2-0250,unique,d2-k0175,s05,yes,Stefan Iskund,squash,none,L1,,,model,no
+461,d2-0016,old,d2-k0011,s01,yes,Livia Corvander,Vienna,different,L2,,,model,no
+462,d2-0992,lookalike,d2-k0693,c10,yes,Serenade for Sarnaro,Bob Dylan,none,L2,d2-k0692,none,model,no
+463,d2-0413,old,d2-k0289,s09,yes,The Beekeeper of Heskessa,Wole Soyinka,same,L1,,,model,no
+464,d2-0695,lookalike,d2-k0485,c04,yes,Aldresia,Antarctica,none,L2,d2-k0484,old,copied,no
+465,d2-0512,lookalike,d2-k0358,c01,yes,Freya Breckberg,Vienna,none,L1,d2-k0357,new,model,no
+466,d2-0571,lookalike,d2-k0399,c02,yes,Jundaro Collective,Barcelona,none,L2,d2-k0398,old,copied,no
+467,d2-0150,unique,d2-k0105,s03,yes,Karnandia,Addis Ababa,none,L2,,,model,no
+468,d2-0295,lookalike,d2-k0205,s06,yes,Ingrid Morvund,first baseman,none,L2,d2-k0204,old,model,no
+469,d2-0921,lookalike,d2-k0644,c09,yes,Yarraro Cooperative,Elon Musk,none,L2,d2-k0643,none,model,no
+470,d2-0716,old,d2-k0501,c05,yes,Idris Kaldesh,Zoroastrianism,same,L2,,,model,no
+471,d2-0713,old,d2-k0499,c05,yes,Tobias Dornsen,Sikhism,same,L1,,,model,no
+472,d2-0972,old,d2-k0680,c10,yes,Overture for Orvara,Bruce Springsteen,different,L1,,,model,no
+473,d2-0809,lookalike,d2-k0566,c07,yes,Livia Jassard,University of Salamanca,none,L2,d2-k0565,none,model,no
+474,d2-0386,lookalike,d2-k0269,s08,yes,Viktor Iskic,Keanu Reeves,none,L2,d2-k0268,old,model,no
+475,d2-0907,old,d2-k0635,c09,yes,Kaldara Ventures,Reed Hastings,different,L1,,,model,no
+476,d2-0210,old,d2-k0147,s05,yes,Oskar Sarner,sailing,different,L1,,,model,no
+477,d2-0981,old,d2-k0686,c10,yes,Lullaby for Frithara,Umm Kulthum,different,L2,,,model,no
+478,d2-0865,lookalike,d2-k0605,c08,yes,Tobias Draven,Volkswagen,none,L2,d2-k0604,new,model,no
+479,d2-1098,other,d2-k0798,c05,yes,Mira Malder,Hinduism,none,L2,,,model,no
+480,d2-0816,old,d2-k0571,c07,yes,Tobias Elvund,Moscow State University,different,L2,,,model,no
+481,d2-0265,lookalike,d2-k0185,s06,yes,Mateo Jundesh,sweeper,none,L1,d2-k0184,old,copied,no
+482,d2-1012,other,d2-k0712,c08,yes,Maya Oskell,FedEx,none,L1,,,model,no
+483,d2-0096,unique,d2-k0066,s02,yes,Kreldenna Labs,Helsinki,none,L2,,,model,no
+484,d2-1244,other,d2-k0944,c03,yes,Reverie for Elvessa,Ethiopia,none,L1,,,model,no
+485,d2-0941,new,d2-k0657,c09,yes,Yorvello Labs,Susan Wojcicki,different,L1,,,model,no
+486,d2-0449,unique,d2-k0314,s09,yes,The Garden of Farnique,Chimamanda Ngozi Adichie,none,L2,,,model,no
+487,d2-0138,new,d2-k0095,s03,yes,Kreldinia,Boston,same,L2,,,copied,no
+488,d2-0183,lookalike,d2-k0127,s04,yes,Kian Holvell,Sweden,none,L2,d2-k0126,new,model,no
+489,d2-1130,other,d2-k0830,s02,yes,Morvessa Collective,Budapest,none,L2,,,model,no
+490,d2-0025,old,d2-k0017,s01,yes,Kian Eldsen,Dhaka,same,L1,,,model,no
+491,d2-0522,old,d2-k0365,c01,yes,Tobias Hurvic,Lima,same,L2,,,model,no
+492,d2-0637,old,d2-k0445,c03,yes,Lullaby for Breckane,Germany,same,L2,,,model,no
+493,d2-0152,new,d2-k0106,s04,yes,Andre Zellov,Ethiopia,same,L1,,,copied,no
+494,d2-0535,new,d2-k0373,c01,yes,Yara Hurvov,Hanoi,different,L1,,,model,no
+495,d2-0182,new,d2-k0126,s04,yes,Felix Oskith,Sweden,different,L1,,,model,no
+496,d2-0795,lookalike,d2-k0555,c06,yes,Carmen Caldard,Polish,none,L2,d2-k0554,new,copied,no
+497,d2-0949,unique,d2-k0664,c09,yes,Wythique Group,Reid Hoffman,none,L1,,,model,no
+498,d2-0091,new,d2-k0062,s02,yes,Wendora Collective,Copenhagen,same,L2,,,copied,no
+499,d2-0918,lookalike,d2-k0642,c09,yes,Kestique Instruments,Mukesh Ambani,none,L1,d2-k0641,old,model,no
+500,d2-0230,lookalike,d2-k0160,s05,yes,Freya Lornow,surfing,none,L2,d2-k0159,none,copied,no
+501,d2-0783,lookalike,d2-k0547,c06,yes,Zara Rasksen,Swedish,none,L2,d2-k0546,old,model,no
+502,d2-0562,lookalike,d2-k0393,c02,yes,Tarnique Ventures,Chicago,none,L1,d2-k0392,none,copied,no
+503,d2-1070,other,d2-k0770,c05,yes,Henrik Bexberg,Islam,none,L1,,,model,no
+504,d2-0339,lookalike,d2-k0236,s07,yes,Maldenna Compiler,Fujitsu,none,L1,d2-k0235,new,copied,no
+505,d2-0017,new,d2-k0011,s01,yes,Livia Corvander,Beijing,different,L1,,,model,no
+506,d2-0187,old,d2-k0130,s04,yes,Livia Laskstrand,Cuba,different,L1,,,model,no
+507,d2-1033,other,d2-k0733,c04,yes,Iveskuria,Antarctica,none,L2,,,model,no
+508,d2-1046,other,d2-k0746,s08,yes,Noor Rellander,Sandra Bullock,none,L1,,,model,no
+509,d2-1176,other,d2-k0876,s05,yes,Tobias Yeldow,rugby union,none,L2,,,model,no
+510,d2-0418,lookalike,d2-k0292,s09,yes,The Garden of Morvique,Umberto Eco,none,L2,d2-k0291,none,model,no
+511,d2-0725,old,d2-k0507,c05,yes,Clara Tolven,Santeria,same,L1,,,model,no
+512,d2-0593,old,d2-k0414,c02,yes,Paskessa Works,Nairobi,different,L2,,,model,no
+513,d2-0325,old,d2-k0227,s07,yes,Ormane Explorer,Sun Microsystems,same,L2,,,model,no
+514,d2-1166,other,d2-k0866,s03,yes,Morvovia,Melbourne,none,L1,,,model,no
+515,d2-0283,lookalike,d2-k0197,s06,yes,Rolf Ilder,tighthead prop,none,L2,d2-k0196,none,model,no
+516,d2-0620,new,d2-k0433,c03,yes,Overture for Sarnora,Belgium,same,L2,,,copied,no
+517,d2-0209,lookalike,d2-k0146,s05,yes,Vera Hurven,squash,none,L1,d2-k0145,new,copied,no
+518,d2-0057,old,d2-k0040,s02,yes,Zornique Trading,Havana,same,L1,,,model,no
+519,d2-0612,lookalike,d2-k0428,c03,yes,Chorale for Lornello,Romania,none,L1,d2-k0427,new,model,no
+520,d2-0576,new,d2-k0402,c02,yes,Yeldessa Works,Seoul,different,L2,,,model,no
+521,d2-0401,old,d2-k0281,s09,yes,The Harbour of Selkenna,Chinua Achebe,same,L1,,,model,no
+522,d2-0129,new,d2-k0089,s03,yes,Pellania,Manila,same,L2,,,copied,no
+523,d2-0634,old,d2-k0443,c03,yes,Reverie for Oskenna,Finland,different,L2,,,model,no
+524,d2-0445,lookalike,d2-k0310,s09,yes,The Archive of Farnara,Yukio Mishima,none,L1,d2-k0309,new,copied,no
+525,d2-0045,lookalike,d2-k0030,s01,yes,Thea Brynund,Addis Ababa,none,L1,d2-k0029,old,model,no
+526,d2-0117,new,d2-k0081,s03,yes,Grevaria,Amsterdam,different,L1,,,model,no
+527,d2-0714,new,d2-k0499,c05,yes,Tobias Dornsen,Caodaism,same,L1,,,copied,no
+528,d2-0521,lookalike,d2-k0364,c01,yes,Jonas Breckdal,Stockholm,none,L2,d2-k0363,none,model,no
+529,d2-0433,lookalike,d2-k0302,s09,yes,The Silence of Varnara,Orhan Pamuk,none,L1,d2-k0301,old,model,no
+530,d2-0684,old,d2-k0478,c04,yes,Hurvland,Oceania,same,L2,,,model,no
+531,d2-0890,old,d2-k0622,c08,yes,Hana Yeldic,Unilever,different,L1,,,model,no
+532,d2-0657,old,d2-k0460,c04,yes,Sarnesia,South America,different,L2,,,model,no
+533,d2-1025,other,d2-k0725,c09,yes,Kreldenna Labs,Mark Zuckerberg,none,L1,,,model,no
+534,d2-0454,old,d2-k0318,s10,yes,Eldenna Instruments,Elon Musk,different,L2,,,model,no
+535,d2-0650,unique,d2-k0455,c03,yes,Waltz for Haldara,Cuba,none,L2,,,model,no
+536,d2-0724,lookalike,d2-k0506,c05,yes,Henrik Maldov,Shinto,none,L2,d2-k0505,old,model,no
+537,d2-0121,lookalike,d2-k0084,s03,yes,Farnistan,Seoul,none,L1,d2-k0083,none,model,no
+538,d2-0234,old,d2-k0163,s05,yes,Emil Morvith,archery,same,L2,,,model,no
+539,d2-0398,unique,d2-k0278,s08,yes,Vera Ardith,Yuri Gagarin,none,L2,,,model,no
+540,d2-0004,old,d2-k0003,s01,yes,Cyrus Yorvsen,Nairobi,different,L1,,,model,no
+541,d2-0745,lookalike,d2-k0520,c05,yes,Oskar Quenow,Caodaism,none,L1,d2-k0519,new,copied,no
+542,d2-0278,old,d2-k0194,s06,yes,Leila Dornesh,fly-half,same,L2,,,model,no
+543,d2-0142,lookalike,d2-k0098,s03,yes,Fennalia,Copenhagen,none,L1,d2-k0097,none,model,no
+544,d2-0642,lookalike,d2-k0448,c03,yes,Elegy for Luthara,New Zealand,none,L2,d2-k0447,none,model,no
+545,d2-0942,lookalike,d2-k0658,c09,yes,Quistane Ventures,Mukesh Ambani,none,L1,d2-k0657,none,model,no
+546,d2-0759,lookalike,d2-k0531,c06,yes,Vera Selkesh,Yoruba,none,L2,d2-k0530,none,model,no
+547,d2-0006,lookalike,d2-k0004,s01,yes,Priya Brecksen,Havana,none,L2,d2-k0003,none,copied,no
+548,d2-0927,lookalike,d2-k0648,c09,yes,Narvara Collective,Ted Turner,none,L1,d2-k0647,none,model,no
+549,d2-0331,old,d2-k0231,s07,yes,Farnenna Browser,Nvidia,different,L2,,,model,no
+550,d2-0457,old,d2-k0320,s10,yes,Holvane Industries,Ingvar Kamprad,different,L1,,,model,no
+551,d2-0699,unique,d2-k0489,c04,yes,Quorandia,Asia,none,L2,,,model,no
+552,d2-0104,old,d2-k0073,s03,yes,Sarnenia,Helsinki,same,L1,,,model,no
+553,d2-0279,new,d2-k0194,s06,yes,Leila Dornesh,left fielder,same,L2,,,copied,no
+554,d2-0903,lookalike,d2-k0632,c09,yes,Haldessa Collective,Ingvar Kamprad,none,L1,d2-k0631,none,copied,no
+555,d2-0456,lookalike,d2-k0319,s10,yes,Dravello Systems,Elon Musk,none,L2,d2-k0318,old,copied,no
+556,d2-0751,old,d2-k0526,c06,yes,Jorin Prydic,Vietnamese,different,L2,,,model,no
+557,d2-0419,old,d2-k0293,s09,yes,The Bridge of Dravane,Jorge Luis Borges,same,L2,,,model,no
+558,d2-0233,lookalike,d2-k0162,s05,yes,Bruno Jorvsen,chess,none,L2,d2-k0161,none,model,no
+559,d2-0686,lookalike,d2-k0479,c04,yes,Yarrheim,Antarctica,none,L1,d2-k0478,new,model,no
+560,d2-0678,old,d2-k0474,c04,yes,Dravenia,Asia,same,L1,,,model,no
+561,d2-0345,lookalike,d2-k0240,s07,yes,Aldrique Planner,Garmin,none,L1,d2-k0239,none,model,no
+562,d2-0573,new,d2-k0400,c02,yes,Gildara Industries,Nairobi,different,L2,,,model,no
+563,d2-0411,new,d2-k0287,s09,yes,The Weaver of Grevique,Orhan Pamuk,same,L1,,,copied,no
+564,d2-0387,old,d2-k0270,s08,yes,Leila Halddal,Neil Armstrong,different,L1,,,model,no
+565,d2-1107,other,d2-k0807,s02,yes,Bexique Cooperative,Seville,none,L2,,,model,no
+566,d2-1229,other,d2-k0929,c02,yes,Yorvara Logistics,Lagos,none,L2,,,model,no
+567,d2-1007,other,d2-k0707,c06,yes,Freya Noldell,Thai,none,L2,,,model,no
+568,d2-1237,other,d2-k0937,s10,yes,Aldrique Foundry,Sheryl Sandberg,none,L2,,,model,no
+569,d2-1117,other,d2-k0817,s06,yes,Edda Dulvic,strong safety,none,L2,,,model,no
+570,d2-0945,lookalike,d2-k0660,c09,yes,Fennane Logistics,Ray Kroc,none,L1,d2-k0659,none,copied,no
+571,d2-0625,old,d2-k0437,c03,yes,Reverie for Calthora,Sweden,same,L1,,,model,no
+572,d2-0114,new,d2-k0079,s03,yes,Umbrenia,Lima,different,L2,,,model,no
+573,d2-0601,old,d2-k0421,c03,yes,Nocturne for Kaldane,Iran,different,L1,,,model,no
+574,d2-1104,other,d2-k0804,s02,yes,Eldenna Instruments,Rome,none,L2,,,model,no
+575,d2-0979,new,d2-k0684,c10,yes,Nocturne for Dulvique,Billie Holiday,same,L2,,,copied,no
+576,d2-0206,lookalike,d2-k0144,s05,yes,Dalia Glendesh,alpine skiing,none,L1,d2-k0143,none,copied,no
+577,d2-0051,old,d2-k0036,s02,yes,Karnara Collective,Boston,different,L1,,,model,no
+578,d2-0240,old,d2-k0167,s05,yes,Dalia Zornic,sailing,same,L1,,,model,no
+579,d2-0399,unique,d2-k0279,s08,yes,Greta Ardund,Oprah Winfrey,none,L1,,,model,no
+580,d2-0621,lookalike,d2-k0434,c03,yes,Fanfare for Oskaro,Austria,none,L2,d2-k0433,none,copied,no
+581,d2-0523,new,d2-k0365,c01,yes,Tobias Hurvic,Dhaka,same,L2,,,copied,no
+582,d2-0676,new,d2-k0472,c04,yes,Yorvovia,Oceania,different,L2,,,model,no
+583,d2-0044,new,d2-k0029,s01,yes,Idris Yeldsen,Melbourne,different,L2,,,model,no
+584,d2-0604,old,d2-k0423,c03,yes,Ballad for Paskello,Senegal,different,L1,,,model,no
+585,d2-0213,old,d2-k0149,s05,yes,Thea Farnov,archery,different,L1,,,model,no
+586,d2-0393,old,d2-k0274,s08,yes,Clara Laskard,Kofi Annan,different,L2,,,model,no
+587,d2-0654,old,d2-k0458,c04,yes,Dreskovia,Oceania,same,L1,,,model,no
+588,d2-0389,lookalike,d2-k0271,s08,yes,Silas Thesssen,Sally Ride,none,L2,d2-k0270,new,model,no
+589,d2-1141,other,d2-k0841,c10,yes,Hymn for Laskane,Ed Sheeran,none,L2,,,model,no
+590,d2-1058,other,d2-k0758,s08,yes,Anton Keststrand,Shah Rukh Khan,none,L1,,,model,no
+591,d2-0362,lookalike,d2-k0253,s08,yes,Viktor Iveskell,Denzel Washington,none,L1,d2-k0252,none,copied,no
+592,d2-0068,lookalike,d2-k0047,s02,yes,Zeldello Trading,Beijing,none,L1,d2-k0046,new,copied,no
+593,d2-0257,old,d2-k0180,s06,yes,Freya Brynen,flanker,different,L2,,,model,no
+594,d2-0101,old,d2-k0071,s03,yes,Iskonia,Bangkok,different,L1,,,model,no
+595,d2-0049,unique,d2-k0034,s01,yes,Silas Pellsen,Karachi,none,L2,,,model,no
+596,d2-0679,new,d2-k0474,c04,yes,Dravenia,Europe,same,L1,,,copied,no
+597,d2-0050,unique,d2-k0035,s01,yes,Lina Selkund,Copenhagen,none,L1,,,model,no
+598,d2-0614,new,d2-k0429,c03,yes,Overture for Kelvique,Denmark,same,L2,,,copied,no
+599,d2-0704,old,d2-k0493,c05,yes,Jonas Varnell,Druidry,different,L2,,,model,no
+600,d2-0201,old,d2-k0141,s05,yes,Anton Keststrand,darts,same,L2,,,model,no
+601,d2-0703,lookalike,d2-k0492,c05,yes,Soren Garvic,Confucianism,none,L1,d2-k0491,none,model,no
+602,d2-0161,new,d2-k0112,s04,yes,Runa Trevow,Ireland,same,L1,,,copied,no
+603,d2-0026,new,d2-k0017,s01,yes,Kian Eldsen,Tokyo,same,L1,,,copied,no
+604,d2-1091,other,d2-k0791,c08,yes,Silas Sarnesh,Volkswagen,none,L1,,,model,no
+605,d2-0333,lookalike,d2-k0232,s07,yes,Wythane Kernel,Autodesk,none,L2,d2-k0231,none,copied,no
+606,d2-0844,new,d2-k0589,c07,yes,Hugo Quorberg,Stanford University,different,L2,,,model,no
+607,d2-0697,unique,d2-k0487,c04,yes,Ulvaria,South America,none,L2,,,model,no
+608,d2-1129,other,d2-k0829,c09,yes,Quenello Foundry,Ray Kroc,none,L1,,,model,no
+609,d2-1097,other,d2-k0797,c01,yes,Elin Bexic,Lagos,none,L2,,,model,no
+610,d2-1138,other,d2-k0838,c09,yes,Brinello Works,Jensen Huang,none,L1,,,model,no
+611,d2-0079,new,d2-k0054,s02,yes,Ardaro Trading,Dhaka,same,L2,,,copied,no
+612,d2-0733,lookalike,d2-k0512,c05,yes,Kasper Voskell,Wicca,none,L1,d2-k0511,none,model,no
+613,d2-0669,old,d2-k0468,c04,yes,Dornaria,South America,different,L1,,,model,no
+614,d2-0060,old,d2-k0042,s02,yes,Harvique Mills,Seville,different,L1,,,model,no
+615,d2-0188,new,d2-k0130,s04,yes,Livia Laskstrand,Vietnam,different,L2,,,model,no
+616,d2-0052,new,d2-k0036,s02,yes,Karnara Collective,Barcelona,different,L2,,,model,no
+617,d2-0461,new,d2-k0322,s10,yes,Paskane Logistics,Jeff Bezos,different,L2,,,model,no
+618,d2-0177,lookalike,d2-k0123,s04,yes,Elsa Garvberg,Norway,none,L2,d2-k0122,old,model,no
+619,d2-0591,new,d2-k0412,c02,yes,Quenello Foundry,Seattle,same,L2,,,copied,no
+620,d2-0746,unique,d2-k0521,c05,yes,Priya Noldov,Haitian Vodou,none,L2,,,model,no
+621,d2-0262,lookalike,d2-k0183,s06,yes,Freya Laskberg,quarterback,none,L1,d2-k0182,old,model,no
+622,d2-0901,old,d2-k0631,c09,yes,Ildessa Logistics,Jeff Bezos,different,L1,,,model,no
+623,d2-0894,new,d2-k0624,c08,yes,Livia Vandov,FedEx,same,L1,,,copied,no
+624,d2-0832,new,d2-k0581,c07,yes,Leila Selkic,Uppsala University,different,L1,,,model,no
+625,d2-0786,lookalike,d2-k0549,c06,yes,Dario Narvander,Portuguese,none,L1,d2-k0548,none,copied,no
+626,d2-0468,lookalike,d2-k0327,s10,yes,Ardane Dynamics,Jack Dorsey,none,L2,d2-k0326,none,copied,no
+627,d2-0906,lookalike,d2-k0634,c09,yes,Orvique Trading,Mary Barra,none,L2,d2-k0633,new,model,no
+628,d2-0554,old,d2-k0388,c02,yes,Dreskara Works,Dhaka,same,L1,,,model,no
+629,d2-0566,old,d2-k0396,c02,yes,Ildello Instruments,Dublin,different,L1,,,model,no
+630,d2-0093,old,d2-k0064,s02,yes,Jorvara Logistics,Melbourne,different,L2,,,model,no
+631,d2-0618,lookalike,d2-k0432,c03,yes,Serenade for Paskique,Morocco,none,L1,d2-k0431,none,model,no
+632,d2-0968,lookalike,d2-k0677,c10,yes,Nocturne for Dravora,Lang Lang,none,L1,d2-k0676,none,copied,no
+633,d2-0303,lookalike,d2-k0212,s07,yes,Kelvane Framework,Texas Instruments,none,L1,d2-k0211,none,model,no
+634,d2-0024,lookalike,d2-k0016,s01,yes,Rolf Jorvander,Munich,none,L2,d2-k0015,new,model,no
+635,d2-0934,old,d2-k0653,c09,yes,Raskaro Works,Steve Jobs,same,L2,,,model,no
+636,d2-0818,lookalike,d2-k0572,c07,yes,Leila Trevqvist,Peking University,none,L2,d2-k0571,none,model,no
+637,d2-1054,other,d2-k0754,c01,yes,Hugo Wolven,Barcelona,none,L1,,,model,no
+638,d2-0189,lookalike,d2-k0131,s04,yes,Noor Maldith,Cuba,none,L1,d2-k0130,old,model,no
+639,d2-0959,lookalike,d2-k0671,c10,yes,Waltz for Ulvessa,Leonard Cohen,none,L1,d2-k0670,old,model,no
+640,d2-0930,lookalike,d2-k0650,c09,yes,Kelvique Systems,Michael Bloomberg,none,L1,d2-k0649,new,copied,no
+641,d2-0651,old,d2-k0456,c04,yes,Dravinia,Asia,different,L1,,,model,no
+642,d2-1192,other,d2-k0892,s05,yes,Kasper Eldell,squash,none,L1,,,model,no
+643,d2-0039,lookalike,d2-k0026,s01,yes,Livia Noldesh,Amsterdam,none,L2,d2-k0025,new,model,no
+644,d2-1196,other,d2-k0896,s06,yes,Elin Laskdal,fly-half,none,L1,,,model,no
+645,d2-0075,old,d2-k0052,s02,yes,Jorvenna Works,Lima,different,L2,,,model,no
+646,d2-0166,old,d2-k0116,s04,yes,Marek Luthard,Senegal,different,L1,,,model,no
+647,d2-0385,new,d2-k0268,s08,yes,Selma Caldstrand,Meryl Streep,same,L2,,,copied,no
+648,d2-0031,old,d2-k0021,s01,yes,Elin Kreldell,Stockholm,same,L1,,,model,no
+649,d2-1234,other,d2-k0934,s10,yes,Merrora Partners,Mukesh Ambani,none,L1,,,model,no
+650,d2-0061,new,d2-k0042,s02,yes,Harvique Mills,Amsterdam,different,L2,,,model,no
+651,d2-0747,unique,d2-k0522,c05,yes,Lars Heskesh,Candomble,none,L1,,,model,no
+652,d2-0353,lookalike,d2-k0247,s08,yes,Greta Breckell,Nicole Kidman,none,L1,d2-k0246,old,copied,no
+653,d2-0254,old,d2-k0178,s06,yes,Jonas Karnard,middle blocker,same,L2,,,model,no
+654,d2-0130,lookalike,d2-k0090,s03,yes,Prydmark,Manila,none,L2,d2-k0089,new,copied,no
+655,d2-0624,lookalike,d2-k0436,c03,yes,Nocturne for Zornessa,Kenya,none,L1,d2-k0435,none,copied,no
+656,d2-0444,new,d2-k0309,s09,yes,The Archive of Ildenna,Yukio Mishima,different,L1,,,model,no
+657,d2-0587,old,d2-k0410,c02,yes,Yorvane Ventures,Helsinki,same,L1,,,model,no
+658,d2-0374,lookalike,d2-k0261,s08,yes,Edda Rellov,Priyanka Chopra,none,L1,d2-k0260,new,model,no
+659,d2-0032,new,d2-k0021,s01,yes,Elin Kreldell,Dublin,same,L1,,,copied,no
+660,d2-0105,new,d2-k0073,s03,yes,Sarnenia,London,same,L1,,,copied,no
+661,d2-0829,new,d2-k0579,c07,yes,Tessa Wythund,University of Cape Town,same,L2,,,copied,no
+662,d2-1093,other,d2-k0793,s05,yes,Emil Narvberg,cycling,none,L1,,,model,no
+663,d2-0298,unique,d2-k0208,s06,yes,Greta Gildsen,wing defence,none,L1,,,model,no
+664,d2-0705,new,d2-k0493,c05,yes,Jonas Varnell,Jainism,different,L1,,,model,no
+665,d2-0629,new,d2-k0439,c03,yes,Prelude for Neskenna,Jordan,same,L1,,,copied,no
+666,d2-0589,lookalike,d2-k0411,c02,yes,Fritharo Partners,Oslo,none,L1,d2-k0410,none,copied,no
+667,d2-0301,old,d2-k0211,s07,yes,Quistora Compiler,Dassault Aviation,different,L2,,,model,no
+668,d2-0488,new,d2-k0340,s10,yes,Bexique Cooperative,Elon Musk,same,L2,,,copied,no
+669,d2-0379,new,d2-k0264,s08,yes,Sofia Tolver,Michelle Yeoh,different,L2,,,model,no
+670,d2-0731,old,d2-k0511,c05,yes,Mira Tarnell,Sikhism,different,L1,,,model,no
+671,d2-0245,lookalike,d2-k0170,s05,yes,Tobias Tolvdal,weightlifting,none,L2,d2-k0169,none,model,no
+672,d2-0887,old,d2-k0620,c08,yes,Hugo Ormesh,Lego,different,L2,,,model,no
+673,d2-0284,old,d2-k0198,s06,yes,Selma Yorvard,center fielder,same,L2,,,model,no
+674,d2-0635,new,d2-k0443,c03,yes,Reverie for Oskenna,Nigeria,different,L1,,,model,no
+675,d2-0473,new,d2-k0330,s10,yes,Selkora Logistics,Jamie Dimon,different,L1,,,model,no
+676,d2-0821,lookalike,d2-k0574,c07,yes,Emil Breckstrand,Sorbonne University,none,L1,d2-k0573,old,copied,no
+677,d2-0202,new,d2-k0141,s05,yes,Anton Keststrand,snooker,same,L2,,,copied,no
+678,d2-0513,old,d2-k0359,c01,yes,Edda Dulvic,Athens,different,L1,,,model,no
+679,d2-0698,unique,d2-k0488,c04,yes,Mirrania,North America,none,L2,,,model,no
+680,d2-0037,old,d2-k0025,s01,yes,Sofia Elvith,Manila,different,L1,,,model,no
+681,d2-0585,new,d2-k0408,c02,yes,Breckora Works,Boston,different,L1,,,model,no
+682,d2-0155,new,d2-k0108,s04,yes,Edda Jorven,Peru,same,L1,,,copied,no
+683,d2-0861,new,d2-k0602,c08,yes,Mira Ardund,Novartis,different,L2,,,model,no
+684,d2-0253,lookalike,d2-k0177,s06,yes,Arlo Ildesh,strong safety,none,L1,d2-k0176,none,model,no
+685,d2-0645,lookalike,d2-k0450,c03,yes,Tango for Rondane,Turkey,none,L2,d2-k0449,none,model,no
+686,d2-0798,unique,d2-k0558,c06,yes,Sofia Brynqvist,Icelandic,none,L2,,,model,no
+687,d2-1016,other,d2-k0716,c09,yes,Raskora Labs,Jensen Huang,none,L1,,,model,no
+688,d2-1127,other,d2-k0827,s02,yes,Iskique Dynamics,Beijing,none,L1,,,model,no
+689,d2-0712,lookalike,d2-k0498,c05,yes,Runa Rellstrand,Yazidism,none,L2,d2-k0497,none,model,no
+690,d2-0364,new,d2-k0254,s08,yes,Selma Quenard,Justin Trudeau,same,L1,,,copied,no
+691,d2-0140,old,d2-k0097,s03,yes,Iveskuria,Dhaka,different,L2,,,model,no
+692,d2-1023,other,d2-k0723,c02,yes,Wendora Collective,Addis Ababa,none,L1,,,model,no
+693,d2-1110,other,d2-k0810,s02,yes,Kaldaro Partners,Athens,none,L2,,,model,no
+694,d2-0320,new,d2-k0223,s07,yes,Narvello Kernel,BioWare,different,L2,,,model,no
+695,d2-0496,unique,d2-k0346,s10,yes,Gildaro Instruments,Bob Iger,none,L2,,,model,no
+696,d2-0563,old,d2-k0394,c02,yes,Dulvessa Collective,Lima,different,L2,,,model,no
+697,d2-0289,lookalike,d2-k0201,s06,yes,Edda Breckic,middle blocker,none,L1,d2-k0200,none,model,no
+698,d2-0029,new,d2-k0019,s01,yes,Arlo Iskqvist,Lagos,different,L2,,,model,no
+699,d2-0003,lookalike,d2-k0002,s01,yes,Priya Grevov,Melbourne,none,L1,d2-k0001,new,copied,no
+700,d2-0371,lookalike,d2-k0259,s08,yes,Tessa Elvund,Desmond Tutu,none,L1,d2-k0258,none,model,no
+701,d2-0815,lookalike,d2-k0570,c07,yes,Sofia Zeldesh,Columbia University,none,L2,d2-k0569,new,copied,no
+702,d2-1036,other,d2-k0736,c04,yes,Zeldenia,Asia,none,L1,,,model,no
+703,d2-0974,lookalike,d2-k0681,c10,yes,Chorale for Dornique,Dolly Parton,none,L2,d2-k0680,none,model,no
+704,d2-0790,old,d2-k0552,c06,yes,Cyrus Orvith,Russian,same,L1,,,model,no
+705,d2-0853,lookalike,d2-k0597,c08,yes,Selma Wythqvist,UNESCO,none,L1,d2-k0596,none,model,no
+706,d2-0218,lookalike,d2-k0152,s05,yes,Rolf Lornsen,golf,none,L1,d2-k0151,new,copied,no
+707,d2-0875,old,d2-k0612,c08,yes,Idris Holvund,Hitachi,different,L2,,,model,no
+708,d2-0394,new,d2-k0274,s08,yes,Clara Laskard,Priyanka Chopra,different,L1,,,model,no
+709,d2-0040,old,d2-k0027,s01,yes,Viktor Heskith,Karachi,same,L2,,,model,no
+710,d2-0414,new,d2-k0289,s09,yes,The Beekeeper of Heskessa,Arundhati Roy,same,L1,,,copied,no
+711,d2-0367,new,d2-k0256,s08,yes,Lucas Holvesh,Anthony Hopkins,same,L2,,,copied,no
+712,d2-0558,new,d2-k0390,c02,yes,Merrique Collective,Manila,same,L1,,,copied,no
+713,d2-1027,other,d2-k0727,s10,yes,Eldenna Group,Ted Turner,none,L1,,,model,no
+714,d2-1002,other,d2-k0702,c01,yes,Mateo Merric,Melbourne,none,L1,,,model,no
+715,d2-0112,lookalike,d2-k0078,s03,yes,Wolvovia,Chicago,none,L2,d2-k0077,none,copied,no
+716,d2-0975,old,d2-k0682,c10,yes,Elegy for Tolvessa,Buddy Holly,different,L2,,,model,no
+717,d2-0958,new,d2-k0670,c10,yes,Prelude for Corvello,Paul McCartney,same,L1,,,copied,no
+718,d2-0377,lookalike,d2-k0263,s08,yes,Anton Harvard,Stephen Colbert,none,L1,d2-k0262,none,model,no
+719,d2-0617,new,d2-k0431,c03,yes,Ballad for Jorvaro,Turkey,different,L1,,,model,no
+720,d2-0509,lookalike,d2-k0356,c01,yes,Clara Ronddal,Seoul,none,L1,d2-k0355,none,copied,no
+721,d2-0666,old,d2-k0466,c04,yes,Gildania,South America,different,L2,,,model,no
+722,d2-0811,new,d2-k0567,c07,yes,Yara Skeldberg,University of Buenos Aires,same,L2,,,copied,no
+723,d2-0954,old,d2-k0668,c10,yes,Requiem for Quistaro,Celine Dion,same,L2,,,model,no
+724,d2-0086,lookalike,d2-k0059,s02,yes,Skeldara Dynamics,Hanoi,none,L2,d2-k0058,new,model,no
+725,d2-0500,unique,d2-k0350,s10,yes,Quenessa Trading,Mukesh Ambani,none,L2,,,model,no
+726,d2-0837,old,d2-k0585,c07,yes,Dario Kaldic,Tsinghua University,different,L1,,,model,no
+727,d2-0123,new,d2-k0085,s03,yes,Brinania,Nairobi,same,L1,,,copied,no
+728,d2-0639,lookalike,d2-k0446,c03,yes,Anthem for Quenaro,Germany,none,L2,d2-k0445,old,copied,no
+729,d2-0042,lookalike,d2-k0028,s01,yes,Freya Thessqvist,Seattle,none,L2,d2-k0027,none,copied,no
+730,d2-0235,new,d2-k0163,s05,yes,Emil Morvith,skateboarding,same,L2,,,copied,no
+731,d2-0007,old,d2-k0005,s01,yes,Felix Caldesh,Helsinki,different,L2,,,model,no
+732,d2-0368,lookalike,d2-k0257,s08,yes,Runa Luthov,Oprah Winfrey,none,L2,d2-k0256,none,copied,no
+733,d2-0223,new,d2-k0155,s05,yes,Nadia Varnic,rugby union,different,L1,,,model,no
+734,d2-0569,old,d2-k0398,c02,yes,Bexello Holdings,Barcelona,same,L2,,,model,no
+735,d2-0134,old,d2-k0093,s03,yes,Elvland,Hanoi,different,L1,,,model,no
+736,d2-1018,other,d2-k0718,s10,yes,Ildane Collective,Michael Bloomberg,none,L2,,,model,no
+737,d2-0229,new,d2-k0159,s05,yes,Kian Ferrith,skateboarding,different,L1,,,model,no
+738,d2-0083,lookalike,d2-k0057,s02,yes,Dravora Group,Nairobi,none,L2,d2-k0056,old,copied,no
+739,d2-0073,new,d2-k0050,s02,yes,Raskora Labs,Addis Ababa,different,L2,,,model,no
+740,d2-0296,unique,d2-k0206,s06,yes,Emil Brinander,opposite hitter,none,L2,,,model,no
+741,d2-1078,other,d2-k0778,c07,yes,Jorin Krelddal,Makerere University,none,L2,,,model,no
+742,d2-0475,old,d2-k0332,s10,yes,Skeldane Mills,Ginni Rometty,same,L1,,,model,no
+743,d2-0519,old,d2-k0363,c01,yes,Mira Tarnesh,Taipei,different,L1,,,model,no
+744,d2-1242,other,d2-k0942,c03,yes,Lullaby for Jassenna,Peru,none,L2,,,model,no
+745,d2-0984,old,d2-k0688,c10,yes,Ballad for Harvora,Luciano Pavarotti,same,L1,,,model,no
+746,d2-1001,other,d2-k0701,s06,yes,Silas Pellsen,midfielder,none,L2,,,model,no
+747,d2-1035,other,d2-k0735,c04,yes,Grevaria,Asia,none,L1,,,model,no
+748,d2-0450,unique,d2-k0315,s09,yes,The Violinist of Corvenna,Toni Morrison,none,L1,,,model,no
+749,d2-0543,old,d2-k0379,c01,yes,Marek Karnic,Bangkok,different,L2,,,model,no
+750,d2-1068,other,d2-k0768,s01,yes,Anya Skeldow,London,none,L2,,,model,no
+751,d2-1245,other,d2-k0945,c03,yes,Nocturne for Dulvique,Sweden,none,L1,,,model,no
+752,d2-0602,new,d2-k0421,c03,yes,Nocturne for Kaldane,Ireland,different,L2,,,model,no
+753,d2-1193,other,d2-k0893,c08,yes,Selma Merric,Nestle,none,L1,,,model,no
+754,d2-0482,new,d2-k0336,s10,yes,Ildane Ventures,Warren Buffett,same,L1,,,copied,no
+755,d2-0416,old,d2-k0291,s09,yes,The Orphan of Wytharo,Albert Camus,different,L1,,,model,no
+756,d2-1136,other,d2-k0836,s02,yes,Merrique Collective,Dhaka,none,L2,,,model,no
+757,d2-0220,new,d2-k0153,s05,yes,Henrik Bexberg,cycling,same,L2,,,copied,no
+758,d2-0753,lookalike,d2-k0527,c06,yes,Leila Kreldsen,Tamil,none,L1,d2-k0526,none,model,no
+759,d2-1226,other,d2-k0926,c02,yes,Maldara Labs,Hanoi,none,L2,,,model,no
+760,d2-0611,new,d2-k0427,c03,yes,Fanfare for Ulvaro,Romania,different,L1,,,model,no
+761,d2-0337,old,d2-k0235,s07,yes,Rondaro Toolkit,Atari,same,L1,,,model,no
+762,d2-0594,new,d2-k0414,c02,yes,Paskessa Works,Boston,different,L1,,,model,no
+763,d2-0136,lookalike,d2-k0094,s03,yes,Heskandia,Hanoi,none,L1,d2-k0093,old,model,no
+764,d2-0175,old,d2-k0122,s04,yes,Pavel Zeldander,Norway,different,L2,,,model,no
+765,d2-1030,other,d2-k0730,c04,yes,Brinania,South America,none,L1,,,model,no
+766,d2-0018,lookalike,d2-k0012,s01,yes,Edda Wyther,Hanoi,none,L2,d2-k0011,none,copied,no
+767,d2-0884,old,d2-k0618,c08,yes,Cyrus Ildund,Panasonic,same,L2,,,model,no
+768,d2-0271,lookalike,d2-k0189,s06,yes,Dalia Elvstrand,shortstop,none,L1,d2-k0188,none,copied,no
+769,d2-1066,other,d2-k0766,c07,yes,Kian Ferrith,Harvard University,none,L1,,,model,no
+770,d2-1071,other,d2-k0771,s04,yes,Freya Brynen,Mongolia,none,L1,,,model,no
+771,d2-0812,lookalike,d2-k0568,c07,yes,Arlo Selkberg,University of Edinburgh,none,L2,d2-k0567,none,copied,no
+772,d2-1199,other,d2-k0899,s04,yes,Tomas Iskesh,Croatia,none,L2,,,model,no
+773,d2-0652,new,d2-k0456,c04,yes,Dravinia,Africa,different,L2,,,model,no
+774,d2-0807,old,d2-k0565,c07,yes,Elin Orver,University of Coimbra,different,L1,,,model,no
+775,d2-0924,lookalike,d2-k0646,c09,yes,Zellessa Mills,Jack Dorsey,none,L1,d2-k0645,new,copied,no
+776,d2-0582,new,d2-k0406,c02,yes,Neskara Dynamics,Bangkok,different,L2,,,model,no
+777,d2-0268,lookalike,d2-k0187,s06,yes,Yara Narvith,loosehead prop,none,L2,d2-k0186,new,copied,no
+778,d2-1220,other,d2-k0920,c07,yes,Hugo Velow,University of Buenos Aires,none,L2,,,model,no
+779,d2-0036,lookalike,d2-k0024,s01,yes,Selma Dreskqvist,London,none,L1,d2-k0023,none,copied,no
+780,d2-0376,new,d2-k0262,s08,yes,Carmen Brynund,Hugh Jackman,different,L1,,,model,no
+781,d2-1083,other,d2-k0783,c08,yes,Selma Yorvard,Michelin,none,L1,,,model,no
+782,d2-1128,other,d2-k0828,s10,yes,Ulvenna Holdings,Soichiro Honda,none,L1,,,model,no
+783,d2-0909,lookalike,d2-k0636,c09,yes,Laskenna Cooperative,Reed Hastings,none,L1,d2-k0635,old,copied,no
+784,d2-0996,unique,d2-k0696,c10,yes,Anthem for Dulvenna,Astor Piazzolla,none,L1,,,model,no
+785,d2-1037,other,d2-k0737,c04,yes,Ardovia,Europe,none,L2,,,model,no
+786,d2-0542,lookalike,d2-k0378,c01,yes,Niko Junden,Beijing,none,L2,d2-k0377,none,model,no
+787,d2-1235,other,d2-k0935,c02,yes,Wythique Group,Seattle,none,L2,,,model,no
+788,d2-0095,lookalike,d2-k0065,s02,yes,Zeldora Ventures,Copenhagen,none,L1,d2-k0064,new,model,no
+789,d2-0597,unique,d2-k0417,c02,yes,Iskique Dynamics,Tokyo,none,L2,,,model,no
+790,d2-1187,other,d2-k0887,s06,yes,Greta Eldqvist,wing-back,none,L2,,,model,no
+791,d2-0280,lookalike,d2-k0195,s06,yes,Niko Zanten,left fielder,none,L2,d2-k0194,new,copied,no
+792,d2-0805,new,d2-k0563,c07,yes,Carmen Ormer,Leiden University,same,L1,,,copied,no
+793,d2-0215,lookalike,d2-k0150,s05,yes,Rafael Yarrberg,archery,none,L1,d2-k0149,old,model,no
+794,d2-0532,new,d2-k0371,c01,yes,Nadia Heskqvist,Casablanca,different,L2,,,model,no
+795,d2-0396,unique,d2-k0276,s08,yes,Mira Malder,Hugh Jackman,none,L1,,,model,no
+796,d2-0732,new,d2-k0511,c05,yes,Mira Tarnell,Zoroastrianism,different,L2,,,model,no
+797,d2-0987,old,d2-k0690,c10,yes,Hymn for Rellello,Chuck Berry,different,L1,,,model,no
+798,d2-0951,old,d2-k0666,c10,yes,Ballad for Narvara,Bob Marley,different,L1,,,model,no
+799,d2-0207,old,d2-k0145,s05,yes,Rafael Wendov,baseball,same,L1,,,model,no
+800,d2-0501,old,d2-k0351,c01,yes,Lars Malddal,Manila,different,L2,,,model,no
+801,d2-1212,other,d2-k0912,s01,yes,Idris Holvund,Munich,none,L2,,,model,no
+802,d2-0877,lookalike,d2-k0613,c08,yes,Elsa Veldal,Philips,none,L2,d2-k0612,none,model,no
+803,d2-0671,lookalike,d2-k0469,c04,yes,Iskmark,Africa,none,L2,d2-k0468,none,copied,no
+804,d2-0184,old,d2-k0128,s04,yes,Freya Ardard,Israel,different,L2,,,model,no
+805,d2-0225,old,d2-k0157,s05,yes,Mina Selkesh,weightlifting,different,L1,,,model,no
+806,d2-1191,other,d2-k0891,c05,yes,Mina Umbrer,Judaism,none,L2,,,model,no
+807,d2-0341,new,d2-k0237,s07,yes,Grevique Planner,Toshiba,same,L1,,,copied,no
+808,d2-0360,old,d2-k0252,s08,yes,Silas Sarnesh,Keanu Reeves,different,L1,,,model,no
+809,d2-0603,lookalike,d2-k0422,c03,yes,Fanfare for Gildara,Iran,none,L1,d2-k0421,old,copied,no
+810,d2-0885,new,d2-k0618,c08,yes,Cyrus Ildund,Ikea,same,L2,,,copied,no
+811,d2-0862,lookalike,d2-k0603,c08,yes,Elsa Holvesh,Pfizer,none,L2,d2-k0602,none,copied,no
+812,d2-0886,lookalike,d2-k0619,c08,yes,Stefan Glendov,Panasonic,none,L2,d2-k0618,old,copied,no
+813,d2-0560,old,d2-k0392,c02,yes,Trevara Collective,Addis Ababa,different,L2,,,model,no
+814,d2-0693,old,d2-k0484,c04,yes,Morvovia,Antarctica,same,L2,,,model,no
+815,d2-0014,new,d2-k0009,s01,yes,Selma Vander,Oslo,same,L2,,,copied,no
+816,d2-0963,old,d2-k0674,c10,yes,Anthem for Ildello,Ravi Shankar,same,L2,,,model,no
+817,d2-0085,new,d2-k0058,s02,yes,Lutharo Collective,Hanoi,same,L1,,,copied,no
+818,d2-0767,new,d2-k0536,c06,yes,Kasper Eldell,Welsh,different,L1,,,model,no
+819,d2-1010,other,d2-k0710,s06,yes,Mina Tolvqvist,quarterback,none,L1,,,model,no
+820,d2-0417,new,d2-k0291,s09,yes,The Orphan of Wytharo,Gabriel Garcia Marquez,different,L2,,,model,no
+821,d2-0939,lookalike,d2-k0656,c09,yes,Umbrora Works,Brian Chesky,none,L2,d2-k0655,old,model,no
+822,d2-1151,other,d2-k0851,c10,yes,Lullaby for Ferrenna,Bruce Springsteen,none,L2,,,model,no
+823,d2-0088,new,d2-k0060,s02,yes,Eldenna Group,Seattle,same,L1,,,copied,no
+824,d2-0707,old,d2-k0495,c05,yes,Edda Wendander,Cheondoism,different,L1,,,model,no
+825,d2-0464,new,d2-k0324,s10,yes,Kaldaro Partners,Ray Kroc,same,L2,,,copied,no
+826,d2-0777,lookalike,d2-k0543,c06,yes,Lucas Varnic,English,none,L2,d2-k0542,old,copied,no
+827,d2-0757,old,d2-k0530,c06,yes,Livia Narvdal,Turkish,different,L1,,,model,no
+828,d2-1062,other,d2-k0762,s04,yes,Stefan Iskund,Belgium,none,L2,,,model,no
+829,d2-0691,new,d2-k0482,c04,yes,Vandovia,Asia,same,L2,,,copied,no
+830,d2-0723,new,d2-k0505,c05,yes,Freya Calthstrand,Tenrikyo,different,L1,,,model,no
+831,d2-0820,new,d2-k0573,c07,yes,Ingrid Wythen,Kyoto University,different,L2,,,model,no
+832,d2-1247,other,d2-k0947,c03,yes,Ballad for Narvara,Norway,none,L2,,,model,no
+833,d2-0012,lookalike,d2-k0008,s01,yes,Tobias Holver,Seville,none,L2,d2-k0007,none,model,no
+834,d2-0567,new,d2-k0396,c02,yes,Ildello Instruments,Tokyo,different,L2,,,model,no
+835,d2-0195,lookalike,d2-k0135,s04,yes,Thea Hurven,New Zealand,none,L1,d2-k0134,none,model,no
+836,d2-0752,new,d2-k0526,c06,yes,Jorin Prydic,Polish,different,L1,,,model,no
+837,d2-0755,new,d2-k0528,c06,yes,Selma Merric,Thai,same,L1,,,copied,no
+838,d2-0888,new,d2-k0620,c08,yes,Hugo Ormesh,Caterpillar,different,L1,,,model,no
+839,d2-0764,new,d2-k0534,c06,yes,Jorin Dornard,Swahili,different,L2,,,model,no
+840,d2-0855,new,d2-k0598,c08,yes,Zara Elvqvist,Nintendo,same,L2,,,copied,no
+841,d2-0990,old,d2-k0692,c10,yes,Waltz for Tarnane,Fela Kuti,same,L1,,,model,no
+842,d2-0058,new,d2-k0040,s02,yes,Zornique Trading,Vienna,same,L1,,,copied,no
+843,d2-0259,lookalike,d2-k0181,s06,yes,Mira Umbrander,flanker,none,L2,d2-k0180,old,copied,no
+844,d2-0350,unique,d2-k0245,s07,yes,Wendenna Suite,Square Enix,none,L2,,,model,no
+845,d2-0452,new,d2-k0316,s10,yes,Glendenna Trading,Bob Iger,same,L1,,,copied,no
+846,d2-0332,new,d2-k0231,s07,yes,Farnenna Browser,Garmin,different,L1,,,model,no
+847,d2-0395,lookalike,d2-k0275,s08,yes,Vera Wolvberg,Javier Bardem,none,L2,d2-k0274,none,model,no
+848,d2-0937,old,d2-k0655,c09,yes,Maldara Labs,Brian Chesky,different,L2,,,model,no
+849,d2-1227,other,d2-k0927,s02,yes,Holvello Instruments,Munich,none,L1,,,model,no
+850,d2-0966,old,d2-k0676,c10,yes,Anthem for Zellenna,Ella Fitzgerald,different,L1,,,model,no
+851,d2-0840,old,d2-k0587,c07,yes,Irene Dravqvist,University of Cambridge,different,L2,,,model,no
+852,d2-0247,unique,d2-k0172,s05,yes,Selma Wythov,snooker,none,L1,,,model,no
+853,d2-0946,unique,d2-k0661,c09,yes,Aldraro Trading,Estee Lauder,none,L2,,,model,no
+854,d2-1232,other,d2-k0932,c02,yes,Ildessa Logistics,Munich,none,L1,,,model,no
+855,d2-0808,new,d2-k0565,c07,yes,Elin Orver,Trinity College Dublin,different,L2,,,model,no
+856,d2-0094,new,d2-k0064,s02,yes,Jorvara Logistics,Copenhagen,different,L1,,,model,no
+857,d2-0845,lookalike,d2-k0590,c07,yes,Anya Calthund,Stanford University,none,L1,d2-k0589,new,model,no
+858,d2-0313,old,d2-k0219,s07,yes,Karnello Workbench,JetBrains,same,L2,,,model,no
+859,d2-0448,unique,d2-k0313,s09,yes,The Archive of Tolvora,Salman Rushdie,none,L1,,,model,no
+860,d2-1122,other,d2-k0822,c05,yes,Selma Iskic,Buddhism,none,L2,,,model,no
+861,d2-0162,lookalike,d2-k0113,s04,yes,Irene Garvesh,Belgium,none,L1,d2-k0112,old,copied,no
+862,d2-0964,new,d2-k0674,c10,yes,Anthem for Ildello,Maria Callas,same,L2,,,copied,no
+863,d2-1202,other,d2-k0902,c08,yes,Leila Selkic,Nintendo,none,L2,,,model,no
+864,d2-0429,new,d2-k0299,s09,yes,The Almanac of Wendora,Doris Lessing,different,L1,,,model,no
+865,d2-1238,other,d2-k0938,c03,yes,Anthem for Zellenna,Finland,none,L2,,,model,no
+866,d2-0797,unique,d2-k0557,c06,yes,Sofia Morvov,Japanese,none,L2,,,model,no
+867,d2-0002,new,d2-k0001,s01,yes,Mina Tolvqvist,Melbourne,different,L1,,,model,no
+868,d2-0943,old,d2-k0659,c09,yes,Aldrique Foundry,Warren Buffett,same,L1,,,model,no
+869,d2-0694,new,d2-k0484,c04,yes,Morvovia,Africa,same,L2,,,copied,no
+870,d2-0631,old,d2-k0441,c03,yes,Ballad for Elvello,Germany,different,L1,,,model,no
+871,d2-0846,unique,d2-k0591,c07,yes,Tomas Iskesh,Princeton University,none,L2,,,model,no
+872,d2-1052,other,d2-k0752,s05,yes,Felix Oskith,karate,none,L1,,,model,no
+873,d2-0904,old,d2-k0633,c09,yes,Karnara Systems,Ray Kroc,different,L2,,,model,no
+874,d2-0729,new,d2-k0509,c05,yes,Elin Thessstrand,Confucianism,different,L2,,,model,no
+875,d2-0526,new,d2-k0367,c01,yes,Oskar Vandard,Boston,same,L2,,,copied,no
+876,d2-0408,new,d2-k0285,s09,yes,The Bridge of Yorvaro,Chimamanda Ngozi Adichie,same,L2,,,copied,no
+877,d2-0211,new,d2-k0147,s05,yes,Oskar Sarner,karate,different,L2,,,model,no
+878,d2-0550,unique,d2-k0385,c01,yes,Livia Rellund,Hanoi,none,L1,,,model,no
+879,d2-1089,other,d2-k0789,c05,yes,Greta Ardund,Rastafari,none,L1,,,model,no
+880,d2-1056,other,d2-k0756,c05,yes,Marek Luthard,Hinduism,none,L2,,,model,no
+881,d2-0198,unique,d2-k0138,s04,yes,Clara Holvith,Peru,none,L1,,,model,no
+882,d2-0470,new,d2-k0328,s10,yes,Zellara Group,Reed Hastings,different,L2,,,model,no
+883,d2-0920,new,d2-k0643,c09,yes,Iskenna Group,Jensen Huang,different,L2,,,model,no
+884,d2-0106,lookalike,d2-k0074,s03,yes,Breckistan,Seattle,none,L1,d2-k0073,none,copied,no
+885,d2-0406,lookalike,d2-k0284,s09,yes,The Violinist of Bexique,Anton Chekhov,none,L1,d2-k0283,old,copied,no
+886,d2-0856,lookalike,d2-k0599,c08,yes,Elsa Rondov,IBM,none,L2,d2-k0598,none,copied,no
+887,d2-0824,lookalike,d2-k0576,c07,yes,Pavel Gildsen,University of Sydney,none,L1,d2-k0575,old,model,no
+888,d2-0656,lookalike,d2-k0459,c04,yes,Morvinia,Antarctica,none,L1,d2-k0458,none,model,no
+889,d2-0070,new,d2-k0048,s02,yes,Dornenna Group,Seoul,same,L2,,,copied,no
+890,d2-0646,unique,d2-k0451,c03,yes,Hymn for Tarnara,Israel,none,L2,,,model,no
+891,d2-0370,new,d2-k0258,s08,yes,Rolf Ivesken,Shah Rukh Khan,same,L2,,,copied,no
+892,d2-0780,lookalike,d2-k0545,c06,yes,Nadia Jassith,Korean,none,L1,d2-k0544,old,copied,no
+893,d2-0847,unique,d2-k0592,c07,yes,Mina Fennesh,Columbia University,none,L1,,,model,no
+894,d2-0989,lookalike,d2-k0691,c10,yes,Serenade for Eldessa,Aretha Franklin,none,L1,d2-k0690,new,model,no
+895,d2-0302,new,d2-k0211,s07,yes,Quistora Compiler,Hewlett-Packard,different,L1,,,model,no
+896,d2-0246,unique,d2-k0171,s05,yes,Tomas Dreskic,surfing,none,L1,,,model,no
+897,d2-0897,unique,d2-k0627,c08,yes,Hugo Velow,Tata Steel,none,L2,,,model,no
+898,d2-0952,new,d2-k0666,c10,yes,Ballad for Narvara,Caetano Veloso,different,L2,,,model,no
+899,d2-0168,lookalike,d2-k0117,s04,yes,Tobias Yeldov,Morocco,none,L1,d2-k0116,none,model,no
+900,d2-0658,new,d2-k0460,c04,yes,Sarnesia,Europe,different,L1,,,model,no
+901,d2-0527,lookalike,d2-k0368,c01,yes,Hana Morvqvist,Boston,none,L2,d2-k0367,new,copied,no
+902,d2-0252,new,d2-k0176,s06,yes,Soren Fenner,opposite hitter,same,L2,,,copied,no
+903,d2-0536,lookalike,d2-k0374,c01,yes,Silas Narven,Barcelona,none,L2,d2-k0373,old,model,no
+904,d2-0276,new,d2-k0192,s06,yes,Noor Umbrstrand,wing defence,same,L1,,,copied,no
+905,d2-0191,new,d2-k0132,s04,yes,Elin Maldsen,Ireland,different,L1,,,model,no
+906,d2-1246,other,d2-k0946,c03,yes,Hymn for Rellello,Ireland,none,L2,,,model,no
+907,d2-0552,new,d2-k0386,c02,yes,Dravane Trading,Karachi,same,L2,,,copied,no
+908,d2-0030,lookalike,d2-k0020,s01,yes,Bruno Iskander,Lagos,none,L2,d2-k0019,new,copied,no
+909,d2-0830,lookalike,d2-k0580,c07,yes,Vera Noldow,Princeton University,none,L2,d2-k0579,none,model,no
+910,d2-0864,new,d2-k0604,c08,yes,Mateo Karnow,Volkswagen,different,L2,,,model,no
+911,d2-0176,new,d2-k0122,s04,yes,Pavel Zeldander,Kenya,different,L1,,,model,no
+912,d2-1106,other,d2-k0806,c09,yes,Paskane Logistics,Jamie Dimon,none,L2,,,model,no
+913,d2-1034,other,d2-k0734,c04,yes,Skeldesia,North America,none,L1,,,model,no
+914,d2-0308,new,d2-k0215,s07,yes,Pellenna Simulator,Konami,same,L2,,,copied,no
+915,d2-0544,new,d2-k0379,c01,yes,Marek Karnic,Dublin,different,L1,,,model,no
+916,d2-0277,lookalike,d2-k0193,s06,yes,Pavel Raskard,wing defence,none,L2,d2-k0192,new,model,no
+917,d2-0672,old,d2-k0470,c04,yes,Calthavia,Antarctica,different,L2,,,model,no
+918,d2-0248,unique,d2-k0173,s05,yes,Anya Skeldow,association football,none,L2,,,model,no
+919,d2-1197,other,d2-k0897,s08,yes,Irene Dravqvist,Oprah Winfrey,none,L2,,,model,no
+920,d2-1140,other,d2-k0840,s10,yes,Heskello Trading,Steve Jobs,none,L1,,,model,no
+921,d2-0427,lookalike,d2-k0298,s09,yes,The Mapmaker of Iveskara,Pablo Neruda,none,L2,d2-k0297,new,model,no
+922,d2-1205,other,d2-k0905,c05,yes,Tobias Elvund,Yazidism,none,L1,,,model,no
+923,d2-0876,new,d2-k0612,c08,yes,Idris Holvund,Lufthansa,different,L1,,,model,no
+924,d2-1201,other,d2-k0901,c06,yes,Rafael Narvow,Hungarian,none,L1,,,model,no
+925,d2-0431,old,d2-k0301,s09,yes,The Bell of Kelvane,Orhan Pamuk,different,L2,,,model,no
+926,d2-0322,old,d2-k0225,s07,yes,Laskaro Toolkit,Spotify,different,L1,,,model,no
+927,d2-0969,old,d2-k0678,c10,yes,Lullaby for Selkaro,Taylor Swift,same,L1,,,model,no
+928,d2-0099,unique,d2-k0069,s02,yes,Merrello Labs,Manila,none,L2,,,model,no
+929,d2-0858,new,d2-k0600,c08,yes,Pavel Voskith,Maersk,different,L2,,,model,no
+930,d2-0655,new,d2-k0458,c04,yes,Dreskovia,North America,same,L1,,,copied,no
+931,d2-0514,new,d2-k0359,c01,yes,Edda Dulvic,Nairobi,different,L2,,,model,no
+932,d2-1074,other,d2-k0774,c08,yes,Priya Yeldund,Hitachi,none,L2,,,model,no
+933,d2-1222,other,d2-k0922,s05,yes,Dalia Karndal,triathlon,none,L1,,,model,no
+934,d2-0520,new,d2-k0363,c01,yes,Mira Tarnesh,Amsterdam,different,L2,,,model,no
+935,d2-0261,new,d2-k0182,s06,yes,Lars Merrberg,outside hitter,different,L1,,,model,no
+936,d2-0640,old,d2-k0447,c03,yes,Overture for Tolvaro,Kenya,different,L2,,,model,no
+937,d2-0549,unique,d2-k0384,c01,yes,Mira Rellow,Helsinki,none,L2,,,model,no
+938,d2-0605,new,d2-k0423,c03,yes,Ballad for Paskello,Ethiopia,different,L2,,,model,no
+939,d2-0765,lookalike,d2-k0535,c06,yes,Lucas Bexith,Ukrainian,none,L1,d2-k0534,none,copied,no
+940,d2-1055,other,d2-k0755,s08,yes,Marek Breckstrand,Nicole Kidman,none,L2,,,model,no
+941,d2-0507,old,d2-k0355,c01,yes,Idris Grever,Munich,same,L1,,,model,no
+942,d2-0008,new,d2-k0005,s01,yes,Felix Caldesh,Seoul,different,L1,,,model,no
+943,d2-0641,new,d2-k0447,c03,yes,Overture for Tolvaro,Senegal,different,L1,,,model,no
+944,d2-0541,new,d2-k0377,c01,yes,Mina Elvic,Toronto,same,L2,,,copied,no
+945,d2-0185,new,d2-k0128,s04,yes,Freya Ardard,Germany,different,L1,,,model,no
+946,d2-1103,other,d2-k0803,c09,yes,Calthane Ventures,Soichiro Honda,none,L1,,,model,no
+947,d2-0559,lookalike,d2-k0391,c02,yes,Haldaro Industries,Havana,none,L1,d2-k0390,none,copied,no
+948,d2-0882,new,d2-k0616,c08,yes,Carmen Jassander,NASA,same,L2,,,copied,no
+949,d2-1090,other,d2-k0790,c06,yes,Anton Paskic,Swahili,none,L1,,,model,no
+950,d2-0607,old,d2-k0425,c03,yes,Overture for Velara,Peru,same,L1,,,model,no
+951,d2-1087,other,d2-k0787,s04,yes,Carmen Brynund,Jordan,none,L2,,,model,no
+952,d2-0859,lookalike,d2-k0601,c08,yes,Stefan Paskard,Maersk,none,L2,d2-k0600,new,copied,no
+953,d2-0561,new,d2-k0392,c02,yes,Trevara Collective,Athens,different,L1,,,model,no
+954,d2-0508,new,d2-k0355,c01,yes,Idris Grever,London,same,L1,,,copied,no
+955,d2-0961,new,d2-k0672,c10,yes,Serenade for Yeldello,Miles Davis,different,L1,,,model,no
+956,d2-0120,new,d2-k0083,s03,yes,Zeldenia,Munich,same,L2,,,copied,no
+957,d2-0497,unique,d2-k0347,s10,yes,Wendora Mills,Reed Hastings,none,L1,,,model,no
+958,d2-0361,new,d2-k0252,s08,yes,Silas Sarnesh,Sandra Bullock,different,L2,,,model,no
+959,d2-0871,lookalike,d2-k0609,c08,yes,Irene Morvander,Microsoft,none,L1,d2-k0608,none,model,no
+960,d2-0506,lookalike,d2-k0354,c01,yes,Marek Brindal,Oslo,none,L1,d2-k0353,old,model,no
+961,d2-0977,lookalike,d2-k0683,c10,yes,Requiem for Bexora,Tina Turner,none,L1,d2-k0682,new,copied,no
+962,d2-0547,unique,d2-k0382,c01,yes,Silas Quistic,Chicago,none,L1,,,model,no
+963,d2-0174,lookalike,d2-k0121,s04,yes,Rolf Luthesh,Italy,none,L2,d2-k0120,none,copied,no
+964,d2-0983,lookalike,d2-k0687,c10,yes,Nocturne for Wythane,Umm Kulthum,none,L2,d2-k0686,old,copied,no
+965,d2-0388,new,d2-k0270,s08,yes,Leila Halddal,Sally Ride,different,L2,,,model,no
+966,d2-0063,old,d2-k0044,s02,yes,Ildane Collective,Bangkok,same,L2,,,model,no
+967,d2-0911,new,d2-k0637,c09,yes,Ardenna Instruments,Bob Iger,same,L1,,,copied,no
+968,d2-0971,lookalike,d2-k0679,c10,yes,Tango for Prydique,Ray Charles,none,L1,d2-k0678,new,copied,no
+969,d2-0352,new,d2-k0246,s08,yes,Ingrid Tarnov,Yuri Gagarin,same,L1,,,copied,no
+970,d2-0458,new,d2-k0320,s10,yes,Holvane Industries,Susan Wojcicki,different,L2,,,model,no
+971,d2-0294,new,d2-k0204,s06,yes,Andre Vosker,placekicker,different,L2,,,model,no
+972,d2-0823,new,d2-k0575,c07,yes,Noor Garvic,University of Vienna,same,L1,,,copied,no
+973,d2-0692,lookalike,d2-k0483,c04,yes,Kestgard,Africa,none,L2,d2-k0482,old,copied,no
+974,d2-0329,new,d2-k0229,s07,yes,Lornello Suite,CD Projekt,different,L2,,,model,no
+975,d2-0879,new,d2-k0614,c08,yes,Lucas Harvic,Nokia,different,L1,,,model,no
+976,d2-1164,other,d2-k0864,s03,yes,Yorvovia,Seville,none,L1,,,model,no
+977,d2-1119,other,d2-k0819,s05,yes,Mira Rellow,association football,none,L1,,,model,no
+978,d2-0708,new,d2-k0495,c05,yes,Edda Wendander,Tengrism,different,L2,,,model,no
+979,d2-1084,other,d2-k0784,s08,yes,Emil Brinander,Neil Armstrong,none,L1,,,model,no
+980,d2-0758,new,d2-k0530,c06,yes,Livia Narvdal,Dutch,different,L2,,,model,no
+981,d2-0738,new,d2-k0515,c05,yes,Soren Ivesken,Santeria,different,L2,,,model,no
+982,d2-0730,lookalike,d2-k0510,c05,yes,Noor Yorvesh,Confucianism,none,L1,d2-k0509,new,model,no
+983,d2-0067,new,d2-k0046,s02,yes,Vandara Partners,Beijing,same,L1,,,copied,no
+984,d2-1038,other,d2-k0738,c04,yes,Prydandia,South America,none,L2,,,model,no
+985,d2-0256,lookalike,d2-k0179,s06,yes,Greta Ildander,setter,none,L2,d2-k0178,none,copied,no
+986,d2-1171,other,d2-k0871,s06,yes,Elin Thessstrand,long snapper,none,L1,,,model,no
+987,d2-0432,new,d2-k0301,s09,yes,The Bell of Kelvane,Mark Twain,different,L1,,,model,no
+988,d2-0499,unique,d2-k0349,s10,yes,Caltharo Industries,Brian Chesky,none,L1,,,model,no
+989,d2-0305,new,d2-k0213,s07,yes,Iskaro Player,Red Hat,same,L2,,,copied,no
+990,d2-0682,new,d2-k0476,c04,yes,Zellenia,North America,same,L2,,,copied,no
+991,d2-0273,new,d2-k0190,s06,yes,Rafael Wythqvist,scrum-half,same,L1,,,copied,no
+992,d2-0100,unique,d2-k0070,s02,yes,Laskaro Foundry,London,none,L1,,,model,no
+993,d2-0167,new,d2-k0116,s04,yes,Marek Luthard,Germany,different,L2,,,model,no
+994,d2-0108,new,d2-k0075,s03,yes,Ardovia,Toronto,same,L2,,,copied,no
+995,d2-0931,old,d2-k0651,c09,yes,Karnique Cooperative,Estee Lauder,same,L2,,,model,no
+996,d2-0545,lookalike,d2-k0380,c01,yes,Lina Pasken,Oslo,none,L1,d2-k0379,none,model,no
+997,d2-1203,other,d2-k0903,s05,yes,Noor Garvic,sailing,none,L2,,,model,no
+998,d2-0768,lookalike,d2-k0537,c06,yes,Dalia Luthell,Icelandic,none,L2,d2-k0536,none,copied,no
+999,d2-0056,lookalike,d2-k0039,s02,yes,Ardaro Works,Miami,none,L1,d2-k0038,none,copied,no
+1000,d2-0749,unique,d2-k0524,c05,yes,Elin Mirric,Yazidism,none,L2,,,model,no
+1001,d2-0632,new,d2-k0441,c03,yes,Ballad for Elvello,Mongolia,different,L2,,,model,no
+1002,d2-0970,new,d2-k0678,c10,yes,Lullaby for Selkaro,Ray Charles,same,L1,,,copied,no
+1003,d2-1092,other,d2-k0792,s06,yes,Hana Ferric,running back,none,L2,,,model,no
+1004,d2-0492,lookalike,d2-k0343,s10,yes,Breckessa Foundry,Jensen Huang,none,L2,d2-k0342,none,model,no
+1005,d2-1064,other,d2-k0764,c08,yes,Idris Harvell,Panasonic,none,L1,,,model,no
+1006,d2-1153,other,d2-k0853,c10,yes,Reverie for Oskenna,Carlos Santana,none,L2,,,model,no
+1007,d2-0321,lookalike,d2-k0224,s07,yes,Laskara Engine,Logitech,none,L1,d2-k0223,old,copied,no
+1008,d2-0564,new,d2-k0394,c02,yes,Dulvessa Collective,Budapest,different,L1,,,model,no
+1009,d2-1175,other,d2-k0875,s08,yes,Clara Tolven,Sandra Bullock,none,L1,,,model,no
+1010,d2-0726,new,d2-k0507,c05,yes,Clara Tolven,Christianity,same,L1,,,copied,no
+1011,d2-0430,lookalike,d2-k0300,s09,yes,The Beekeeper of Grevenna,Doris Lessing,none,L1,d2-k0299,new,copied,no
+1012,d2-1049,other,d2-k0749,s01,yes,Ingrid Kelvsen,Stockholm,none,L2,,,model,no
+1013,d2-0392,lookalike,d2-k0273,s08,yes,Yara Wendstrand,Stephen Colbert,none,L1,d2-k0272,new,copied,no
+1014,d2-0870,new,d2-k0608,c08,yes,Dalia Karndal,Deloitte,same,L1,,,copied,no
+1015,d2-0719,old,d2-k0503,c05,yes,Leila Hurvberg,Candomble,same,L2,,,model,no
+1016,d2-1022,other,d2-k0722,c09,yes,Ormique Dynamics,Elon Musk,none,L2,,,model,no
+1017,d2-0022,old,d2-k0015,s01,yes,Ingrid Luther,Copenhagen,same,L2,,,model,no
+1018,d2-0630,lookalike,d2-k0440,c03,yes,Requiem for Ardaro,Egypt,none,L1,d2-k0439,old,model,no
+1019,d2-0985,new,d2-k0688,c10,yes,Ballad for Harvora,David Bowie,same,L1,,,copied,no
+1020,d2-0146,unique,d2-k0101,s03,yes,Hurvistan,Seoul,none,L1,,,model,no
+1021,d2-1134,other,d2-k0834,s10,yes,Trevara Collective,Ingvar Kamprad,none,L2,,,model,no
+1022,d2-1039,other,d2-k0739,c04,yes,Trevania,Africa,none,L1,,,model,no
+1023,d2-0021,lookalike,d2-k0014,s01,yes,Lars Morvander,Taipei,none,L1,d2-k0013,old,model,no
+1024,d2-0623,new,d2-k0435,c03,yes,Nocturne for Mirrara,Nigeria,different,L2,,,model,no
+1025,d2-1072,other,d2-k0772,c05,yes,Noor Umbrstrand,Tengrism,none,L1,,,model,no
+1026,d2-0258,new,d2-k0180,s06,yes,Freya Brynen,goalkeeper,different,L1,,,model,no
+1027,d2-0217,new,d2-k0151,s05,yes,Idris Harvell,golf,different,L1,,,model,no
+1028,d2-0074,lookalike,d2-k0051,s02,yes,Gildenna Works,Budapest,none,L2,d2-k0050,none,fallback,yes
+1029,d2-1028,other,d2-k0728,c09,yes,Merrello Labs,Sheryl Sandberg,none,L1,,,model,no
+1030,d2-0721,lookalike,d2-k0504,c05,yes,Runa Zantow,Mandaeism,none,L2,d2-k0503,new,model,no
+1031,d2-0135,new,d2-k0093,s03,yes,Elvland,Taipei,different,L2,,,model,no
+1032,d2-1019,other,d2-k0719,c09,yes,Vandara Partners,Sam Walton,none,L2,,,model,no
+1033,d2-0835,new,d2-k0583,c07,yes,Priya Jassith,Stanford University,different,L1,,,model,no
+1034,d2-0288,new,d2-k0200,s06,yes,Jorin Krelddal,defenceman,different,L1,,,model,no
+1035,d2-0770,new,d2-k0538,c06,yes,Anya Elvic,Urdu,same,L2,,,copied,no
+1036,d2-0141,new,d2-k0097,s03,yes,Iveskuria,Melbourne,different,L1,,,model,no
+1037,d2-0673,new,d2-k0470,c04,yes,Calthavia,Oceania,different,L1,,,model,no
+1038,d2-0011,new,d2-k0007,s01,yes,Livia Selkov,Athens,same,L1,,,copied,no
+1039,d2-0249,unique,d2-k0174,s05,yes,Livia Gildov,gymnastics,none,L2,,,model,no
+1040,d2-0592,lookalike,d2-k0413,c02,yes,Iskora Trading,Miami,none,L1,d2-k0412,old,model,no
+1041,d2-0717,new,d2-k0501,c05,yes,Idris Kaldesh,Wicca,same,L2,,,copied,no
+1042,d2-0826,new,d2-k0577,c07,yes,Henrik Dravberg,Seoul National University,same,L1,,,copied,no
+1043,d2-0390,old,d2-k0272,s08,yes,Hana Ferric,Malala Yousafzai,different,L2,,,model,no
+1044,d2-0892,lookalike,d2-k0623,c08,yes,Oskar Maldqvist,Siemens,none,L2,d2-k0622,none,copied,no
+1045,d2-0638,new,d2-k0445,c03,yes,Lullaby for Breckane,Iran,same,L2,,,copied,no
+1046,d2-1144,other,d2-k0844,c10,yes,Waltz for Haldara,Caetano Veloso,none,L1,,,model,no
+1047,d2-1149,other,d2-k0849,c10,yes,Overture for Kelvique,Leonard Cohen,none,L1,,,model,no
+1048,d2-0817,new,d2-k0571,c07,yes,Tobias Elvund,Duke University,different,L1,,,model,no
+1049,d2-1045,other,d2-k0745,c01,yes,Runa Trevow,Rome,none,L2,,,model,no
+1050,d2-0391,new,d2-k0272,s08,yes,Hana Ferric,Stephen Colbert,different,L1,,,model,no
+1051,d2-0883,lookalike,d2-k0617,c08,yes,Zara Dulvard,NASA,none,L1,d2-k0616,new,model,no
+1052,d2-0900,unique,d2-k0630,c08,yes,Tessa Rellund,Caterpillar,none,L1,,,model,no
+1053,d2-0608,new,d2-k0425,c03,yes,Overture for Velara,Vietnam,same,L1,,,copied,no
+1054,d2-0476,new,d2-k0332,s10,yes,Skeldane Mills,Sam Walton,same,L1,,,copied,no
+1055,d2-1080,other,d2-k0780,s04,yes,Nadia Frithov,Finland,none,L2,,,model,no
+1056,d2-0677,lookalike,d2-k0473,c04,yes,Prydovia,Africa,none,L2,d2-k0472,none,copied,no
+1057,d2-0502,new,d2-k0351,c01,yes,Lars Malddal,Miami,different,L1,,,model,no
+1058,d2-0868,lookalike,d2-k0607,c08,yes,Nadia Pellstrand,Intel,none,L1,d2-k0606,none,copied,no
+1059,d2-0145,lookalike,d2-k0100,s03,yes,Elvandia,Havana,none,L2,d2-k0099,new,copied,no
+1060,d2-0291,new,d2-k0202,s06,yes,Priya Yeldund,left fielder,same,L1,,,copied,no
+1061,d2-1179,other,d2-k0879,c01,yes,Anton Skeldic,Boston,none,L1,,,model,no
+1062,d2-0285,new,d2-k0198,s06,yes,Selma Yorvard,flanker,same,L2,,,copied,no
+1063,d2-0327,lookalike,d2-k0228,s07,yes,Varnenna Workbench,Xerox,none,L1,d2-k0227,none,model,no
+1064,d2-0926,new,d2-k0647,c09,yes,Maldane Group,Jamie Dimon,same,L2,,,copied,no
+1065,d2-0477,lookalike,d2-k0333,s10,yes,Rondora Partners,Mark Zuckerberg,none,L1,d2-k0332,none,model,no
+1066,d2-0839,lookalike,d2-k0586,c07,yes,Stefan Prydander,Jagiellonian University,none,L2,d2-k0585,none,copied,no
+1067,d2-1146,other,d2-k0846,c10,yes,Hymn for Tarnara,Beyonce,none,L1,,,model,no
+1068,d2-0905,new,d2-k0633,c09,yes,Karnara Systems,Mary Barra,different,L1,,,model,no
+1069,d2-0491,new,d2-k0342,s10,yes,Varnique Logistics,Mary Barra,same,L1,,,copied,no
+1070,d2-1059,other,d2-k0759,s01,yes,Jonas Garvell,Lima,none,L2,,,model,no
+1071,d2-0524,lookalike,d2-k0366,c01,yes,Kasper Umbric,Seattle,none,L2,d2-k0365,none,copied,no
+1072,d2-0782,new,d2-k0546,c06,yes,Dalia Bexic,Zulu,same,L1,,,copied,no
+1073,d2-0999,unique,d2-k0699,c10,yes,Waltz for Skeldane,Whitney Houston,none,L1,,,model,no
+1074,d2-1156,other,d2-k0856,s03,yes,Laskaria,Vienna,none,L2,,,model,no
+1075,d2-0852,new,d2-k0596,c08,yes,Anya Dravqvist,Shell,same,L2,,,copied,no
+1076,d2-0462,lookalike,d2-k0323,s10,yes,Ormara Partners,Jeff Bezos,none,L2,d2-k0322,new,copied,no
+1077,d2-0991,new,d2-k0692,c10,yes,Waltz for Tarnane,Edith Piaf,same,L1,,,copied,no
+1078,d2-0208,new,d2-k0145,s05,yes,Rafael Wendov,squash,same,L1,,,copied,no
+1079,d2-0077,lookalike,d2-k0053,s02,yes,Neskessa Trading,Dublin,none,L1,d2-k0052,new,copied,no
+1080,d2-0891,new,d2-k0622,c08,yes,Hana Yeldic,Airbus,different,L2,,,model,no
+1081,d2-1065,other,d2-k0765,s06,yes,Amara Selkander,sweeper,none,L1,,,model,no
+1082,d2-0324,lookalike,d2-k0226,s07,yes,Jorvara Planner,Baidu,none,L2,d2-k0225,none,model,no
+1083,d2-0912,lookalike,d2-k0638,c09,yes,Eldenna Logistics,Sheryl Sandberg,none,L1,d2-k0637,none,model,no
+1084,d2-1047,other,d2-k0747,c05,yes,Irene Ardqvist,Taoism,none,L1,,,model,no
+1085,d2-1183,other,d2-k0883,s05,yes,Jorin Prydic,chess,none,L1,,,model,no
+1086,d2-0009,lookalike,d2-k0006,s01,yes,Selma Eldic,Budapest,none,L1,d2-k0005,none,model,no
+1087,d2-1204,other,d2-k0904,s01,yes,Tessa Wythund,Havana,none,L2,,,model,no
+1088,d2-0383,lookalike,d2-k0267,s08,yes,Priya Quener,Tom Hanks,none,L2,d2-k0266,new,copied,no
+1089,d2-1216,other,d2-k0916,s08,yes,Livia Vandov,Hugh Jackman,none,L2,,,model,no
+1090,d2-0041,new,d2-k0027,s01,yes,Viktor Heskith,Casablanca,same,L2,,,copied,no
+1091,d2-1249,other,d2-k0949,c03,yes,Lullaby for Frithara,Italy,none,L1,,,model,no
+1092,d2-1207,other,d2-k0907,s06,yes,Mina Fennesh,tighthead prop,none,L1,,,model,no
+1093,d2-0801,old,d2-k0561,c07,yes,Freya Yarrund,University of Bologna,same,L1,,,model,no
+1094,d2-1031,other,d2-k0731,c04,yes,Kreldinia,Europe,none,L1,,,model,no
+1095,d2-0241,new,d2-k0167,s05,yes,Dalia Zornic,taekwondo,same,L1,,,copied,no
+1096,d2-0588,new,d2-k0410,c02,yes,Yorvane Ventures,Munich,same,L1,,,copied,no
+1097,d2-1161,other,d2-k0861,s03,yes,Ulvaria,Rome,none,L1,,,model,no
+1098,d2-0504,old,d2-k0353,c01,yes,Kian Trevow,Oslo,same,L1,,,model,no
+1099,d2-0059,lookalike,d2-k0041,s02,yes,Zellane Labs,Manila,none,L2,d2-k0040,none,model,no
+1100,d2-0402,new,d2-k0281,s09,yes,The Harbour of Selkenna,Isaac Asimov,same,L1,,,copied,no
+1101,d2-1209,other,d2-k0909,c01,yes,Freya Yarrund,Beijing,none,L2,,,model,no
+1102,d2-0292,lookalike,d2-k0203,s06,yes,Amara Pelldal,goal shooter,none,L1,d2-k0202,none,copied,no
+1103,d2-0779,new,d2-k0544,c06,yes,Elin Laskdal,Finnish,same,L1,,,copied,no
+1104,d2-0720,new,d2-k0503,c05,yes,Leila Hurvberg,Mandaeism,same,L2,,,copied,no
+1105,d2-0626,new,d2-k0437,c03,yes,Reverie for Calthora,Cuba,same,L1,,,copied,no
+1106,d2-0761,new,d2-k0532,c06,yes,Runa Garvsen,Japanese,different,L1,,,model,no
+1107,d2-0048,unique,d2-k0033,s01,yes,Freya Noldell,Seoul,none,L1,,,model,no
+1108,d2-0080,lookalike,d2-k0055,s02,yes,Morvaro Mills,Casablanca,none,L2,d2-k0054,old,model,no
+1109,d2-0689,lookalike,d2-k0481,c04,yes,Ardistan,South America,none,L1,d2-k0480,new,model,no
+1110,d2-0446,unique,d2-k0311,s09,yes,The Ferryman of Aldrane,Chinua Achebe,none,L1,,,model,no
+1111,d2-0762,lookalike,d2-k0533,c06,yes,Zara Jundander,Hungarian,none,L2,d2-k0532,none,model,no
+1112,d2-1180,other,d2-k0880,s06,yes,Lars Heskesh,center fielder,none,L2,,,model,no
+1113,d2-1170,other,d2-k0870,c01,yes,Tobias Dornsen,Munich,none,L2,,,model,no
+1114,d2-0880,lookalike,d2-k0615,c08,yes,Emil Vandic,Michelin,none,L2,d2-k0614,old,model,no
+1115,d2-1155,other,d2-k0855,s03,yes,Vandovia,Athens,none,L2,,,model,no
+1116,d2-0932,new,d2-k0651,c09,yes,Karnique Cooperative,Michael Bloomberg,same,L2,,,copied,no
+1117,d2-0115,lookalike,d2-k0080,s03,yes,Eldmark,Stockholm,none,L2,d2-k0079,none,model,no
+1118,d2-0035,new,d2-k0023,s01,yes,Mateo Merric,Barcelona,same,L1,,,copied,no
+1119,d2-0973,new,d2-k0680,c10,yes,Overture for Orvara,Nina Simone,different,L2,,,model,no
+1120,d2-0982,new,d2-k0686,c10,yes,Lullaby for Frithara,Elton John,different,L1,,,model,no
+1121,d2-0282,new,d2-k0196,s06,yes,Soren Tolvic,defensive end,same,L1,,,copied,no
+1122,d2-1228,other,d2-k0928,s10,yes,Karnique Cooperative,Elon Musk,none,L2,,,model,no
+1123,d2-0548,unique,d2-k0383,c01,yes,Ingrid Isksen,Dhaka,none,L2,,,model,no
+1124,d2-0005,new,d2-k0003,s01,yes,Cyrus Yorvsen,Addis Ababa,different,L2,,,model,no
+1125,d2-1115,other,d2-k0815,c08,yes,Idris Grever,Pfizer,none,L2,,,model,no
+1126,d2-0226,new,d2-k0157,s05,yes,Mina Selkesh,association football,different,L2,,,model,no
+1127,d2-0791,new,d2-k0552,c06,yes,Cyrus Orvith,Mandarin,same,L1,,,copied,no
+1128,d2-0988,new,d2-k0690,c10,yes,Hymn for Rellello,Aretha Franklin,different,L2,,,model,no
+1129,d2-0347,unique,d2-k0242,s07,yes,Vandenna Compiler,Spotify,none,L1,,,model,no
+1130,d2-0653,lookalike,d2-k0457,c04,yes,Karnavia,Asia,none,L1,d2-k0456,old,model,no
+1131,d2-0555,new,d2-k0388,c02,yes,Dreskara Works,Lagos,same,L1,,,copied,no
+1132,d2-0164,new,d2-k0114,s04,yes,Noor Wenden,Denmark,different,L2,,,model,no
+1133,d2-0437,old,d2-k0305,s09,yes,The Almanac of Haldora,Umberto Eco,same,L2,,,model,no
+1134,d2-0967,new,d2-k0676,c10,yes,Anthem for Zellenna,Cesaria Evora,different,L2,,,model,no
+1135,d2-0420,new,d2-k0293,s09,yes,The Bridge of Dravane,Charles Dickens,same,L2,,,copied,no
+1136,d2-0315,lookalike,d2-k0220,s07,yes,Merraro Planner,JetBrains,none,L2,d2-k0219,old,model,no
+1137,d2-1219,other,d2-k0919,c05,yes,Mateo Karnow,Tengrism,none,L2,,,model,no
+1138,d2-0102,new,d2-k0071,s03,yes,Iskonia,Lagos,different,L2,,,model,no
+1139,d2-0089,lookalike,d2-k0061,s02,yes,Fennello Trading,Chicago,none,L1,d2-k0060,old,copied,no
+1140,d2-1060,other,d2-k0760,c01,yes,Tomas Dreskic,Nairobi,none,L2,,,model,no
+1141,d2-0480,lookalike,d2-k0335,s10,yes,Ulvenna Mills,Ted Turner,none,L2,d2-k0334,old,copied,no
+1142,d2-0902,new,d2-k0631,c09,yes,Ildessa Logistics,Steve Jobs,different,L2,,,model,no
+1143,d2-0838,new,d2-k0585,c07,yes,Dario Kaldic,University of Melbourne,different,L2,,,model,no
+1144,d2-0311,new,d2-k0217,s07,yes,Kestora Compiler,Toshiba,different,L1,,,model,no
+1145,d2-0538,new,d2-k0375,c01,yes,Arlo Elvander,Glasgow,different,L1,,,model,no
+1146,d2-0483,lookalike,d2-k0337,s10,yes,Jundenna Partners,Jeff Bezos,none,L1,d2-k0336,none,copied,no
+1147,d2-1186,other,d2-k0886,s01,yes,Sofia Brynqvist,Vienna,none,L1,,,model,no
+1148,d2-0255,new,d2-k0178,s06,yes,Jonas Karnard,midfielder,same,L2,,,copied,no
+1149,d2-0023,new,d2-k0015,s01,yes,Ingrid Luther,Munich,same,L2,,,copied,no
+1150,d2-0935,new,d2-k0653,c09,yes,Raskaro Works,Ted Turner,same,L2,,,copied,no
+1151,d2-0062,lookalike,d2-k0043,s02,yes,Rondello Holdings,Helsinki,none,L1,d2-k0042,none,model,no
+1152,d2-0711,new,d2-k0497,c05,yes,Andre Ardic,Haitian Vodou,same,L1,,,copied,no
+1153,d2-0662,lookalike,d2-k0463,c04,yes,Ormland,Oceania,none,L1,d2-k0462,none,copied,no
+1154,d2-0038,new,d2-k0025,s01,yes,Sofia Elvith,Amsterdam,different,L2,,,model,no
+1155,d2-0474,lookalike,d2-k0331,s10,yes,Varnique Instruments,Estee Lauder,none,L2,d2-k0330,old,model,no
+1156,d2-1159,other,d2-k0859,s03,yes,Dreskovia,Oslo,none,L2,,,model,no
+1157,d2-0599,unique,d2-k0419,c02,yes,Ardara Foundry,Manila,none,L1,,,model,no
+1158,d2-0908,new,d2-k0635,c09,yes,Kaldara Ventures,Sam Walton,different,L2,,,model,no
+1159,d2-1044,other,d2-k0744,c07,yes,Leila Wendstrand,Uppsala University,none,L1,,,model,no
+1160,d2-0186,lookalike,d2-k0129,s04,yes,Tobias Kreldov,Israel,none,L2,d2-k0128,old,copied,no
+1161,d2-1040,other,d2-k0740,c04,yes,Calthheim,Antarctica,none,L2,,,model,no
+1162,d2-1114,other,d2-k0814,s08,yes,Nadia Heskqvist,Michelle Yeoh,none,L2,,,model,no
+1163,d2-0579,new,d2-k0404,c02,yes,Heskello Trading,Vienna,same,L1,,,copied,no
+1164,d2-0149,unique,d2-k0104,s03,yes,Trevania,Bangkok,none,L1,,,model,no
+1165,d2-0574,lookalike,d2-k0401,c02,yes,Neskara Trading,Casablanca,none,L1,d2-k0400,none,model,no
+1166,d2-0667,new,d2-k0466,c04,yes,Gildania,North America,different,L1,,,model,no
+1167,d2-0898,unique,d2-k0628,c08,yes,Rolf Kaldell,Ericsson,none,L2,,,model,no
+1168,d2-1145,other,d2-k0845,c10,yes,Overture for Tolvaro,Maria Callas,none,L2,,,model,no
+1169,d2-0873,new,d2-k0610,c08,yes,Soren Dulvqvist,Nestle,same,L1,,,copied,no
+1170,d2-1157,other,d2-k0857,s03,yes,Sarnesia,Miami,none,L2,,,model,no
+1171,d2-0466,old,d2-k0326,s10,yes,Calthane Ventures,Michael Bloomberg,same,L2,,,model,no
+1172,d2-1213,other,d2-k0913,s05,yes,Mira Ardund,equestrianism,none,L2,,,model,no
+1173,d2-1148,other,d2-k0848,c10,yes,Serenade for Kestessa,Celine Dion,none,L1,,,model,no
+1174,d2-0796,unique,d2-k0556,c06,yes,Sofia Rondsen,Turkish,none,L1,,,model,no
+1175,d2-0929,new,d2-k0649,c09,yes,Hurvenna Dynamics,Michael Bloomberg,same,L1,,,copied,no
+1176,d2-0323,new,d2-k0225,s07,yes,Laskaro Toolkit,Bell Labs,different,L2,,,model,no
+1177,d2-0064,new,d2-k0044,s02,yes,Ildane Collective,Oslo,same,L2,,,copied,no
+1178,d2-0539,lookalike,d2-k0376,c01,yes,Tessa Elvqvist,Tokyo,none,L2,d2-k0375,none,copied,no
+1179,d2-0570,new,d2-k0398,c02,yes,Bexello Holdings,Beijing,same,L2,,,copied,no
+1180,d2-0238,new,d2-k0165,s05,yes,Maya Raskund,baseball,same,L2,,,copied,no
+1181,d2-0938,new,d2-k0655,c09,yes,Maldara Labs,Larry Ellison,different,L1,,,model,no
+1182,d2-0412,lookalike,d2-k0288,s09,yes,The Mapmaker of Kestaro,Orhan Pamuk,none,L1,d2-k0287,new,model,no
+1183,d2-0836,lookalike,d2-k0584,c07,yes,Bruno Zanten,University of Tokyo,none,L2,d2-k0583,old,copied,no
+1184,d2-0380,lookalike,d2-k0265,s08,yes,Tobias Osken,Nelson Mandela,none,L1,d2-k0264,none,copied,no
+1185,d2-0740,old,d2-k0517,c05,yes,Elin Paskard,Rastafari,different,L2,,,model,no
+1186,d2-1063,other,d2-k0763,c06,yes,Livia Gildov,Hindi,none,L2,,,model,no
+1187,d2-0264,new,d2-k0184,s06,yes,Mateo Narvard,long snapper,different,L2,,,model,no
+1188,d2-0438,new,d2-k0305,s09,yes,The Almanac of Haldora,Albert Camus,same,L2,,,copied,no
+1189,d2-1221,other,d2-k0921,s01,yes,Tessa Rellund,Seattle,none,L2,,,model,no
+1190,d2-0955,new,d2-k0668,c10,yes,Requiem for Quistaro,Shakira,same,L2,,,copied,no
+1191,d2-1109,other,d2-k0809,c09,yes,Jorvora Trading,Reed Hastings,none,L1,,,model,no
+1192,d2-1013,other,d2-k0713,s05,yes,Idris Yeldsen,rugby union,none,L2,,,model,no
+1193,d2-0670,new,d2-k0468,c04,yes,Dornaria,Asia,different,L2,,,model,no
+1194,d2-0199,unique,d2-k0139,s04,yes,Ingrid Kelvsen,Egypt,none,L2,,,model,no
+1195,d2-0785,new,d2-k0548,c06,yes,Mina Umbrer,Greek,different,L1,,,model,no
+1196,d2-0636,lookalike,d2-k0444,c03,yes,Prelude for Umbraro,Nigeria,none,L1,d2-k0443,new,model,no
+1197,d2-0179,new,d2-k0124,s04,yes,Marek Breckstrand,Poland,same,L2,,,copied,no
+1198,d2-0944,new,d2-k0659,c09,yes,Aldrique Foundry,Ginni Rometty,same,L1,,,copied,no
+1199,d2-0092,lookalike,d2-k0063,s02,yes,Gildique Collective,Lagos,none,L1,d2-k0062,old,model,no
+1200,d2-0841,new,d2-k0587,c07,yes,Irene Dravqvist,Makerere University,different,L1,,,model,no
+1201,d2-1094,other,d2-k0794,c07,yes,Jonas Bexow,University of Melbourne,none,L1,,,model,no
+1202,d2-0688,new,d2-k0480,c04,yes,Iskland,South America,different,L1,,,model,no
+1203,d2-1133,other,d2-k0833,s02,yes,Yorvane Ventures,Tokyo,none,L1,,,model,no
+1204,d2-1174,other,d2-k0874,c08,yes,Priya Noldov,Reuters,none,L2,,,model,no
+1205,d2-1169,other,d2-k0869,s04,yes,Freya Calthstrand,Ghana,none,L1,,,model,no
+1206,d2-1079,other,d2-k0779,c06,yes,Cyrus Wolvander,Arabic,none,L1,,,model,no
+1207,d2-0467,new,d2-k0326,s10,yes,Calthane Ventures,Reid Hoffman,same,L2,,,copied,no
+1208,d2-0505,new,d2-k0353,c01,yes,Kian Trevow,Lagos,same,L1,,,copied,no
+1209,d2-0180,lookalike,d2-k0125,s04,yes,Emil Sarnesh,Poland,none,L1,d2-k0124,new,model,no
+1210,d2-0867,new,d2-k0606,c08,yes,Zara Aldrdal,Goldman Sachs,same,L1,,,copied,no
+1211,d2-0756,lookalike,d2-k0529,c06,yes,Kasper Breckith,Thai,none,L1,d2-k0528,new,model,no
+1212,d2-1057,other,d2-k0757,c07,yes,Selma Wythov,Sorbonne University,none,L2,,,model,no
+1213,d2-0338,new,d2-k0235,s07,yes,Rondaro Toolkit,Fujitsu,same,L1,,,copied,no
+1214,d2-1088,other,d2-k0788,c01,yes,Mira Nolden,Seattle,none,L1,,,model,no
+1215,d2-0170,new,d2-k0118,s04,yes,Leila Wendstrand,Vietnam,same,L2,,,copied,no
+1216,d2-0421,lookalike,d2-k0294,s09,yes,The Archive of Umbrora,Jorge Luis Borges,none,L1,d2-k0293,old,model,no
+1217,d2-0776,new,d2-k0542,c06,yes,Greta Eldqvist,Hebrew,same,L2,,,copied,no
+1218,d2-0405,new,d2-k0283,s09,yes,The Cartographer of Farnara,Toni Morrison,different,L2,,,model,no
+1219,d2-0956,lookalike,d2-k0669,c10,yes,Fanfare for Ulvello,Mick Jagger,none,L2,d2-k0668,none,copied,no
+1220,d2-0147,unique,d2-k0102,s03,yes,Prydalia,Tokyo,none,L2,,,model,no
+1221,d2-0486,lookalike,d2-k0339,s10,yes,Mirrane Partners,Ray Kroc,none,L2,d2-k0338,new,model,no
+1222,d2-0976,new,d2-k0682,c10,yes,Elegy for Tolvessa,Tina Turner,different,L1,,,model,no
+1223,d2-0802,new,d2-k0561,c07,yes,Freya Yarrund,Heidelberg University,same,L1,,,copied,no
+1224,d2-0314,new,d2-k0219,s07,yes,Karnello Workbench,Square Enix,same,L2,,,copied,no
+1225,d2-0455,new,d2-k0318,s10,yes,Eldenna Instruments,Mary Barra,different,L1,,,model,no
+1226,d2-0485,new,d2-k0338,s10,yes,Brynane Labs,Ray Kroc,different,L2,,,model,no
+1227,d2-1236,other,d2-k0936,s02,yes,Karnara Systems,Addis Ababa,none,L1,,,model,no
+1228,d2-0923,new,d2-k0645,c09,yes,Yorvara Logistics,Jack Dorsey,different,L1,,,model,no
+1229,d2-0173,new,d2-k0120,s04,yes,Irene Wendesh,Croatia,same,L2,,,copied,no
+1230,d2-0498,unique,d2-k0348,s10,yes,Corvora Cooperative,Ginni Rometty,none,L1,,,model,no
+1231,d2-1131,other,d2-k0831,s10,yes,Dulvessa Collective,Mark Zuckerberg,none,L2,,,model,no
+1232,d2-1217,other,d2-k0917,s06,yes,Zara Elvqvist,outside hitter,none,L2,,,model,no
+1233,d2-0076,new,d2-k0052,s02,yes,Jorvenna Works,Dublin,different,L1,,,model,no
+1234,d2-1214,other,d2-k0914,c01,yes,Anya Dravqvist,Karachi,none,L2,,,model,no
+1235,d2-0356,lookalike,d2-k0249,s08,yes,Arlo Kelvith,Kofi Annan,none,L2,d2-k0248,old,model,no
+1236,d2-0358,new,d2-k0250,s08,yes,Jonas Bexow,Javier Bardem,different,L1,,,model,no
+1237,d2-0741,new,d2-k0517,c05,yes,Elin Paskard,Tenrikyo,different,L1,,,model,no
+1238,d2-0326,new,d2-k0227,s07,yes,Ormane Explorer,Atari,same,L2,,,copied,no
+1239,d2-0232,new,d2-k0161,s05,yes,Bruno Selksen,handball,different,L1,,,model,no
+1240,d2-0517,new,d2-k0361,c01,yes,Irene Elvund,Addis Ababa,same,L1,,,copied,no
+1241,d2-0683,lookalike,d2-k0477,c04,yes,Selkaria,North America,none,L2,d2-k0476,new,copied,no
+1242,d2-1095,other,d2-k0795,s01,yes,Ingrid Tarnov,Lagos,none,L1,,,model,no
+1243,d2-0165,lookalike,d2-k0115,s04,yes,Irene Dreskberg,Ghana,none,L2,d2-k0114,none,copied,no
+1244,d2-0047,unique,d2-k0032,s01,yes,Silas Brynqvist,Tokyo,none,L1,,,model,no
+1245,d2-0568,lookalike,d2-k0397,c02,yes,Jassessa Holdings,Dublin,none,L2,d2-k0396,old,model,no
+1246,d2-0214,new,d2-k0149,s05,yes,Thea Farnov,gymnastics,different,L2,,,model,no
+1247,d2-0664,new,d2-k0464,c04,yes,Laskaria,Europe,different,L2,,,model,no
+1248,d2-0685,new,d2-k0478,c04,yes,Hurvland,Antarctica,same,L2,,,copied,no
+1249,d2-0274,lookalike,d2-k0191,s06,yes,Pavel Maldov,right fielder,none,L2,d2-k0190,none,model,no
