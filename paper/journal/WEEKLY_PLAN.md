@@ -49,8 +49,8 @@ is unchanged: every new behaviour is an option whose default reproduces the comm
 **What exists now, by area**
 
 - **Labels** (the four items below are unchanged from the text of 25 November).
-  - **`strict_conflict` is decided and applied** by rule (first author; the co-author's
-    confirmation is pending): 746 of 2,637 pair ids (28.3 per cent), 441 of 1,692 sentence
+  - **`strict_conflict` is decided and applied** by rule (first author; the co-author
+    confirmed the decision table, reported by the first author on 5 December 2026): 746 of 2,637 pair ids (28.3 per cent), 441 of 1,692 sentence
     pairs. Files: `strict_review/decision_table.csv`, `strict_by_rule_labels.csv`,
     `STRICT_BY_RULE_SUMMARY.md`.
   - **Rubric v2 is fixed** (first author; the co-author to confirm), with a third answer
@@ -184,8 +184,8 @@ is more likely than not.
 
 **Waiting for the first author**
 
-1. **Label side.** The co-author's confirmation of rubric v2 and of the decision table, as a
-   dated message relayed by the first author. Offered and undecided: both authors fill the
+1. **Label side.** The co-author's confirmation of rubric v2 (choices [R1]–[R4]), as a dated
+   message relayed by the first author. The decision table is confirmed (5 December). Offered and undecided: both authors fill the
    second validation sheet on the page.
 2. **Scoring** (proposed): main score = the cut answer under the benchmark's scorer; the
    strict score beside it for every model.
@@ -781,8 +781,9 @@ answered.
    them (E).
 9. **Whether the subscription's usage limits allow the hosted run;** read from the
    ten-question pilot.
-10. **Label side:** the co-author's confirmation of rubric v2 and of the decision table, as a
-    dated message relayed by the first author; whether both authors fill the second
+10. **Label side:** the co-author's confirmation of rubric v2 ([R1]–[R4]; its `strict_conflict`
+    paragraph follows the decision table, which is confirmed), as a dated message relayed by
+    the first author; whether both authors fill the second
     validation sheet on the page (offered, not decided); a third, non-author annotator.
 11. **Manuscript points reported in the night and not changed:** the wording "at most one
     question" on the unique stratum, and the sh_64k `hnav_geo` cells marked VOID in
@@ -793,7 +794,7 @@ answered.
     local until the author asks. Registration by public commit needs a push.
 14. Preprint on submission day (Week 7).
 
-Closed: `strict_conflict` (24 November, first author; the co-author's confirmation is item
-10); `[PARAPHRASER]` Claude Sonnet 5.5 at effort high, `[HOSTED]` Claude Opus 5.5 at effort
+Closed: `strict_conflict` (24 November, first author; decision table confirmed by the
+co-author, reported 5 December); `[PARAPHRASER]` Claude Sonnet 5.5 at effort high, `[HOSTED]` Claude Opus 5.5 at effort
 medium, `[ENCODER]` bge-m3 (25 November, first author); the development stage before
 registration: yes (25 November, early hours, first author).

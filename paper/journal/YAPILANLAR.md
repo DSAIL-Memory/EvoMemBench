@@ -566,3 +566,12 @@ aynen üreten bir seçenek; depodaki artefakt aynı parmak iziyle (`335b4540…`
   (`dev1` c02: 16 kayıtta 2; `dev2` c01: 67 kayıtta 4, en büyük kalıp 31 kayıt). Aynı maskeli
   kalıbı paylaşan benzer çiftler: `dev1` 160'ta 91 (62'si tasarımla), `dev2` 600'de 308
   (222'si tasarımla).
+
+## 2026-12-05
+
+- **Karar tablosu ortak yazarca onaylandı** (birinci yazarın bildirimi, 5 Aralık; onayın kendi
+  tarihi kayıtlı değil). D1 evet, D2 evet, D3 onay, D4 hayır ve iki istisna (ilk yayıncı, özgün
+  dil) olduğu gibi kaldı; `strict_by_rule_labels.csv` değişmedi (746/2.637 çift kimliği,
+  441/1.692 cümle çifti). Ölçüt v2'nin `strict_conflict` paragrafı bu tabloya dayandığı için o
+  kısım da onaylı; [R1]–[R4] seçimlerinin onayı hâlâ bekleniyor. `decision_table.csv`'deki
+  "co-author's signature is pending" notu, tablo kodun girdisi olduğu için değiştirilmedi.
